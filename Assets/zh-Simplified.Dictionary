@@ -3,6 +3,7 @@ AchievementDescription,acquire uncontrolled teleportation.,获得不受控的传
 AchievementDescription,Complete the module with a deathless victory.,无死亡通关该模组。
 AchievementDescription,dig through a wall.,挖穿一堵墙。
 AchievementDescription,discover every item.,发现每一件物品。
+AchievementDescription,earn every achievement in a single run.,
 AchievementDescription,eat a non-food item.,吃下一件非食物物品。
 AchievementDescription,encounter every entity.,遭遇每一种实体。
 AchievementDescription,gain complete natural resistances.,获得全部自然抗性。
@@ -26,6 +27,7 @@ AchievementName,immunity,免疫之躯
 AchievementName,Kaloi Opus,Kaloi Opus
 AchievementName,NetHack Codex,NetHack Codex
 AchievementName,peak form,巅峰状态
+AchievementName,perfectionist,
 AchievementName,Pixel Sojourn,像素之旅
 AchievementName,polymorphism,千变万化
 AchievementName,polypiling,堆叠变形
@@ -3416,7 +3418,6 @@ LiteralText,EXPAND,扩展楼层面积
 LiteralText,Expel,吐出
 LiteralText,experience,经验
 LiteralText,EXPERIENCE,经验
-LiteralText,explosion,爆炸
 LiteralText,EXPORT,导出
 LiteralText,extinctions,灭绝
 LiteralText,extinguish,消除环境效果

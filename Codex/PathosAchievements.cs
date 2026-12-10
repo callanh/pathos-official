@@ -58,6 +58,7 @@ namespace Pathos
       Register.AllCuration = AddAchievement("ALL_CURATION", "all curation", "discover every item.");
       Register.WellMet = AddAchievement("WELL_MET", "well met", "encounter every entity.");
       Register.Deathless = AddAchievement("DEATHLESS", "deathless", "win without resurrecting.");
+      Register.Perfectionist = AddAchievement("PERFECTIONIST", "perfectionist", "earn every achievement in a single run.");
 
       // TODO: Friendship = max party at max charisma?
     }

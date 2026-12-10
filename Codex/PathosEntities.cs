@@ -7080,7 +7080,7 @@ namespace Pathos
         E.SetCorpse(Chance.OneIn3);
         E.Conveyance.AfflictEntity(Codex.Afflictions.rabies);
       });
-      //Modeled after 5ed shadow hound
+      
       shadow_wolf = AddEntity(Kinds.dog, null, "shadow wolf", E =>
       {
         E.Glyph = Glyphs.shadow_wolf;
@@ -7851,7 +7851,7 @@ namespace Pathos
         );
         E.LifeAdvancement.Set(BabyDragonLifeDice);
         E.ManaAdvancement.Set(1.d4());
-        E.DefaultForm.Set(STR: 14, DEX: 10, CON: 14, INT: 5, WIS: 10, CHA: 11); // D&D lore - white dragons are stupid and evil.
+        E.DefaultForm.Set(STR: 14, DEX: 10, CON: 14, INT: 5, WIS: 10, CHA: 11);
         E.LimitForm.Set(STR: 30, DEX: 30, CON: 30, INT: 30, WIS: 30, CHA: 30);
         E.SetGender(Genders.male, Genders.female);
         E.SetGreed(SentientGreed);
@@ -8404,7 +8404,7 @@ namespace Pathos
         );
         E.LifeAdvancement.Set(YoungDragonLifeBase, YoungDragonLifeDice);
         E.ManaAdvancement.Set(YoungDragonManaBase, YoungDragonManaDice);
-        E.DefaultForm.Set(STR: 16, DEX: 12, CON: 16, INT: 7, WIS: 12, CHA: 13); // D&D lore - white dragons are stupid and evil.
+        E.DefaultForm.Set(STR: 16, DEX: 12, CON: 16, INT: 7, WIS: 12, CHA: 13);
         E.LimitForm.Set(STR: 30, DEX: 30, CON: 30, INT: 30, WIS: 30, CHA: 30);
         E.SetGender(Genders.male, Genders.female);
         E.SetGreed(SentientGreed);
@@ -9017,7 +9017,7 @@ namespace Pathos
         );
         E.LifeAdvancement.Set(AdultDragonLifeBase, AdultDragonLifeDice);
         E.ManaAdvancement.Set(AdultDragonManaBase, AdultDragonManaDice);
-        E.DefaultForm.Set(STR: 22, DEX: 10, CON: 22, INT: 8, WIS: 12, CHA: 12); // D&D lore - white dragons are stupid and evil.
+        E.DefaultForm.Set(STR: 22, DEX: 10, CON: 22, INT: 8, WIS: 12, CHA: 12);
         E.LimitForm.Set(STR: 30, DEX: 30, CON: 30, INT: 30, WIS: 30, CHA: 30);
         E.SetGender(Genders.male, Genders.female);
         E.SetGreed(SentientGreed);
@@ -9643,7 +9643,7 @@ namespace Pathos
         );
         E.LifeAdvancement.Set(AncientDragonLifeBase, AncientDragonLifeDice);
         E.ManaAdvancement.Set(AncientDragonManaBase, AncientDragonManaDice);
-        E.DefaultForm.Set(STR: 24, DEX: 12, CON: 24, INT: 10, WIS: 14, CHA: 14); // D&D lore - white dragons are stupid and evil.
+        E.DefaultForm.Set(STR: 24, DEX: 12, CON: 24, INT: 10, WIS: 14, CHA: 14);
         E.LimitForm.Set(STR: 30, DEX: 30, CON: 30, INT: 30, WIS: 30, CHA: 30);
         E.SetGender(Genders.male, Genders.female);
         E.SetGreed(SentientGreed);
@@ -13608,7 +13608,7 @@ namespace Pathos
         E.Speed = Speed.S2_5;
         E.Size = Size.Medium;
         E.Strategy = Strategy.Defend;
-        E.Weight = Weight.FromUnits(14500);
+        E.Weight = Weight.FromUnits(0);
         E.Figure.Set
         (
           Material: Materials.ether,
@@ -13659,7 +13659,7 @@ namespace Pathos
         E.Speed = Speed.S2_5;
         E.Size = Size.Medium;
         E.Strategy = Strategy.Defend;
-        E.Weight = Weight.FromUnits(14500);
+        E.Weight = Weight.FromUnits(0);
         E.Figure.Set
         (
           Material: Materials.ether,

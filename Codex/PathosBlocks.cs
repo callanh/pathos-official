@@ -113,6 +113,8 @@ namespace Pathos
         {
           K.DecreaseKarma(Dice.Fixed(25));
         });
+
+        B.SetBarrier(Codex.Barriers.stone_wall);
       });
 
       trophy = AddBlock("trophy", Codex.Glyphs.trophy, Codex.Sonics.scrape, Materials.gold, Size.Large, Weight.FromUnits(400000), B =>
@@ -131,6 +133,8 @@ namespace Pathos
         {
           K.DecreaseKarma(Dice.Fixed(50));
         });
+
+        B.SetBarrier(Codex.Barriers.jade_wall);
       });
 
       stone_boulder = AddBlock("stone boulder", Codex.Glyphs.stone_boulder, Codex.Sonics.scrape, Materials.stone, Size.Huge, Weight.FromUnits(200000), B =>
@@ -199,6 +203,8 @@ namespace Pathos
         {
           K.CreateEntity(1.d4() + 1, Codex.Entities.monkey.Sonic, Codex.Entities.monkey); // Barrel of Monkeys!
         });
+
+        B.SetBarrier(Codex.Barriers.wooden_wall);
       });
 
       Register.Alias(stone_boulder, "boulder");

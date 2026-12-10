@@ -2574,8 +2574,7 @@ namespace Pathos
         I.SetArmour(Skills.light_armour, 1);
         I.AddObviousIngestUse(Motions.eat, 50, Delay.FromTurns(10), Sonics.armour, A =>
         {
-          A.PolymorphEntity(Entities.ghost);
-          A.SummonEntity(4.d4(), Entities.phase_spider);
+          A.MajorProperty(Properties.phasing);
         });
       });
 
@@ -3040,7 +3039,10 @@ namespace Pathos
         I.Material = Materials.cloth;
         I.Essence = ArmourEssence4;
         I.Price = Gold.FromCoins(50);
-        I.AddObviousIngestUse(Motions.eat, 50, Delay.FromTurns(10), Sonics.armour);
+        I.AddObviousIngestUse(Motions.eat, 50, Delay.FromTurns(10), Sonics.armour, A =>
+        {
+          A.MajorProperty(Properties.slippery);
+        });
         I.SetEquip(EquipAction.Wear, Delay.FromTurns(10), Sonics.armour)
          .SetTalent(Properties.slippery);
         I.SetArmour(Skills.light_armour, 1);

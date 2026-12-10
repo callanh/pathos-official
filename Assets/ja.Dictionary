@@ -3,6 +3,7 @@ AchievementDescription,acquire uncontrolled teleportation.,制御されていな
 AchievementDescription,Complete the module with a deathless victory.,死亡せずにモジュールを制覇する。
 AchievementDescription,dig through a wall.,壁を掘り進む。
 AchievementDescription,discover every item.,すべてのアイテムの知識を得る。
+AchievementDescription,earn every achievement in a single run.,一度の冒険ですべての実績を獲得
 AchievementDescription,eat a non-food item.,食用ではないアイテムを食べる。
 AchievementDescription,encounter every entity.,すべてのモンスターに遭遇。
 AchievementDescription,gain complete natural resistances.,すべての属性に対する耐性を自分のものにする。
@@ -26,6 +27,7 @@ AchievementName,immunity,完全耐性
 AchievementName,Kaloi Opus,Kaloi Opus
 AchievementName,NetHack Codex,NetHack Codex
 AchievementName,peak form,完全体
+AchievementName,perfectionist,完ペキ主義者
 AchievementName,Pixel Sojourn,Pixel Sojourn
 AchievementName,polymorphism,変身
 AchievementName,polypiling,ポリパイル
@@ -3416,7 +3418,6 @@ LiteralText,EXPAND,拡張
 LiteralText,Expel,吐き出す
 LiteralText,experience,経験
 LiteralText,EXPERIENCE,経験
-LiteralText,explosion,爆発
 LiteralText,EXPORT,エクスポート
 LiteralText,extinctions,根絶されたモンスター
 LiteralText,extinguish,地形効果が霧散

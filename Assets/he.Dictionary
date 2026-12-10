@@ -3,6 +3,7 @@ AchievementDescription,acquire uncontrolled teleportation.,השגת השתגרו
 AchievementDescription,Complete the module with a deathless victory.,השלמת את המודול בניצחון ללא מוות.
 AchievementDescription,dig through a wall.,חפרת דרך קיר.
 AchievementDescription,discover every item.,גילית את כל הפריטים.
+AchievementDescription,earn every achievement in a single run.,
 AchievementDescription,eat a non-food item.,אכלת משהו שאינו מזון.
 AchievementDescription,encounter every entity.,פגשת את כל סוגי הישויות.
 AchievementDescription,gain complete natural resistances.,השגת שליטה מושלמת בעמידויות טבעיות.
@@ -26,6 +27,7 @@ AchievementName,immunity,חסינות
 AchievementName,Kaloi Opus,Kaloi Opus
 AchievementName,NetHack Codex,NetHack Codex
 AchievementName,peak form,כושר שיא
+AchievementName,perfectionist,
 AchievementName,Pixel Sojourn,Pixel Sojourn
 AchievementName,polymorphism,שינוי צורה
 AchievementName,polypiling,שינוי ערימה
@@ -1087,7 +1089,7 @@ EntityDescription,A medium-sized creature prone to great ambition. Short-lived b
 EntityDescription,"A modestly-sized predatory canine, well-known for adaptability and resourcefulness.","יצורים טורפים ממשפחת הכלביים, בינוניים בגודלם, ידועים ביכולת ההסתגלות והתושייה שלהם."
 EntityDescription,A particularly cowardly variant of lizard which cannot blink.,מין פחדני ביותר של לטאה ללא יכולת בזיקה.
 EntityDescription,"A repulsive insect grown to unprecedented size. Although they are frightening to behold, they are unlikely to pose any serious threat.",חרקים מגעילים שגדלו לגודל בלתי צפוי. הם אמנם מפחידים למראה אבל הם לא מהווים סיכון רציני.
-EntityDescription,"A small canine with bright reddish-orange coat, a triangular face, pointed ears and bushy tail.","יצורים קטנים ממשפחת הכלביים בעלי פרווה סתומה-אדמדמה, פנים משולשות, אוזניים מחודדות וזנב שעיר."
+EntityDescription,"A small canine with bright reddish-orange coat, a triangular face, pointed ears and bushy tail.","יצורים קטנים ממשפחת הכלביים בעלי פרווה כתומה-אדמדמה, פנים משולשות, אוזניים מחודדות וזנב שעיר."
 EntityDescription,"A sorcerer who has sworn an oath of darkness to master death, and in doing so has cursed their soul.","מכשפים שנשבעו שבועה אפלה לאדון מוות, ובכך דנו את נשמתם לקללה."
 EntityDescription,"A stoic specialist, dedicated to the thankless task of keeping the insect population in check. Armed with a fly swatter, he takes his duties very seriously.","מומחים בעלי אופי אדיש, שהקדישו את חייהם למשימה הבלתי מוערכת, לשמור שאוכלוסיית החרקים לא תגדל. הם חמושים במחבט-זבובים ומתייחסים לתפקידם ברצינות רבה."
 EntityDescription,"A tiny salamander, frequently found scampering around or swimming in ponds and streams. According to folk legends, the eye of the newt contains a touch of magical essence.","סלמנדרות קטנות, שנמצאות לרוב ליד או בתוך בריכות או נחלים. אגדות העם אומרות שבעיניים שלהם יש תמצית קסם."
@@ -3416,7 +3418,6 @@ LiteralText,EXPAND,להרחיב
 LiteralText,Expel,לגרש
 LiteralText,experience,ניסיון
 LiteralText,EXPERIENCE,ניסיון
-LiteralText,explosion,פיצוץ
 LiteralText,EXPORT,לייצא
 LiteralText,extinctions,הכחדות
 LiteralText,extinguish,עצירת נזילה

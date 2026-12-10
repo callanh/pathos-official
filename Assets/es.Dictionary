@@ -3,6 +3,7 @@ AchievementDescription,acquire uncontrolled teleportation.,teletransportación s
 AchievementDescription,Complete the module with a deathless victory.,Completa el módulo sin morir.
 AchievementDescription,dig through a wall.,cava un agujero en una pared.
 AchievementDescription,discover every item.,descubre todos los objetos.
+AchievementDescription,earn every achievement in a single run.,
 AchievementDescription,eat a non-food item.,come un objeto no comestible.
 AchievementDescription,encounter every entity.,encuentra todas las entidades.
 AchievementDescription,gain complete natural resistances.,obtener resistencia total a efectos naturales.
@@ -26,6 +27,7 @@ AchievementName,immunity,inmunidad
 AchievementName,Kaloi Opus,Kaloi Opus
 AchievementName,NetHack Codex,NetHack Codex
 AchievementName,peak form,en forma
+AchievementName,perfectionist,
 AchievementName,Pixel Sojourn,Pixel Sojourn
 AchievementName,polymorphism,polimorfismo
 AchievementName,polypiling,reciclador
@@ -3416,7 +3418,6 @@ LiteralText,EXPAND,EXPANDIR
 LiteralText,Expel,Expulsar
 LiteralText,experience,experiencia
 LiteralText,EXPERIENCE,EXPERIENCIA
-LiteralText,explosion,explosión
 LiteralText,EXPORT,EXPORTAR
 LiteralText,extinctions,extinciones
 LiteralText,extinguish,extinguir derrame

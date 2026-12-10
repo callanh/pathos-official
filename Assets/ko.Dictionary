@@ -3,6 +3,7 @@ AchievementDescription,acquire uncontrolled teleportation.,
 AchievementDescription,Complete the module with a deathless victory.,
 AchievementDescription,dig through a wall.,
 AchievementDescription,discover every item.,
+AchievementDescription,earn every achievement in a single run.,
 AchievementDescription,eat a non-food item.,
 AchievementDescription,encounter every entity.,
 AchievementDescription,gain complete natural resistances.,
@@ -26,6 +27,7 @@ AchievementName,immunity,
 AchievementName,Kaloi Opus,
 AchievementName,NetHack Codex,
 AchievementName,peak form,
+AchievementName,perfectionist,
 AchievementName,Pixel Sojourn,
 AchievementName,polymorphism,
 AchievementName,polypiling,
@@ -3416,7 +3418,6 @@ LiteralText,EXPAND,확장
 LiteralText,Expel,방출
 LiteralText,experience,경험치
 LiteralText,EXPERIENCE,경험치
-LiteralText,explosion,폭발
 LiteralText,EXPORT,내보내기
 LiteralText,extinctions,멸종
 LiteralText,extinguish,휘발성 물질 증발

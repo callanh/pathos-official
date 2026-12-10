@@ -3,6 +3,7 @@ AchievementDescription,acquire uncontrolled teleportation.,получите св
 AchievementDescription,Complete the module with a deathless victory.,Завершите модуль победой без смертей.
 AchievementDescription,dig through a wall.,прокопайтесь через стену.
 AchievementDescription,discover every item.,узнайте о всех предметах.
+AchievementDescription,earn every achievement in a single run.,
 AchievementDescription,eat a non-food item.,съешьте несъедобную вещь.
 AchievementDescription,encounter every entity.,встретьте всех существ.
 AchievementDescription,gain complete natural resistances.,получите полные основные сопротивления.
@@ -26,6 +27,7 @@ AchievementName,immunity,иммунитет
 AchievementName,Kaloi Opus,Kaloi Opus
 AchievementName,NetHack Codex,NetHack Codex
 AchievementName,peak form,пик формы
+AchievementName,perfectionist,
 AchievementName,Pixel Sojourn,Pixel Sojourn
 AchievementName,polymorphism,превращение
 AchievementName,polypiling,превращатель
@@ -3416,7 +3418,6 @@ LiteralText,EXPAND,РАСШИРИТЬ
 LiteralText,Expel,Выгнать
 LiteralText,experience,опыт
 LiteralText,EXPERIENCE,ОПЫТ
-LiteralText,explosion,взрыв
 LiteralText,EXPORT,ЭКСПОРТ
 LiteralText,extinctions,истребления
 LiteralText,extinguish,убрать барьер

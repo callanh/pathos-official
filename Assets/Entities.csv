@@ -244,8 +244,8 @@ fungus,,violet fungus,,3,scarce,5,19,small,vegetable,1000,1.5,18,attack,,3,1,10,
 fungus,,yellow mould,,1,scarce,2,3,small,vegetable,500,1.5,16,attack,,3,1,10,1,2,1
 ghost,,banshee,,21,elusive,24,678,medium,ether,0,4.5,24,defend,,11,16,10,10,12,15
 ghost,,ghost,,10,none,12,178,medium,ether,0,2.0,24,attack,,7,13,10,10,12,17
-ghost,,shade,,12,elusive,14,309,medium,ether,14500,2.5,10,defend,,7,11,11,11,13,16
-ghost,,shadow,,4,elusive,6,67,medium,ether,14500,2.5,14,defend,,6,14,13,6,10,8
+ghost,,shade,,12,elusive,14,309,medium,ether,0,2.5,10,defend,,7,11,11,11,13,16
+ghost,,shadow,,4,elusive,6,67,medium,ether,0,2.5,14,defend,,6,14,13,6,10,8
 giant,giant,cyclops,,23,elusive,28,1005,huge,animal,200000,4.5,26,attack,,22,11,20,8,6,10
 giant,ettin,ettin,,22,elusive,25,658,huge,animal,93000,3.7,26,attack,,21,8,17,6,10,8
 giant,giant,Father Dagon,,80,none,85,12388,gargantuan,animal,2000000,5.0,27,attack,UNIQUE,30,16,30,16,18,24

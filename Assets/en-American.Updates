@@ -1,3 +1,30 @@
+2026-12-06
+- help for blocks/boulders now includes it's elemental weakness and what happens when it is destroyed.
+- help for features now includes what happens when it is destroyed.
+
+2026-12-02
+- help sections can now be collapsed after they are expanded.
+
+2026-12-01
+- mouse cursor is now hidden on the Steam Deck until the mouse is first used.
+
+2026-11-29
+- eating oilskin cloak now has a 50% chance of gaining the slippery talent.
+
+2026-11-27
+- fix for issue when casting dig from a wooden floor into a void space.
+- eating gauntlets of phasing no longer polymorphs you into a ghost and now has a 50% chance of gaining the phasing talent.
+- new achievement: perfectionist, earn every achievement in a single run.
+- bindable command for throwing an item (defaults to 'T' and moves the teleport command to 'Ctrl+T').
+- bindable command for polymorph moved from 'P' to 'Ctrl+P'.
+- bindable command for attacking in a direction (defaults to 'A' and moves the journal toggle to 'P').
+
+2026-11-25
+- shadow and shade entity weight set to zero to match the other ghost kind.
+
+2026-11-22
+- detection for Wine emulation to automatically disable hardware acceleration (eg. for stable playing on Mac CrossOver).
+
 2026-11-21
 - new item: gauntlets of tunneling (safety gloves, medium armor).
 - new item: divine earrings (gemstone earrings).
@@ -348,7 +375,7 @@
 - blessed orange now removes confusion, stunned and petrifying.
 - star vampire now has invisibility.
 - pixie now has invisibility and has been moved to difficulty 11.
-- wand of lightning is longer has weakness to shock element.
+- wand of lightning no longer has weakness to shock element.
 - treant is now made from wood and the ax does +1d4 damage to wood entities (treants and wood golems).
 
 2025-12-01
@@ -3868,7 +3895,7 @@
 - item is now destroyed when polypiling fails and creates a golem.
 
 2017-11-12
-- Aleax has actual ability scores and now has impersonate attack (In D&D, an Aleax is an avatar of a deity, sent to punish a specific mortal. The Aleax takes on the target's exact appearance and carries identical equipment).
+- Aleax has actual ability scores and now has impersonate attack.
 - angel, archon have actual ability scores.
 - whips have a chance to disarm (relative based on character level and dexterity modifier).
 - gnome thief and guide start with a bullwhip.
