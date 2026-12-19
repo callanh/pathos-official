@@ -2045,6 +2045,7 @@ FormatText,{MotionPresentName} {AssetName} with which item?,{MotionPresentName}{
 FormatText,{MotionPresentName} {FeatureName} which direction?,{MotionPresentName}{FeatureName}ไปทางไหน?
 FormatText,{MotionPresentName} which item on {FeatureName}?,จะ{MotionPresentName}ไอเท็มไหนกับ{FeatureName}?
 FormatText,{Mount:CharacterName} mounted {Steed:CharacterName},
+FormatText,{Points} XP,
 FormatText,{Prisoner:CharacterName} {BlockName},{BlockName} {Prisoner:CharacterName}
 FormatText,{QualificationName} cast,ร่าย{QualificationName}
 FormatText,{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges},{ItemName}{CharacterName}{Enchantment}{SanctityName}{ContainerQualifier}{Charges}{Quantity}
@@ -3133,7 +3134,7 @@ LiteralText,actions,การกระทำ
 LiteralText,ADD LEVEL,เพิ่มเลเวล
 LiteralText,Add new adventurer,เพิ่มนักผจญภัย
 LiteralText,ADJUST,ปรับ
-LiteralText,adjust difficulty,
+LiteralText,adjust challenge,
 LiteralText,adventurer,
 LiteralText,afflict,
 LiteralText,AFFLICTED,
@@ -3226,6 +3227,7 @@ LiteralText,CAST SPELLS,ร่ายเวท
 LiteralText,challenge,ความท้าทาย
 LiteralText,CHAMPION,แชมป์เปี้ยน
 LiteralText,Change,
+LiteralText,Change note,
 LiteralText,Character,ตัวละคร
 LiteralText,charged items,
 LiteralText,check for updates?,ตรวจหาการอัพเดตไหม?
@@ -3315,6 +3317,7 @@ LiteralText,DEMOTE,
 LiteralText,depth,ส่วนลึก
 LiteralText,Descend,
 LiteralText,DESCEND TO NEXT LEVEL,ลงไปสู่ชั้นต่อไป
+LiteralText,Description,
 LiteralText,destination,
 LiteralText,destroy,ทำลาย
 LiteralText,detect,ตรวจสอบ
@@ -3327,7 +3330,6 @@ LiteralText,DIALOGUE,
 LiteralText,dialogue?,
 LiteralText,DID NOT RANK,ไม่ขึ้นแรงค์
 LiteralText,diet,สิ่งที่กิน
-LiteralText,difficulty,ความยาก
 LiteralText,digging,ขุด
 LiteralText,Disable ambient sounds,ปิดเสียงบรรยากาศ
 LiteralText,Disable auto save on transition,
@@ -3612,6 +3614,7 @@ LiteralText,no allies,ไม่มีพรรคพวก
 LiteralText,no ambient sounds,ปิดเสียงบรรยากาศ
 LiteralText,No appropriate items available,ไม่มีไอเท็มไหนใช้งานได้
 LiteralText,No key,
+LiteralText,no link selected,
 LiteralText,no records found,
 LiteralText,no resistances,ไม่มีการต้านทาน
 LiteralText,no talents,ไม่มีพรสวรรค์
@@ -3684,6 +3687,8 @@ LiteralText,Pray,อธิษฐาน
 LiteralText,preservation,
 LiteralText,Press a button to assign it to this command.,
 LiteralText,Prevent revenant levels,
+LiteralText,Preview image,
+LiteralText,Preview image must be less than 1MB.,
 LiteralText,Previous character,
 LiteralText,prisoner,นักโทษ
 LiteralText,probability,
@@ -3816,6 +3821,7 @@ LiteralText,SELECT ITEM,เลือกไอเท็ม
 LiteralText,SELECT MAP,เลือกแผนที่
 LiteralText,SELECT RESIDENT,
 LiteralText,SELECT SQUARE,
+LiteralText,Select Workshop Preview Image,
 LiteralText,self,ตัวเอง
 LiteralText,Self menu,
 LiteralText,SELL,ขาย
@@ -3823,7 +3829,7 @@ LiteralText,SELL ALL,ขายทั้งหมด
 LiteralText,SEND,ส่ง
 LiteralText,Send me an email,ส่งเมล์มาหาฉัน
 LiteralText,Services,บริการ
-LiteralText,SET DIFFICULTY,เลือกความยาก
+LiteralText,SET CHALLENGE,เลือกความยาก
 LiteralText,set starting location,เลือกจุดเริ่มต้น
 LiteralText,Settings,ตั้งค่า
 LiteralText,sfx volume,ระดับเสียงเอฟเฟค
@@ -3998,6 +4004,8 @@ LiteralText,when untrapped,
 LiteralText,with demolition,ทำลาย
 LiteralText,WON'T EAT,ไม่กิน
 LiteralText,WORKBENCH MATERIALS,วัสดุโตะช่าง
+LiteralText,Workshop ID,
+LiteralText,Workshop ID must be blank or a valid number.,
 LiteralText,World,โลก
 LiteralText,WRONG WAY,ผิดทาง
 LiteralText,"You are playing as anonymous, please register!",คุณกำลังเล่นเป็นบุคคลนิรนาม โปรดสมัครสมาชิก

@@ -265,7 +265,7 @@ namespace Pathos
         if (IsShortened)
         {
           Level = Site.AddLevel(LevelIndex, Site.World.AddMap(LevelName, CastleWidth, CastleHeight));
-          Level.Map.SetDifficulty(LevelIndex);
+          Level.Map.SetChallenge(LevelIndex);
 
           Structure = CreateCastleLevel(Level);
           Plan = CastlePlan;
@@ -279,7 +279,7 @@ namespace Pathos
         else if (LevelIndex < CavernLevels)
         {
           Level = Site.AddLevel(LevelIndex, Site.World.AddMap(LevelName, CastleWidth, CastleHeight));
-          Level.Map.SetDifficulty(LevelIndex);
+          Level.Map.SetChallenge(LevelIndex);
 
           Structure = CreateCastleLevel(Level);
           Plan = CastlePlan;
@@ -287,7 +287,7 @@ namespace Pathos
         else if (LevelIndex < NetherLevels)
         {
           Level = Site.AddLevel(LevelIndex, Site.World.AddMap(LevelName, CavernWidth, CavernHeight));
-          Level.Map.SetDifficulty(LevelIndex);
+          Level.Map.SetChallenge(LevelIndex);
 
           Structure = CreateCavernLevel(Level);
           Plan = CavernPlan;
@@ -295,7 +295,7 @@ namespace Pathos
         else if (LevelIndex < FinaleIndex)
         {
           Level = Site.AddLevel(LevelIndex, Site.World.AddMap(LevelName, NetherWidth, NetherHeight));
-          Level.Map.SetDifficulty(LevelIndex);
+          Level.Map.SetChallenge(LevelIndex);
 
           Structure = CreateNetherLevel(Level);
           Plan = NetherPlan;
@@ -303,7 +303,7 @@ namespace Pathos
         else
         {
           Level = Site.AddLevel(LevelIndex, Site.World.AddMap(LevelName, FinaleWidth, FinaleHeight));
-          Level.Map.SetDifficulty(LevelIndex);
+          Level.Map.SetChallenge(LevelIndex);
 
           Structure = CreateFinaleLevel(Level);
           Plan = NetherPlan;
@@ -481,7 +481,7 @@ namespace Pathos
           Generator.PlaceFloor(ShopSquare, Codex.Grounds.wooden_floor);
       }
 
-      var ServantProbability = ShopList.SelectMany(S => S.ServantEntities).Distinct().Where(E => E.Difficulty <= ShopRoom.Map.Difficulty).ToProbability(E => (int)E.Frequency);
+      var ServantProbability = ShopList.SelectMany(S => S.ServantEntities).Distinct().Where(E => E.Challenge <= ShopRoom.Map.Challenge).ToProbability(E => (int)E.Frequency);
 
       if (ServantProbability.Checks.Count > 0)
       {
@@ -648,7 +648,7 @@ namespace Pathos
 
         case 9:
           // NOTE: this is now fair, because the animation squares are converted to marble, with a delay, before the square is animated.
-          var AnimateMaximum = TrickZone.Map.Difficulty;
+          var AnimateMaximum = TrickZone.Map.Challenge;
           var AnimateCount = 0;
           do
           {
@@ -674,7 +674,7 @@ namespace Pathos
 
             AnimateCount++;
           }
-          while (Chance.OneIn3.Hit() && AnimateCount < AnimateMaximum); // cap to difficulty of items in the room (very unlikely).
+          while (Chance.OneIn3.Hit() && AnimateCount < AnimateMaximum); // cap to challenge of items in the room (very unlikely).
           break;
 
         case 10:
@@ -714,7 +714,7 @@ namespace Pathos
 
         ZooZone.InsertTrigger().Add(Delay.Zero, Codex.Tricks.VisitZooArray[SelectZoo.Index]);
 
-        Generator.PlaceZoo(ZooZone.Squares, SelectZoo, Generator.MinimumDifficulty(ZooRoom.Map), Generator.MaximumDifficulty(ZooRoom.Map));
+        Generator.PlaceZoo(ZooZone.Squares, SelectZoo, Generator.MinimumChallenge(ZooRoom.Map), Generator.MaximumChallenge(ZooRoom.Map));
       }
     }
     private void CreateAtticRoom(DungeonRoom SourceRoom, Barrier SourceBarrier, Ground SourceGround)
@@ -757,7 +757,7 @@ namespace Pathos
 
         var AtticMap = Generator.Adventure.World.AddMap(AtticMapName, AtticWidth, AtticHeight);
         AtticMap.SetLevel(SourceMap.Level);
-        AtticMap.SetDifficulty(SourceMap.Difficulty); // match difficulty to source map.
+        AtticMap.SetChallenge(SourceMap.Challenge); // match challenge to source map.
         AtticMap.SetAtmosphere(Codex.Atmospheres.dungeon);
 
         var AtticStructure = new DungeonStructure(AtticMap);
@@ -956,7 +956,7 @@ namespace Pathos
 
       var CellarMap = Generator.Adventure.World.AddMap(CellarMapName, CellarWidth, CellarHeight);
       CellarMap.SetLevel(SourceMap.Level);
-      CellarMap.SetDifficulty(SourceMap.Difficulty);
+      CellarMap.SetChallenge(SourceMap.Challenge);
       CellarMap.SetAtmosphere(Codex.Atmospheres.dungeon);
 
       var CellarStructure = new DungeonStructure(CellarMap);
@@ -995,7 +995,7 @@ namespace Pathos
           var BossSquare = CellarRoom.GetFloorSquares().Where(Generator.CanPlaceCharacter).GetRandomOrNull();
           if (BossSquare != null)
           {
-            Generator.PlaceRandomCharacter(BossSquare, BossSquare.Map.Difficulty + 1, BossSquare.Map.Difficulty + 3);
+            Generator.PlaceRandomCharacter(BossSquare, BossSquare.Map.Challenge + 1, BossSquare.Map.Challenge + 3);
             if (BossSquare.Character != null)
               SnoozeCharacter(BossSquare.Character);
           }
@@ -1057,7 +1057,7 @@ namespace Pathos
 
       var CavesMap = Generator.Adventure.World.AddMap(CavesMapName, CavernSize * 1.d2().Roll(), CavernSize * 1.d2().Roll());
       CavesMap.SetLevel(SourceMap.Level);
-      CavesMap.SetDifficulty(SourceMap.Difficulty);
+      CavesMap.SetChallenge(SourceMap.Challenge);
       CavesMap.SetAtmosphere(Codex.Atmospheres.cavern);
 
       var CavesStructure = CreateCavern(CavesMap, CavesMap.Region);
@@ -1088,7 +1088,7 @@ namespace Pathos
 
       var TroveMap = Generator.Adventure.World.AddMap(TroveMapName, 5, 5);
       TroveMap.SetLevel(SourceMap.Level);
-      TroveMap.SetDifficulty(SourceMap.Difficulty);
+      TroveMap.SetChallenge(SourceMap.Challenge);
       TroveMap.SetAtmosphere(Codex.Atmospheres.dungeon);
 
       var TroveStructure = new DungeonStructure(TroveMap);
@@ -1279,7 +1279,7 @@ namespace Pathos
         else if (Chance.OneIn7.Hit())
           Generator.PlaceTrap(NookSquare, Revealed: false);
         else if (Chance.OneIn7.Hit())
-          Generator.PlaceRandomCharacter(NookSquare, AccessMap.Difficulty, AccessMap.Difficulty);
+          Generator.PlaceRandomCharacter(NookSquare, AccessMap.Challenge, AccessMap.Challenge);
         else if (Chance.OneIn7.Hit())
         {
           Block NookBlock;
@@ -1398,7 +1398,7 @@ namespace Pathos
     {
       Generator.PlaceRandomAsset(MazeSquare);
       Generator.DropCoins(MazeSquare, Generator.RandomCoinQuantity(MazeSquare) * 1.d5().Roll());
-      Generator.PlaceRandomCharacter(MazeSquare, MazeSquare.Map.Difficulty + 1, MazeSquare.Map.Difficulty + 3);
+      Generator.PlaceRandomCharacter(MazeSquare, MazeSquare.Map.Challenge + 1, MazeSquare.Map.Challenge + 3);
       if (MazeSquare.Character != null)
         SnoozeCharacter(MazeSquare.Character);
     }
@@ -1474,7 +1474,7 @@ namespace Pathos
       var DetailSquareList = FloorSquareList.Where(Generator.CanPlaceTrap).ToDistinctList();
 
       // traps.
-      Generator.PlaceRoomTraps(DetailSquareList, Map.Difficulty);
+      Generator.PlaceRoomTraps(DetailSquareList, Map.Challenge);
 
       // coins.
       Generator.PlaceRoomCoins(DetailSquareList);
@@ -1997,7 +1997,7 @@ namespace Pathos
     }
     private Probability<Zoo> GetZooProbability(Map Map)
     {
-      return Generator.GetZooProbability(Map.Difficulty);
+      return Generator.GetZooProbability(Map.Challenge);
     }
     private DungeonStructure CreateCastleLevel(Level CastleLevel)
     {
@@ -2481,7 +2481,7 @@ namespace Pathos
       TownHeight -= TownHeight % CavernSize;
 
       var TownMap = Generator.Adventure.World.AddMap(Generator.EscapedModuleTerm(NetHackTerms.Minetown), TownWidth, TownHeight);
-      TownMap.SetDifficulty(EntranceMap.Difficulty + 1);
+      TownMap.SetChallenge(EntranceMap.Challenge + 1);
       TownMap.SetAtmosphere(Codex.Atmospheres.civilisation);
 
       var TownLevel = MinesSite.AddLevel(MinesSite.Levels.Count + 1, TownMap);
@@ -2724,7 +2724,7 @@ namespace Pathos
                   // murdered by orcs.
                   DeferList.Add(() =>
                   {
-                    var ShopParty = Generator.PlaceHorde(Codex.Hordes.orc, Generator.MinimumDifficulty(TownSquare), Generator.MaximumDifficulty(TownSquare), () => Generator.CanPlaceCharacter(TownSquare) ? TownSquare : Generator.ExpandingFindSquare(TownSquare, 3));
+                    var ShopParty = Generator.PlaceHorde(Codex.Hordes.orc, Generator.MinimumChallenge(TownSquare), Generator.MaximumChallenge(TownSquare), () => Generator.CanPlaceCharacter(TownSquare) ? TownSquare : Generator.ExpandingFindSquare(TownSquare, 3));
                     if (ShopParty == null)
                       Generator.PlaceSpecificCharacter(TownSquare, Codex.Entities.orc_grunt);
                   });
@@ -2744,7 +2744,7 @@ namespace Pathos
 
               DeferList.Add(() =>
               {
-                var ShrineParty = Generator.PlaceHorde(Codex.Hordes.orc, Generator.MinimumDifficulty(TownSquare), Generator.MaximumDifficulty(TownSquare), () => Generator.CanPlaceCharacter(TownSquare) ? TownSquare : Generator.ExpandingFindSquare(TownSquare, 3));
+                var ShrineParty = Generator.PlaceHorde(Codex.Hordes.orc, Generator.MinimumChallenge(TownSquare), Generator.MaximumChallenge(TownSquare), () => Generator.CanPlaceCharacter(TownSquare) ? TownSquare : Generator.ExpandingFindSquare(TownSquare, 3));
                 if (ShrineParty == null)
                   Generator.PlaceSpecificCharacter(TownSquare, Codex.Entities.orc_grunt);
               });
@@ -2909,7 +2909,7 @@ namespace Pathos
           MinesGrid.Rotate90Degrees();
 
         var MinesMap = Generator.Adventure.World.AddMap(LevelMapName, MinesGrid.Width, MinesGrid.Height);
-        MinesMap.SetDifficulty(TownMap.Difficulty + Level.Number);
+        MinesMap.SetChallenge(TownMap.Challenge + Level.Number);
         MinesMap.SetAtmosphere(Codex.Atmospheres.cavern);
 
         var MinesStructure = new DungeonStructure(MinesMap);
@@ -3096,7 +3096,7 @@ namespace Pathos
 
                 if (KingCharacter != null)
                 {
-                  var KingPromotion = MinesMap.Difficulty - KingCharacter.Level + 5;
+                  var KingPromotion = MinesMap.Challenge - KingCharacter.Level + 5;
                   if (KingPromotion > 0)
                     Generator.PromoteCharacter(KingCharacter, KingPromotion);
 
@@ -3210,7 +3210,7 @@ namespace Pathos
 
       var QuestSite = Quest.World.Sites.Single();
       var QuestStart = Quest.World.Start;
-      var QuestDifficulty = NextLevelSquare.Map.Difficulty + 1;
+      var QuestChallenge = NextLevelSquare.Map.Challenge + 1;
 
       NextLevelSquare.Passage.SetDestination(QuestStart);
       QuestStart.Passage.SetDestination(NextLevelSquare);
@@ -3315,7 +3315,7 @@ namespace Pathos
               else
               {
                 // promote the dwarf king as needed.
-                var UnderPromotion = UnderMap.Difficulty - UnderCharacter.Level + 5;
+                var UnderPromotion = UnderMap.Challenge - UnderCharacter.Level + 5;
                 if (UnderPromotion > 0)
                   Generator.PromoteCharacter(UnderCharacter, UnderPromotion);
 
@@ -3360,7 +3360,7 @@ namespace Pathos
       foreach (var QuestLevel in QuestSite.Levels)
       {
         var UnderMap = QuestLevel.Map;
-        UnderMap.SetDifficulty(QuestDifficulty + QuestLevel.Index);
+        UnderMap.SetChallenge(QuestChallenge + QuestLevel.Index);
         UnderMap.SetTerminal(QuestLevel == QuestSite.LastLevel);
 
         Generator.Adventure.World.AddMap(UnderMap);
@@ -3378,7 +3378,7 @@ namespace Pathos
 
         foreach (var QuestMap in QuestLevel.GetMaps().Except(UnderMap))
         {
-          QuestMap.SetDifficulty(UnderMap.Difficulty);
+          QuestMap.SetChallenge(UnderMap.Challenge);
 
           Generator.Adventure.World.AddMap(QuestMap);
 
@@ -3843,7 +3843,7 @@ namespace Pathos
 
                 // prison.
                 var PrisonSquare = FinaleMap.GetSquares(FinalVaultRegion.Reduce(1)).ToArray().GetRandom();
-                Generator.PlaceRandomCharacter(PrisonSquare, FinaleMap.Difficulty, FinaleMap.Difficulty + 5);
+                Generator.PlaceRandomCharacter(PrisonSquare, FinaleMap.Challenge, FinaleMap.Challenge + 5);
                 break;
 
               default:
@@ -3861,8 +3861,8 @@ namespace Pathos
       var UniqueEntityList = Codex.Entities.List.Where(E => E.IsUnique).ToDistinctList();
 
 #if DEBUG
-      //foreach (var Unique in UniqueEntityList.OrderBy(E => E.Difficulty))
-      //  Debug.WriteLine(Unique.Difficulty.ToString("00") + " " + Unique.Name);
+      //foreach (var Unique in UniqueEntityList.OrderBy(E => E.Challenge))
+      //  Debug.WriteLine(Unique.Challenge.ToString("00") + " " + Unique.Name);
 #endif
 
       var UniqueEntity = UniqueEntityList.GetRandomOrNull();
@@ -3944,7 +3944,7 @@ namespace Pathos
 
       var QuestSite = Quest.World.Sites.Single();
       var QuestStart = Quest.World.Start;
-      var QuestDifficulty = AtticRoom.Map.Difficulty + 1;
+      var QuestChallenge = AtticRoom.Map.Challenge + 1;
 
       const int QuestColumns = 5;
       const int QuestRows = 5;
@@ -3979,7 +3979,7 @@ namespace Pathos
       Debug.Assert(QuestSite.Levels.Count == PointList.Count);
 
       var ChamberMap = Generator.Adventure.World.AddMap(Generator.EscapedModuleTerm(NetHackTerms.Lost_Chambers), TotalWidth, TotalHeight);
-      ChamberMap.SetDifficulty(QuestDifficulty);
+      ChamberMap.SetChallenge(QuestChallenge);
       ChamberMap.SetAtmosphere(Codex.Atmospheres.nether);
       ChamberMap.SetTerminal(true);
 
@@ -4090,7 +4090,7 @@ namespace Pathos
 
         if (BossCharacter != null)
         {
-          var BossPromotion = ChamberMap.Difficulty - BossCharacter.Level + 5;
+          var BossPromotion = ChamberMap.Challenge - BossCharacter.Level + 5;
           if (BossPromotion > 0)
             Generator.PromoteCharacter(BossCharacter, BossPromotion);
 
@@ -4193,7 +4193,7 @@ namespace Pathos
       {
         var LabyrinthSize = BaseSize * LevelIndex;
         var LabyrinthMap = Generator.Adventure.World.AddMap(Generator.EscapedModuleTerm(NetHackTerms.Labyrinth) + " " + LevelIndex, LabyrinthSize, LabyrinthSize);
-        LabyrinthMap.SetDifficulty(EntranceMap.Difficulty + 1);
+        LabyrinthMap.SetChallenge(EntranceMap.Challenge + 1);
         LabyrinthMap.SetAtmosphere(Codex.Atmospheres.nether);
         LabyrinthMap.SetTerminal(LevelIndex == LevelCount);
 
@@ -4268,7 +4268,7 @@ namespace Pathos
 
       if (BossCharacter != null)
       {
-        var BossPromotion = EntranceMap.Difficulty - BossCharacter.Level + 5;
+        var BossPromotion = EntranceMap.Challenge - BossCharacter.Level + 5;
         if (BossPromotion > 0)
           Generator.PromoteCharacter(BossCharacter, BossPromotion);
 
@@ -4361,7 +4361,7 @@ namespace Pathos
           return false;
 
         var SokobanMap = Generator.Adventure.World.AddMap(LevelMapName, SpecialGrid.Width, SpecialGrid.Height);
-        SokobanMap.SetDifficulty(MazeMap.Difficulty + SpecialLevel.Number);
+        SokobanMap.SetChallenge(MazeMap.Challenge + SpecialLevel.Number);
         SokobanMap.SetAtmosphere(Codex.Atmospheres.dungeon);
 
         if (SpecialLevel == SokobanLevelArray.First())
@@ -4611,7 +4611,7 @@ namespace Pathos
 
       var FortSoldierArray = FortEntities.List.Where(E => E.Startup.HasSkill(Codex.Skills.firearms) && !E.IsMercenary && E.IsEncounter).OrderBy(E => E.Level).ToArray();
       // possible from level 8 onwards (soldier is level 8).
-      Debug.Assert(FortSoldierArray.Length > 0 && FortSoldierArray.Min(E => E.Difficulty) <= VaultRoom.Map.Difficulty);
+      Debug.Assert(FortSoldierArray.Length > 0 && FortSoldierArray.Min(E => E.Challenge) <= VaultRoom.Map.Challenge);
 
       var FortFirearmArray = FortItems.List.Where(I => I.Weapon != null && I.IsAbolitionCandidate() && !I.Grade.Unique && I.Price > Gold.One).ToArray();
 
@@ -4632,7 +4632,7 @@ namespace Pathos
       var FortWidth = FortGrid.Width;
       var FortHeight = FortGrid.Height;
       var FortMap = Generator.Adventure.World.AddMap(Generator.EscapedModuleTerm(NetHackTerms.Fort_Ludios), FortWidth, FortHeight);
-      FortMap.SetDifficulty(VaultMap.Difficulty);
+      FortMap.SetChallenge(VaultMap.Challenge);
       FortMap.SetAtmosphere(Codex.Atmospheres.civilisation);
 
       var FortLevel = FortSite.AddLevel(1, FortMap);
@@ -4643,11 +4643,11 @@ namespace Pathos
       var FortPathGround = Codex.Grounds.stone_path;
       var FortWaterGround = Codex.Grounds.water;
 
-      var FortSoldierMaxChallenge = FortSoldierArray.Max(E => E.Challenge);
+      var FortSoldierMaxChallenge = FortSoldierArray.Max(E => E.RewardXP);
       var FortFirearmMaxEssence = FortFirearmArray.Max(I => I.Essence);
 
       // NOTE: deliberately zero probability for the highest level soldier to be generated.
-      var FortSoldierProbability = FortSoldierArray.ToProbability(E => FortSoldierMaxChallenge - E.Challenge);
+      var FortSoldierProbability = FortSoldierArray.ToProbability(E => FortSoldierMaxChallenge - E.RewardXP);
       var FortGemProbability = FortItems.List.Where(I => I.Type == ItemType.Gem && I.Price > Gold.One && !I.Grade.Unique).ToProbability(I => I.Rarity);
       var FortFirearmProbability = FortFirearmArray.ToProbability(I => (FortFirearmMaxEssence - I.Essence).GetUnits() + 1);
       var FortDogProbability = new[] { FortEntities.pit_bull, FortEntities.large_dog, FortEntities.dog, FortEntities.death_dog, FortEntities.hell_hound }.ToProbability(I => (int)I.Frequency);
@@ -4824,7 +4824,7 @@ namespace Pathos
               var FortCharacter = FortSquare.Character;
               if (FortCharacter != null)
               {
-                var FortPromotion = FortMap.Difficulty - FortCharacter.Level + 5;
+                var FortPromotion = FortMap.Challenge - FortCharacter.Level + 5;
                 if (FortPromotion > 0)
                   Generator.PromoteCharacter(FortCharacter, FortPromotion);
 
@@ -4894,7 +4894,7 @@ namespace Pathos
       var CacheWidth = 12;
       var CacheHeight = 12;
       var CacheMap = Generator.Adventure.World.AddMap(Generator.EscapedModuleTerm(NetHackTerms.Fort_Ludios_Cache), CacheWidth, CacheHeight);
-      CacheMap.SetDifficulty(VaultMap.Difficulty);
+      CacheMap.SetChallenge(VaultMap.Challenge);
       CacheMap.SetTerminal(true);
       CacheMap.SetAtmosphere(Codex.Atmospheres.civilisation);
 
@@ -5048,7 +5048,7 @@ namespace Pathos
 
       var KingdomSite = Generator.Adventure.World.AddSite(Generator.EscapedModuleTerm(NetHackTerms.Elf_Kingdom));
 
-      var KingdomDifficulty = EntryRoom.Map.Difficulty + 1;
+      var KingdomChallenge = EntryRoom.Map.Challenge + 1;
 
       var TownParty = Generator.NewParty(Leader: null);
 
@@ -5202,7 +5202,7 @@ namespace Pathos
             // the elf king is powerful.
             var KingCharacter = KingdomSquare.Character;
 
-            var KingPromotion = KingdomMap.Difficulty - KingCharacter.Level + 5;
+            var KingPromotion = KingdomMap.Challenge - KingCharacter.Level + 5;
             if (KingPromotion > 0)
               Generator.PromoteCharacter(KingCharacter, KingPromotion);
 
@@ -5292,7 +5292,7 @@ namespace Pathos
       foreach (var QuestLevel in QuestSite.Levels)
       {
         var KingdomMap = QuestLevel.Map;
-        KingdomMap.SetDifficulty(KingdomDifficulty + QuestLevel.Index);
+        KingdomMap.SetChallenge(KingdomChallenge + QuestLevel.Index);
         KingdomMap.SetAtmosphere(Codex.Atmospheres.forest);
         KingdomMap.SetTerminal(QuestLevel == QuestSite.LastLevel);
 
@@ -5307,7 +5307,7 @@ namespace Pathos
 
         foreach (var QuestMap in QuestLevel.GetMaps().Except(KingdomMap))
         {
-          QuestMap.SetDifficulty(KingdomMap.Difficulty);
+          QuestMap.SetChallenge(KingdomMap.Challenge);
           QuestMap.SetAtmosphere(Codex.Atmospheres.civilisation);
 
           Generator.Adventure.World.AddMap(QuestMap);
@@ -5356,7 +5356,7 @@ namespace Pathos
 
       var LairSite = Generator.Adventure.World.AddSite(Generator.EscapedModuleTerm(NetHackTerms.Medusa_Lair));
 
-      var LairDifficulty = EntryRoom.Map.Difficulty + 1;
+      var LairChallenge = EntryRoom.Map.Challenge + 1;
 
       var MercenaryProbability = Codex.Entities.List.Where(E => E.IsMercenary && E.IsEncounter).ToProbability(E => (int)E.Frequency);
 
@@ -5383,7 +5383,7 @@ namespace Pathos
       {
         var LairMap = QuestLevel.Map;
         LairMap.SetName(Generator.EscapedModuleTerm(NetHackTerms.Medusa_Lair) + " " + QuestLevel.Index);
-        LairMap.SetDifficulty(LairDifficulty + QuestLevel.Index);
+        LairMap.SetChallenge(LairChallenge + QuestLevel.Index);
         LairMap.SetAtmosphere(Codex.Atmospheres.forest);
         LairMap.SetTerminal(QuestLevel == QuestSite.LastLevel);
 
@@ -5434,7 +5434,7 @@ namespace Pathos
           var LairCharacter = LairSquare.Character;
           if (LairCharacter != null && LairCharacter.Entity == Codex.Entities.medusa)
           {
-            var LairPromotion = LairMap.Difficulty - LairCharacter.Level + 5;
+            var LairPromotion = LairMap.Challenge - LairCharacter.Level + 5;
             if (LairPromotion > 0)
               Generator.PromoteCharacter(LairCharacter, LairPromotion);
 
@@ -5516,7 +5516,7 @@ namespace Pathos
 
       var MarketSite = Generator.Adventure.World.AddSite(Generator.EscapedModuleTerm(NetHackTerms.Black_Market));
 
-      var MarketDifficulty = EntryRoom.Map.Difficulty + 1;
+      var MarketChallenge = EntryRoom.Map.Challenge + 1;
 
       var MercenaryProbability = Codex.Entities.List.Where(E => E.IsMercenary && E.IsEncounter).ToProbability(E => E.Level); // higher level ones are preferred.
 
@@ -5539,7 +5539,7 @@ namespace Pathos
 
       var MarketMap = QuestLevel.Map;
       MarketMap.SetName(Generator.EscapedModuleTerm(NetHackTerms.Black_Market));
-      MarketMap.SetDifficulty(MarketDifficulty + QuestLevel.Index);
+      MarketMap.SetChallenge(MarketChallenge + QuestLevel.Index);
       MarketMap.SetAtmosphere(Codex.Atmospheres.civilisation);
       MarketMap.SetTerminal(true);
 
@@ -5637,13 +5637,13 @@ namespace Pathos
 
       var TowerSite = Generator.Adventure.World.AddSite(Generator.EscapedModuleTerm(NetHackTerms.Lich_Tower));
 
-      var TowerDifficulty = AtticRoom.Map.Difficulty;
+      var TowerChallenge = AtticRoom.Map.Challenge;
 
       foreach (var QuestLevel in QuestSite.Levels)
       {
         var TowerMap = QuestLevel.Map;
         TowerMap.SetName(Generator.EscapedModuleTerm(NetHackTerms.Lich_Tower) + " " + QuestLevel.Index);
-        TowerMap.SetDifficulty(TowerDifficulty + (QuestSite.Levels.Count - QuestLevel.Index));
+        TowerMap.SetChallenge(TowerChallenge + (QuestSite.Levels.Count - QuestLevel.Index));
         TowerMap.SetAtmosphere(Codex.Atmospheres.dungeon);
 
         Generator.Adventure.World.AddMap(TowerMap);
@@ -5692,7 +5692,7 @@ namespace Pathos
           var TowerCharacter = TowerSquare.Character;
           if (TowerCharacter != null && TowerCharacter.Entity == Codex.Entities.dracolich)
           {
-            var TowerPromotion = TowerDifficulty - TowerCharacter.Level + 5;
+            var TowerPromotion = TowerChallenge - TowerCharacter.Level + 5;
             if (TowerPromotion > 0)
               Generator.PromoteCharacter(TowerCharacter, TowerPromotion);
 
@@ -5765,7 +5765,7 @@ namespace Pathos
       var AbyssSite = Generator.Adventure.World.AddSite(Generator.EscapedModuleTerm(NetHackTerms.Abyss));
       AbyssSite.SetWarped(true); // prevent this site from being warped.
 
-      var AbyssDifficulty = PortalSquare.Map.Difficulty + 1;
+      var AbyssChallenge = PortalSquare.Map.Challenge + 1;
 
       Generator.PlacePassage(PortalSquare, Codex.Portals.rift, QuestStart);
       Generator.PlacePassage(QuestStart, Codex.Portals.rift, PortalSquare);
@@ -5869,7 +5869,7 @@ namespace Pathos
       {
         var AbyssMap = QuestLevel.Map;
         AbyssMap.SetName(Generator.EscapedModuleTerm(AbyssMap.Name));
-        AbyssMap.SetDifficulty(AbyssDifficulty + (QuestSite.Levels.Count - QuestLevel.Index));
+        AbyssMap.SetChallenge(AbyssChallenge + (QuestSite.Levels.Count - QuestLevel.Index));
         AbyssMap.SetAtmosphere(Codex.Atmospheres.nether);
         AbyssMap.SetTerminal(QuestLevel == QuestSite.LastLevel);
 
@@ -5885,7 +5885,7 @@ namespace Pathos
         foreach (var QuestMap in QuestLevel.GetMaps().Except(AbyssMap))
         {
           QuestMap.SetName(Generator.EscapedModuleTerm(QuestMap.Name));
-          QuestMap.SetDifficulty(AbyssMap.Difficulty);
+          QuestMap.SetChallenge(AbyssMap.Challenge);
           QuestMap.SetAtmosphere(AbyssMap.Atmosphere);
           QuestMap.SetTerminal(AbyssMap.Terminal);
 

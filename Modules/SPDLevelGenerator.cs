@@ -397,7 +397,7 @@ namespace Pathos
 
       SPDDebug.generator.PlacePermanentWall(Entrance, SPDDebug.codex.Barriers.iron_bars, WallSegment.Cross);
       SPDDebug.generator.PlacePermanentWall(Exit, SPDDebug.codex.Barriers.iron_bars, WallSegment.Cross);
-      SetDifficulty();
+      SetChallenge();
       AddTriggers();
 
       SPDDebug.currentmap.pathosMap.AddFullArea();
@@ -737,7 +737,7 @@ namespace Pathos
       var thisLevel = SPDDebug.mainSite.AddLevel(SPDDebug.currentmap.depth, SPDDebug.currentmap.pathosMap);
       thisLevel.SetTransitions(SPDDebug.currentmap.pathosMap[SPDDebug.currentmap.entrance.x, SPDDebug.currentmap.entrance.y], SPDDebug.currentmap.pathosMap[SPDDebug.currentmap.exit.x, SPDDebug.currentmap.exit.y]);
       AddZones();
-      SetDifficulty();
+      SetChallenge();
       PutBlocks();
       PutFacilities();
       PutItems();
@@ -774,19 +774,19 @@ namespace Pathos
 
       SPDDebug.currentmap.pathosMap.AddFullArea();
     }
-    private void SetDifficulty()
+    private void SetChallenge()
     {
       var Depth = SPDDebug.currentmap.depth;
 
-      int Difficulty;
-      if (SPDDebug.currentmap.depth < 3) Difficulty = Depth * 2;
-      else if (SPDDebug.currentmap.depth < 11) Difficulty = Depth + 3;
-      else if (SPDDebug.currentmap.depth < 21) Difficulty = Depth + 3 + Convert.ToInt32(0.5 * (Depth - 10));
-      else Difficulty = 28 + Convert.ToInt32(2.5 * (Depth - 20));
+      int Challenge;
+      if (SPDDebug.currentmap.depth < 3) Challenge = Depth * 2;
+      else if (SPDDebug.currentmap.depth < 11) Challenge = Depth + 3;
+      else if (SPDDebug.currentmap.depth < 21) Challenge = Depth + 3 + Convert.ToInt32(0.5 * (Depth - 10));
+      else Challenge = 28 + Convert.ToInt32(2.5 * (Depth - 20));
 
-      SPDDebug.currentmap.pathosMap.SetDifficulty(Depth);
+      SPDDebug.currentmap.pathosMap.SetChallenge(Depth);
       foreach (var currentZone in SPDDebug.currentmap.pathosMap.Zones)
-        currentZone.SetDifficulty(Difficulty);
+        currentZone.SetChallenge(Challenge);
     }
     private void AddTriggers()
     {
@@ -796,7 +796,7 @@ namespace Pathos
 
       for (var i = 0; i < 8; i++)
       {
-        trigger.Add(i == 0 ? Delay.Zero : Delay.FromTurns(2000), SPDDebug.codex.Tricks.overwhelm_difficulty);
+        trigger.Add(i == 0 ? Delay.Zero : Delay.FromTurns(2000), SPDDebug.codex.Tricks.overwhelm_challenge);
 
         if (IsBossLevel(SPDDebug.currentmap.depth))
         {
@@ -1329,7 +1329,7 @@ namespace Pathos
       do
       {
         deviceType = SPDGameList.RandomDevice();
-      } while (deviceType.Difficulty > SPDDebug.currentmap.depth + 3 || DeviceForbidden(deviceType) || deviceType == SPDDebug.codex.Devices.alarm_trap);
+      } while (deviceType.Challenge > SPDDebug.currentmap.depth + 3 || DeviceForbidden(deviceType) || deviceType == SPDDebug.codex.Devices.alarm_trap);
 
       foreach (var trap in SPDDebug.currentmap.traps)
       {
@@ -1377,7 +1377,7 @@ namespace Pathos
       do
       {
         device = SPDGameList.RandomDevice();
-      } while (device.Difficulty > SPDDebug.currentmap.depth + 3 || DeviceForbidden(device));
+      } while (device.Challenge > SPDDebug.currentmap.depth + 3 || DeviceForbidden(device));
 
       return device;
     }

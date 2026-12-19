@@ -2045,6 +2045,7 @@ FormatText,{MotionPresentName} {AssetName} with which item?,{MotionPresentName} 
 FormatText,{MotionPresentName} {FeatureName} which direction?,{MotionPresentName} {FeatureName} w którą stronę?
 FormatText,{MotionPresentName} which item on {FeatureName}?,{MotionPresentName} który element na {FeatureName}?
 FormatText,{Mount:CharacterName} mounted {Steed:CharacterName},{Mount:CharacterName} dosiadł {Steed:CharacterName}
+FormatText,{Points} XP,
 FormatText,{Prisoner:CharacterName} {BlockName},{Prisoner:CharacterName} {BlockName}
 FormatText,{QualificationName} cast,{QualificationName} cast
 FormatText,{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges},{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges}
@@ -3133,7 +3134,7 @@ LiteralText,actions,działania
 LiteralText,ADD LEVEL,Dodaj level
 LiteralText,Add new adventurer,Dodaj nowego poszukiwacza przygód
 LiteralText,ADJUST,ADJUST
-LiteralText,adjust difficulty,dostosuj poziom trudności
+LiteralText,adjust challenge,dostosuj poziom trudności
 LiteralText,adventurer,poszukiwacz przygówd
 LiteralText,afflict,dolega
 LiteralText,AFFLICTED,CHORY
@@ -3226,6 +3227,7 @@ LiteralText,CAST SPELLS,RZUCAJ CZARY
 LiteralText,challenge,wyzwanie
 LiteralText,CHAMPION,CHAMPION
 LiteralText,Change,
+LiteralText,Change note,
 LiteralText,Character,Postać
 LiteralText,charged items,pozycje obciążone
 LiteralText,check for updates?,sprawdzić aktualizacje?
@@ -3315,6 +3317,7 @@ LiteralText,DEMOTE,degraduj
 LiteralText,depth,głębokość
 LiteralText,Descend,
 LiteralText,DESCEND TO NEXT LEVEL,ZEJŚCIE DO NASTĘPNEGO POZIOMU
+LiteralText,Description,
 LiteralText,destination,miejsce docelowe
 LiteralText,destroy,zniszcz
 LiteralText,detect,odkryj
@@ -3327,7 +3330,6 @@ LiteralText,DIALOGUE,DIALOG
 LiteralText,dialogue?,dialog?
 LiteralText,DID NOT RANK,NIE ZOSTAŁ ZALICZONY
 LiteralText,diet,dieta
-LiteralText,difficulty,trudność
 LiteralText,digging,kopanie
 LiteralText,Disable ambient sounds,wyłączenie dźwięków otoczenia
 LiteralText,Disable auto save on transition,Wyłączenie automatycznego zapisywania przy przejściu
@@ -3612,6 +3614,7 @@ LiteralText,no allies,brak sojuszników
 LiteralText,no ambient sounds,brak dźwięków otoczenia
 LiteralText,No appropriate items available,Brak odpowiednich elementów
 LiteralText,No key,
+LiteralText,no link selected,
 LiteralText,no records found,nie znaleziono wpisów
 LiteralText,no resistances,brak oporów
 LiteralText,no talents,brak talentów
@@ -3684,6 +3687,8 @@ LiteralText,Pray,Modlitwa
 LiteralText,preservation,konserwacja
 LiteralText,Press a button to assign it to this command.,
 LiteralText,Prevent revenant levels,zapobiec poziomom zemsty
+LiteralText,Preview image,
+LiteralText,Preview image must be less than 1MB.,
 LiteralText,Previous character,
 LiteralText,prisoner,więzień
 LiteralText,probability,prawdopodobieństwo
@@ -3816,6 +3821,7 @@ LiteralText,SELECT ITEM,WYBIERZ PRZEDMIOT
 LiteralText,SELECT MAP,WYBIERZ MAPE
 LiteralText,SELECT RESIDENT,WYBIERZ MIESZKAŃCA
 LiteralText,SELECT SQUARE,WYBIERZ KWADRAT
+LiteralText,Select Workshop Preview Image,
 LiteralText,self,sobie
 LiteralText,Self menu,
 LiteralText,SELL,SPRZEDAJ
@@ -3823,7 +3829,7 @@ LiteralText,SELL ALL,SPRZEDAJ WSZYSTKO
 LiteralText,SEND,WYŚLIJ
 LiteralText,Send me an email,wyślij email do mnie
 LiteralText,Services,Usługi
-LiteralText,SET DIFFICULTY,ZMIEŃ POZIOM TRUDNOŚCI
+LiteralText,SET CHALLENGE,ZMIEŃ POZIOM TRUDNOŚCI
 LiteralText,set starting location,zmien lokacje startową
 LiteralText,Settings,Ustawienia
 LiteralText,sfx volume,sfx volume
@@ -3998,6 +4004,8 @@ LiteralText,when untrapped,gdy nie jest uwięziony
 LiteralText,with demolition,zniszczenia
 LiteralText,WON'T EAT,nie chce jeść
 LiteralText,WORKBENCH MATERIALS,MATERIAŁY NA STÓŁ WARSZTATOWY
+LiteralText,Workshop ID,
+LiteralText,Workshop ID must be blank or a valid number.,
 LiteralText,World,Świat
 LiteralText,WRONG WAY,ZŁA DROGA
 LiteralText,"You are playing as anonymous, please register!","Grasz jako anonimowy, proszę się zarejestrować!."

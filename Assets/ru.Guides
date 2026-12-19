@@ -286,9 +286,9 @@
 . There are other magical items and spells that can be used to unlock.; Есть и другие магические предметы и заклинания, которые могут быть использованы для открывания.
 
 # Traps; Ловушки
-. Traps have a difficulty rating that reflects the lethality of the device.; Ловушки имеют рейтинг сложности, который отражает их смертоносность.
-. This difficulty rating is also the minimum dungeon level the trap can be generated.; Рейтинг сложности также показывает минимальный уровень подземелья, на котором ловушка может быть сгенерирована.
-. The chance to untrap is calculated from the difficulty of the device against your skill and dexterity modifier.; Шанс обезвреживания ловушки рассчитывается в зависимости от её сложности, вашего навыка взлома и модификатора ловкости.
+. Traps have a challenge rating that reflects the lethality of the device.; Ловушки имеют рейтинг сложности, который отражает их смертоносность.
+. This challenge rating is also the minimum dungeon level the trap can be generated.; Рейтинг сложности также показывает минимальный уровень подземелья, на котором ловушка может быть сгенерирована.
+. The chance to untrap is calculated from the challenge of the device against your skill and dexterity modifier.; Шанс обезвреживания ловушки рассчитывается в зависимости от её сложности, вашего навыка взлома и модификатора ловкости.
 . If you have any transients such as fumbling, blindness, stunned, confusion or hallucination, you will find it harder to untrap.; Если вы находитесь под влиянием негативного свойства, например неуклюжесть, слепота, оглушение, смятение или галлюцинации, обезвредить ловушку будет сложнее.
 . Untrapping requires you to move into the square.; Обезвреживание ловушки должно сопровождаться передвижением на клетку с ней.
 . A failure to untrap will cause it to be triggered.; Неудача в её обезвреживании приведёт к её срабатыванию.
@@ -375,6 +375,12 @@
 . They will be as tough as you were at full health and may be quite challenging at times.; Этот восставший будет обладать всеми вашими способностями, и временами вам придётся сложно.
 . It is possible to die on a revenant level and your next character may have two revenants to deal with.; Если вы умрёте на уровне с восставшим, ваш следующий персонаж может столкнуться сразу с двумя восставшими.
 . Level 1 will never create a revenant.; На первом уровне подземелья восставшие не появляются.
+
+# Achievements;
+. Achievements are tracked per run and contribute to your fame score.;
+. This following list explains the requirements for unlocking each achievement.;
+/
+` {AchievementName}: {AchievementDescription};
 
 # Fame; Слава
 . Fame is calculated by the following formula.; Слава рассчитывается по следующей формуле:

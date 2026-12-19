@@ -2045,6 +2045,7 @@ FormatText,{MotionPresentName} {AssetName} with which item?,{MotionPresentName} 
 FormatText,{MotionPresentName} {FeatureName} which direction?,{MotionPresentName} {FeatureName} u kom pravcu?
 FormatText,{MotionPresentName} which item on {FeatureName}?,{MotionPresentName} koja stavka na {FeatureName}?
 FormatText,{Mount:CharacterName} mounted {Steed:CharacterName},{Mount:CharacterName} je uzjahao {Steed:CharacterName}
+FormatText,{Points} XP,
 FormatText,{Prisoner:CharacterName} {BlockName},{Prisoner:CharacterName} {BlockName}
 FormatText,{QualificationName} cast,{QualificationName} baca
 FormatText,{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges},{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges}
@@ -3133,7 +3134,7 @@ LiteralText,actions,akcije
 LiteralText,ADD LEVEL,DODAJ NIVO
 LiteralText,Add new adventurer,Dodaj novog avanturistu
 LiteralText,ADJUST,PODESI
-LiteralText,adjust difficulty,podesi težinu
+LiteralText,adjust challenge,podesi težinu
 LiteralText,adventurer,avanturista
 LiteralText,afflict,naneti štetu
 LiteralText,AFFLICTED,POGOĐEN
@@ -3226,6 +3227,7 @@ LiteralText,CAST SPELLS,BACI MAGIJE
 LiteralText,challenge,izazov
 LiteralText,CHAMPION,ŠAMPION
 LiteralText,Change,
+LiteralText,Change note,
 LiteralText,Character,Karakter
 LiteralText,charged items,napunjene stavke
 LiteralText,check for updates?,proveriti ažuriranja?
@@ -3315,6 +3317,7 @@ LiteralText,DEMOTE,SNIZITI ČIN
 LiteralText,depth,dubina
 LiteralText,Descend,
 LiteralText,DESCEND TO NEXT LEVEL,SIĐITE NA SLEDEĆI NIVO
+LiteralText,Description,
 LiteralText,destination,destinacija
 LiteralText,destroy,uništiti
 LiteralText,detect,otkriti
@@ -3327,7 +3330,6 @@ LiteralText,DIALOGUE,DIJALOG
 LiteralText,dialogue?,dijalog_
 LiteralText,DID NOT RANK,NIJE RANGOVANO
 LiteralText,diet,dijeta
-LiteralText,difficulty,težina
 LiteralText,digging,kopa
 LiteralText,Disable ambient sounds,onemogućite ambijentalne zvukove
 LiteralText,Disable auto save on transition,Onemogućite automatsko memorisanje na prelazu
@@ -3612,6 +3614,7 @@ LiteralText,no allies,nema saveznika
 LiteralText,no ambient sounds,nema ambijentalnih zvukova
 LiteralText,No appropriate items available,Nema dostupnih odgovarajućih artikala
 LiteralText,No key,
+LiteralText,no link selected,
 LiteralText,no records found,nije pronađen nijedan zapis
 LiteralText,no resistances,nema otpora
 LiteralText,no talents,nema talenata
@@ -3684,6 +3687,8 @@ LiteralText,Pray,Molite se
 LiteralText,preservation,očuvanje
 LiteralText,Press a button to assign it to this command.,
 LiteralText,Prevent revenant levels,sprečiti revenant nivoe
+LiteralText,Preview image,
+LiteralText,Preview image must be less than 1MB.,
 LiteralText,Previous character,
 LiteralText,prisoner,zatvorenik
 LiteralText,probability,verovatnoća
@@ -3816,6 +3821,7 @@ LiteralText,SELECT ITEM,IZABERITE STAVKU
 LiteralText,SELECT MAP,IZABERITE MAPU
 LiteralText,SELECT RESIDENT,ODABERI ČLANA ZAJEDNICE
 LiteralText,SELECT SQUARE,IZABERITE KVADRAT
+LiteralText,Select Workshop Preview Image,
 LiteralText,self,sebe
 LiteralText,Self menu,
 LiteralText,SELL,PRODAJTE
@@ -3823,7 +3829,7 @@ LiteralText,SELL ALL,PRODAJTE SVE
 LiteralText,SEND,POŠALJITE
 LiteralText,Send me an email,Pošaljite mi email
 LiteralText,Services,Usluge
-LiteralText,SET DIFFICULTY,NAMESTITE TEŽINU
+LiteralText,SET CHALLENGE,NAMESTITE TEŽINU
 LiteralText,set starting location,postavite početnu lokaciju
 LiteralText,Settings,Podešavanja
 LiteralText,sfx volume,sfx jačina
@@ -3998,6 +4004,8 @@ LiteralText,when untrapped,kada se izbavi iz zamke
 LiteralText,with demolition,sa rušenjem
 LiteralText,WON'T EAT,NEĆE DA JEDE
 LiteralText,WORKBENCH MATERIALS,MATERIJALI ZA RADNI STO
+LiteralText,Workshop ID,
+LiteralText,Workshop ID must be blank or a valid number.,
 LiteralText,World,Svet
 LiteralText,WRONG WAY,POGREŠAN PUT
 LiteralText,"You are playing as anonymous, please register!","Igrate kao anonimni, molimo vas da se registrujete!"

@@ -1215,7 +1215,7 @@ namespace Pathos
       UsedSonicSet.Add(Manifest.Sonics.Hit);
       UsedSonicSet.Add(Manifest.Sonics.Miss);
 
-      UsedSonicSet.Add(Codex.Sonics.foreboding); // used in AdjustDifficultyEffects
+      UsedSonicSet.Add(Codex.Sonics.foreboding); // used in AdjustChallengeEffect
       UsedSonicSet.Add(Codex.Sonics.introduction); // used in modules.
       UsedSonicSet.Add(Codex.Sonics.conclusion); // used in modules.
 

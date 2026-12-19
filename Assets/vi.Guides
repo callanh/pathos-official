@@ -286,9 +286,9 @@
 . There are other magical items and spells that can be used to unlock.; Có những vật phẩm và phép thuật có thể được sử dụng cho việc mở khóa.
 
 # Traps; Cạm bẫy
-. Traps have a difficulty rating that reflects the lethality of the device.; Bẫy có các xếp hạng độ khó phản ánh khả năng gây chết người của thiết bị.
-. This difficulty rating is also the minimum dungeon level the trap can be generated.; Xếp hạng độ khó này cũng là tầng hầm ngục tối thiểu mà cái bẫy có thể được tạo ra.
-. The chance to untrap is calculated from the difficulty of the device against your skill and dexterity modifier.; Cơ hội để gỡ bẫy được tính từ độ khó của thiết bị so với các chỉ số kỹ năng và sự khéo léo của bạn.
+. Traps have a challenge rating that reflects the lethality of the device.; Bẫy có các xếp hạng độ khó phản ánh khả năng gây chết người của thiết bị.
+. This challenge rating is also the minimum dungeon level the trap can be generated.; Xếp hạng độ khó này cũng là tầng hầm ngục tối thiểu mà cái bẫy có thể được tạo ra.
+. The chance to untrap is calculated from the challenge of the device against your skill and dexterity modifier.; Cơ hội để gỡ bẫy được tính từ độ khó của thiết bị so với các chỉ số kỹ năng và sự khéo léo của bạn.
 . If you have any transients such as fumbling, blindness, stunned, confusion or hallucination, you will find it harder to untrap.; Nếu bạn có bất kỳ hiện tượng bất lợi nào như lóng ngóng, mù, choáng váng, nhầm lẫn hoặc ảo giác, bạn sẽ gặp khó khăn trong việc gỡ bẫy hơn.
 . Untrapping requires you to move into the square.; gỡ bỏ cạm bẫy yêu cầu bạn phải di chuyển vào ô bẫy đó..
 . A failure to untrap will cause it to be triggered.; Việc thất bại trọng việc gỡ bẫy sẽ khiến nó kích hoạt một lần nữa.
@@ -375,6 +375,12 @@
 . They will be as tough as you were at full health and may be quite challenging at times.; Chúng có đầy đủ sinh mệnh và đôi khi trở thành một chướng ngại rất khó để vượt qua.
 . It is possible to die on a revenant level and your next character may have two revenants to deal with.; Bạn hoàn toàn có thể bỏ mạnh ngay tại tầng có hồn ma và nhân vật tiếp theo của bạn có thể sẽ phải đối mặt tới hai hồn ma.
 . Level 1 will never create a revenant.; Tầng 1 sẽ không bao giờ tạo ra hồn ma.
+
+# Achievements;
+. Achievements are tracked per run and contribute to your fame score.;
+. This following list explains the requirements for unlocking each achievement.;
+/
+` {AchievementName}: {AchievementDescription};
 
 # Fame; Danh vọng
 . Fame is calculated by the following formula.; Danh vọng được tính theo các công thức sau.

@@ -2045,6 +2045,7 @@ FormatText,{MotionPresentName} {AssetName} with which item?,{MotionPresentName} 
 FormatText,{MotionPresentName} {FeatureName} which direction?,{MotionPresentName} {FeatureName} in quale direzione?
 FormatText,{MotionPresentName} which item on {FeatureName}?,{MotionPresentName} quale oggetto nel {FeatureName}?
 FormatText,{Mount:CharacterName} mounted {Steed:CharacterName},{Mount:CharacterName} cavalca {Steed:CharacterName}
+FormatText,{Points} XP,
 FormatText,{Prisoner:CharacterName} {BlockName},{Prisoner:CharacterName} {BlockName}
 FormatText,{QualificationName} cast,{QualificationName} lancia
 FormatText,{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges},{Quantity} {Enchantment} {ItemName} {CharacterName} {SanctityName} {ContainerQualifier} {Charges}
@@ -3133,7 +3134,7 @@ LiteralText,actions,azioni
 LiteralText,ADD LEVEL,AGGIUNGI LIVELLO
 LiteralText,Add new adventurer,Aggiungi un avventuriero
 LiteralText,ADJUST,REGOLA
-LiteralText,adjust difficulty,
+LiteralText,adjust challenge,
 LiteralText,adventurer,
 LiteralText,afflict,affliggere
 LiteralText,AFFLICTED,AFFLITTO
@@ -3226,6 +3227,7 @@ LiteralText,CAST SPELLS,LANCIA INCANTESIMI
 LiteralText,challenge,sfida
 LiteralText,CHAMPION,CAMPIONE
 LiteralText,Change,
+LiteralText,Change note,
 LiteralText,Character,Personaggio
 LiteralText,charged items,oggetti caricati
 LiteralText,check for updates?,controlla disponibilità aggiornamenti?
@@ -3315,6 +3317,7 @@ LiteralText,DEMOTE,RETROCEDI
 LiteralText,depth,profondità
 LiteralText,Descend,
 LiteralText,DESCEND TO NEXT LEVEL,SCENDI AL PROSSIMO PIANO
+LiteralText,Description,
 LiteralText,destination,destinazione
 LiteralText,destroy,distruggi
 LiteralText,detect,rilevare
@@ -3327,7 +3330,6 @@ LiteralText,DIALOGUE,
 LiteralText,dialogue?,
 LiteralText,DID NOT RANK,NON CLASSIFICATO
 LiteralText,diet,dieta
-LiteralText,difficulty,difficoltà
 LiteralText,digging,scavando
 LiteralText,Disable ambient sounds,disabilita suoni ambientali
 LiteralText,Disable auto save on transition,Disabilita salvataggio automatico durante transizioni
@@ -3612,6 +3614,7 @@ LiteralText,no allies,nessun alleato
 LiteralText,no ambient sounds,no suoni ambientali
 LiteralText,No appropriate items available,Nessun oggetto appropriato disponibile
 LiteralText,No key,
+LiteralText,no link selected,
 LiteralText,no records found,nessun record trovato
 LiteralText,no resistances,senza resistenze
 LiteralText,no talents,senza abilità
@@ -3684,6 +3687,8 @@ LiteralText,Pray,Prega
 LiteralText,preservation,preservazione
 LiteralText,Press a button to assign it to this command.,
 LiteralText,Prevent revenant levels,previeni personaggi non-morti
+LiteralText,Preview image,
+LiteralText,Preview image must be less than 1MB.,
 LiteralText,Previous character,
 LiteralText,prisoner,prigioniero
 LiteralText,probability,probabilità
@@ -3816,6 +3821,7 @@ LiteralText,SELECT ITEM,SCEGLIERE OGGETTO
 LiteralText,SELECT MAP,SELEZIONA MAPPA
 LiteralText,SELECT RESIDENT,SELEZIONA RESIDENTE
 LiteralText,SELECT SQUARE,SELEZIONA QUADRATO
+LiteralText,Select Workshop Preview Image,
 LiteralText,self,self
 LiteralText,Self menu,
 LiteralText,SELL,VENDI
@@ -3823,7 +3829,7 @@ LiteralText,SELL ALL,VENDI TUTTO
 LiteralText,SEND,SPEDISCI
 LiteralText,Send me an email,Mandami un'email
 LiteralText,Services,Servizi
-LiteralText,SET DIFFICULTY,IMPOSTA DIFFICOLTÀ
+LiteralText,SET CHALLENGE,IMPOSTA DIFFICOLTÀ
 LiteralText,set starting location,imposta la posizione di partenza
 LiteralText,Settings,Impostazioni
 LiteralText,sfx volume,volume sfx
@@ -3998,6 +4004,8 @@ LiteralText,when untrapped,quando disarmato
 LiteralText,with demolition,distruzione
 LiteralText,WON'T EAT,NON MANGIA
 LiteralText,WORKBENCH MATERIALS,MATERIALI DA LAVORO
+LiteralText,Workshop ID,
+LiteralText,Workshop ID must be blank or a valid number.,
 LiteralText,World,Mondo
 LiteralText,WRONG WAY,DIREZIONE SBAGLIATA
 LiteralText,"You are playing as anonymous, please register!","Stai giocando come anonimo, per favore registrati!"

@@ -286,9 +286,9 @@
 . There are other magical items and spells that can be used to unlock.; Istnieją inne magiczne przedmioty i zaklęcia, które można wykorzystać do odblokowania .
 
 # Traps; Pułapki
-. Traps have a difficulty rating that reflects the lethality of the device.; Pułapki mają poziom trudności, która odzwierciedla śmiertelność urządzenia .
-. This difficulty rating is also the minimum dungeon level the trap can be generated.; Ta ocena trudności to także minimalny poziom lochów, w którym pułapka może zostać wygenerowana .
-. The chance to untrap is calculated from the difficulty of the device against your skill and dexterity modifier.; Szansa na rozbrojenie pułapki jest obliczana na podstawie trudności urządzenia w stosunku do umiejętności i modyfikatora zręczności .
+. Traps have a challenge rating that reflects the lethality of the device.; Pułapki mają poziom trudności, która odzwierciedla śmiertelność urządzenia .
+. This challenge rating is also the minimum dungeon level the trap can be generated.; Ta ocena trudności to także minimalny poziom lochów, w którym pułapka może zostać wygenerowana .
+. The chance to untrap is calculated from the challenge of the device against your skill and dexterity modifier.; Szansa na rozbrojenie pułapki jest obliczana na podstawie trudności urządzenia w stosunku do umiejętności i modyfikatora zręczności .
 . If you have any transients such as fumbling, blindness, stunned, confusion or hallucination, you will find it harder to untrap.; Jeśli masz jakiekolwiek defekty, takie jak ślepota, ogłuszenie, dezorientacja lub halucynacja, będzie ci trudniej rozbroić pułapkę .
 . Untrapping requires you to move into the square.; Rozbrojenie pułapki wymaga przeniesienia się na plac.
 . A failure to untrap will cause it to be triggered.; Nieuzbrojenie pułapki spowoduje jej uruchomienie.
@@ -375,6 +375,12 @@
 . They will be as tough as you were at full health and may be quite challenging at times.; Będą tak twarde, jak ty, w pełni zdrowia i czasami mogą być dość trudne .
 . It is possible to die on a revenant level and your next character may have two revenants to deal with.; Można umrzeć na poziomie rewanżowym, a twoja następna postać może mieć do czynienia z dwoma rewanżami .
 . Level 1 will never create a revenant.; Poziom 1 nigdy nie stworzy rewanżów .
+
+# Achievements;
+. Achievements are tracked per run and contribute to your fame score.;
+. This following list explains the requirements for unlocking each achievement.;
+/
+` {AchievementName}: {AchievementDescription};
 
 # Fame; Sława
 . Fame is calculated by the following formula.; Sława jest obliczana według następującego wzoru.

@@ -2045,6 +2045,7 @@ FormatText,{MotionPresentName} {AssetName} with which item?,{MotionPresentName} 
 FormatText,{MotionPresentName} {FeatureName} which direction?,{MotionPresentName} {FeatureName} в каком направлении?
 FormatText,{MotionPresentName} which item on {FeatureName}?,{MotionPresentName} {FeatureName} какую вещь?
 FormatText,{Mount:CharacterName} mounted {Steed:CharacterName},{Mount:CharacterName} осёдлан {Steed:CharacterName}
+FormatText,{Points} XP,
 FormatText,{Prisoner:CharacterName} {BlockName},{Prisoner:CharacterName} {BlockName}
 FormatText,{QualificationName} cast,{QualificationName} накладывает
 FormatText,{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges},{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges}
@@ -3133,7 +3134,7 @@ LiteralText,actions,действия
 LiteralText,ADD LEVEL,ДОБАВИТЬ
 LiteralText,Add new adventurer,Добавить приключенца
 LiteralText,ADJUST,ПРАВИТЬ
-LiteralText,adjust difficulty,настроить сложность
+LiteralText,adjust challenge,настроить сложность
 LiteralText,adventurer,приключенец
 LiteralText,afflict,заражает
 LiteralText,AFFLICTED,ПОРАЖЁННЫЙ
@@ -3226,6 +3227,7 @@ LiteralText,CAST SPELLS,НАЛОЖИТЬ ЗАКЛИНАНИЯ
 LiteralText,challenge,вызов
 LiteralText,CHAMPION,ЧЕМПИОНЫ
 LiteralText,Change,Изменить
+LiteralText,Change note,
 LiteralText,Character,Персонаж
 LiteralText,charged items,заряжает вещи
 LiteralText,check for updates?,проверить наличие обновлений?
@@ -3315,6 +3317,7 @@ LiteralText,DEMOTE,ПОНИЗИТЬ
 LiteralText,depth,уровень подземелья
 LiteralText,Descend,Спуститься
 LiteralText,DESCEND TO NEXT LEVEL,СПУСК НА СЛЕДУЮЩИЙ УРОВЕНЬ
+LiteralText,Description,
 LiteralText,destination,точка привязки
 LiteralText,destroy,уничтожить
 LiteralText,detect,находит
@@ -3327,7 +3330,6 @@ LiteralText,DIALOGUE,ДИАЛОГ
 LiteralText,dialogue?,диалог?
 LiteralText,DID NOT RANK,БЕЗ МЕСТА
 LiteralText,diet,рацион
-LiteralText,difficulty,сложность
 LiteralText,digging,копает
 LiteralText,Disable ambient sounds,отключить звук окружения
 LiteralText,Disable auto save on transition,Отключить авто сохранение при переходе
@@ -3612,6 +3614,7 @@ LiteralText,no allies,нет союзников
 LiteralText,no ambient sounds,нет окружающих звуков
 LiteralText,No appropriate items available,Нет соответствующих доступных вещей
 LiteralText,No key,Нет клавиши
+LiteralText,no link selected,
 LiteralText,no records found,записей не найдено
 LiteralText,no resistances,нет сопротивляемости
 LiteralText,no talents,нет талантов
@@ -3684,6 +3687,8 @@ LiteralText,Pray,Молиться
 LiteralText,preservation,сохранение
 LiteralText,Press a button to assign it to this command.,"Нажмите любую кнопку, чтобы привязать её к этому приказу."
 LiteralText,Prevent revenant levels,без восставших героев
+LiteralText,Preview image,
+LiteralText,Preview image must be less than 1MB.,
 LiteralText,Previous character,Предыдущий персонаж
 LiteralText,prisoner,узник
 LiteralText,probability,вероятность:
@@ -3816,6 +3821,7 @@ LiteralText,SELECT ITEM,ВЫБЕРИТЕ ВЕЩЬ
 LiteralText,SELECT MAP,ВЫБЕРИТЕ КАРТУ
 LiteralText,SELECT RESIDENT,ВЫБЕРИТЕ ОБИТЕЛЬ
 LiteralText,SELECT SQUARE,ВЫБЕРИТЕ КВАДРАТ
+LiteralText,Select Workshop Preview Image,
 LiteralText,self,себя
 LiteralText,Self menu,Меню персонажа
 LiteralText,SELL,ПРОДАТЬ
@@ -3823,7 +3829,7 @@ LiteralText,SELL ALL,ПРОДАТЬ ВСЁ
 LiteralText,SEND,ОТПРАВИТЬ
 LiteralText,Send me an email,Отправить мне на email
 LiteralText,Services,Услуги
-LiteralText,SET DIFFICULTY,УСТАНОВИТЬ СЛОЖНОСТЬ
+LiteralText,SET CHALLENGE,УСТАНОВИТЬ СЛОЖНОСТЬ
 LiteralText,set starting location,установить начальную точку
 LiteralText,Settings,Настройки
 LiteralText,sfx volume,эффекты
@@ -3998,6 +4004,8 @@ LiteralText,when untrapped,когда обезвредили
 LiteralText,with demolition,уничтожение
 LiteralText,WON'T EAT,НЕ БУДЕТ ЕСТЬ
 LiteralText,WORKBENCH MATERIALS,РАБОЧИЕ МАТЕРИАЛЫ
+LiteralText,Workshop ID,
+LiteralText,Workshop ID must be blank or a valid number.,
 LiteralText,World,Мир
 LiteralText,WRONG WAY,ОШИБОЧНЫЙ ПУТЬ
 LiteralText,"You are playing as anonymous, please register!","Вы играете анонимно, пожалуйста, зарегистрируйтесь!"

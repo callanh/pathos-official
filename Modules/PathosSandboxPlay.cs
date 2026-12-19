@@ -49,7 +49,7 @@ namespace Pathos
 
       var SandboxSite = Adventure.World.AddSite(Generator.EscapedModuleTerm(Dungeon));
       var SandboxMap = Adventure.World.AddMap(Generator.EscapedModuleTerm(Dungeon), SandboxWidth, SandboxHeight);
-      SandboxMap.SetDifficulty(1);
+      SandboxMap.SetChallenge(1);
       SandboxMap.SetAtmosphere(Codex.Atmospheres.dungeon);
       SandboxMap.SetTerminal(true);
 

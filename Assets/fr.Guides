@@ -286,9 +286,9 @@
 . There are other magical items and spells that can be used to unlock.; Il y a d'autres objets magiques et sorts qui peuvent être utilisés pour déverrouiller une serrure.
 
 # Traps; Pièges
-. Traps have a difficulty rating that reflects the lethality of the device.; Les pièges ont un niveau de difficulté qui reflète leur dangerosité.
-. This difficulty rating is also the minimum dungeon level the trap can be generated.; Ce niveau de difficulté est aussi le plus bas niveau de donjon que le piège peut générer.
-. The chance to untrap is calculated from the difficulty of the device against your skill and dexterity modifier.; Les chances de désactiver un piège sont calculées en opposant la difficulté du piège à votre compétence en désarmement et à votre dextérité.
+. Traps have a challenge rating that reflects the lethality of the device.; Les pièges ont un niveau de difficulté qui reflète leur dangerosité.
+. This challenge rating is also the minimum dungeon level the trap can be generated.; Ce niveau de difficulté est aussi le plus bas niveau de donjon que le piège peut générer.
+. The chance to untrap is calculated from the challenge of the device against your skill and dexterity modifier.; Les chances de désactiver un piège sont calculées en opposant la difficulté du piège à votre compétence en désarmement et à votre dextérité.
 . If you have any transients such as fumbling, blindness, stunned, confusion or hallucination, you will find it harder to untrap.; Si vous êtes dans certains états comme la maladresse, la cécité, la confusion, l'hallucination ou si vous êtes assommé alors il vous sera plus difficile de désarmer le piège.
 . Untrapping requires you to move into the square.; Désarmer un piège nécessite que vous vous déplaciez dessus.
 . A failure to untrap will cause it to be triggered.; Un échec du désarmement déclenchera le piège.
@@ -375,6 +375,12 @@
 . They will be as tough as you were at full health and may be quite challenging at times.; Ils seront aussi puissants que vous avec la vie au maximum, les battre peut être un véritable défi.
 . It is possible to die on a revenant level and your next character may have two revenants to deal with.; Il est possible de mourir dans le niveau d'un revenant, ainsi votre prochain personnage peut avoir deux revenants à combattre.
 . Level 1 will never create a revenant.; Le donjon de niveau 1 ne créera jamais de revenant.
+
+# Achievements;
+. Achievements are tracked per run and contribute to your fame score.;
+. This following list explains the requirements for unlocking each achievement.;
+/
+` {AchievementName}: {AchievementDescription};
 
 # Fame; Réputation
 . Fame is calculated by the following formula.; La réputation est calculée à l'aide de la formule suivante :

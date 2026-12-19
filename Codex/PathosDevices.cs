@@ -29,12 +29,12 @@ namespace Pathos
       var Skills = Codex.Skills;
       var Volatiles = Codex.Volatiles;
 
-      Device AddDevice(string Name, int Difficulty, Dice? RepeatDice, Glyph Glyph, Sonic TriggerSonic, Action<DeviceEditor> CompileAction)
+      Device AddDevice(string Name, int Challenge, Dice? RepeatDice, Glyph Glyph, Sonic TriggerSonic, Action<DeviceEditor> CompileAction)
       {
         return Register.Add(D =>
         {
           D.Name = Name;
-          D.Difficulty = Difficulty;
+          D.Challenge = Challenge;
           D.RepeatDice = RepeatDice;
           D.Glyph = Glyph;
           D.TriggerSonic = TriggerSonic;
@@ -53,7 +53,7 @@ namespace Pathos
         });
       }
 
-      acid_trap = AddDevice("acid trap", Difficulty: 12, RepeatDice: 4.d6(), Glyphs.acid_trap, Sonics.sizzle, D =>
+      acid_trap = AddDevice("acid trap", Challenge: 12, RepeatDice: 4.d6(), Glyphs.acid_trap, Sonics.sizzle, D =>
       {
         D.Frequency = 10;
         D.Strike = Strikes.acid;
@@ -63,7 +63,7 @@ namespace Pathos
         D.TriggerApply.HarmEntity(Elements.acid, 5.d6());
       });
 
-      alarm_trap = AddDevice("alarm trap", Difficulty: 5, RepeatDice: 1.d3() + 3, Glyphs.alarm_trap, Sonics.shriek, D =>
+      alarm_trap = AddDevice("alarm trap", Challenge: 5, RepeatDice: 1.d3() + 3, Glyphs.alarm_trap, Sonics.shriek, D =>
       {
         D.Frequency = 10;
         D.Strike = Strikes.shriek;
@@ -73,7 +73,7 @@ namespace Pathos
         D.TriggerApply.CreateRandomHorde(Dice.One);
       });
 
-      amnesia_trap = AddDevice("amnesia trap", Difficulty: 13, RepeatDice: Dice.One, Glyphs.amnesia_trap, Sonics.magic, D =>
+      amnesia_trap = AddDevice("amnesia trap", Challenge: 13, RepeatDice: Dice.One, Glyphs.amnesia_trap, Sonics.magic, D =>
       {
         D.Frequency = 10;
         D.Strike = Strikes.psychic;
@@ -83,7 +83,7 @@ namespace Pathos
         D.TriggerApply.Amnesia(Range.Sq15);
       });
 
-      animation_trap = AddDevice("animation trap", Difficulty: 6, RepeatDice: Dice.One, Glyphs.animation_trap, Sonics.magic, D =>
+      animation_trap = AddDevice("animation trap", Challenge: 6, RepeatDice: Dice.One, Glyphs.animation_trap, Sonics.magic, D =>
       {
         D.Frequency = 10;
         D.Strike = Strikes.magic;
@@ -92,7 +92,7 @@ namespace Pathos
         D.TriggerApply.AnimateItem(ObjectEntity: Entities.animate_object, CorruptProperty: Properties.rage, CorruptDice: 6.d10());
       });
 
-      antimagic_field = AddDevice("anti-magic field", Difficulty: 12, RepeatDice: null, Glyphs.antimagic_field, Sonics.magic, D =>
+      antimagic_field = AddDevice("anti-magic field", Challenge: 12, RepeatDice: null, Glyphs.antimagic_field, Sonics.magic, D =>
       {
         D.Frequency = 10;
         D.Strike = Strikes.magic;
@@ -102,7 +102,7 @@ namespace Pathos
         D.TriggerApply.Cancellation(Elements.magical);
       });
 
-      ant_hole = AddDevice("ant hole", Difficulty: 8, RepeatDice: 3.d6(), Glyphs.ant_hole, Sonics.thump, D =>
+      ant_hole = AddDevice("ant hole", Challenge: 8, RepeatDice: 3.d6(), Glyphs.ant_hole, Sonics.thump, D =>
       {
         D.Frequency = 10;
         D.CrushedByBoulder = true;
@@ -111,7 +111,7 @@ namespace Pathos
         D.TriggerApply.CreateEntity(Dice.One, Entities.giant_ant);
       });
 
-      arrow_trap = AddDevice("arrow trap", Difficulty: 2, RepeatDice: 3.d6(), Glyphs.arrow_trap, Sonics.bow_fire, D =>
+      arrow_trap = AddDevice("arrow trap", Challenge: 2, RepeatDice: 3.d6(), Glyphs.arrow_trap, Sonics.bow_fire, D =>
       {
         D.Frequency = 10;
         D.Material = Materials.iron;
@@ -120,7 +120,7 @@ namespace Pathos
         D.UntrapLoot.AddKit(2.d6(), Items.arrow);
       });
 
-      bear_trap = AddDevice("bear trap", Difficulty: 1, RepeatDice: null, Glyphs.bear_trap, Sonics.clank, D =>
+      bear_trap = AddDevice("bear trap", Challenge: 1, RepeatDice: null, Glyphs.bear_trap, Sonics.clank, D =>
       {
         D.Frequency = 10;
         D.CrushedByBoulder = true;
@@ -132,7 +132,7 @@ namespace Pathos
         D.StuckDice = 1.d4() + 4;
       });
 
-      bolt_trap = AddDevice("bolt trap", Difficulty: 3, RepeatDice: 3.d6(), Glyphs.bolt_trap, Sonics.bow_fire, D =>
+      bolt_trap = AddDevice("bolt trap", Challenge: 3, RepeatDice: 3.d6(), Glyphs.bolt_trap, Sonics.bow_fire, D =>
       {
         D.Frequency = 10;
         D.Material = Materials.iron;
@@ -141,7 +141,7 @@ namespace Pathos
         D.UntrapLoot.AddKit(2.d6(), Items.crossbow_bolt);
       });
 
-      caltrops = AddDevice("caltrops", Difficulty: 1, RepeatDice: null, Glyphs.caltrop_trap, Sonics.thump, D =>
+      caltrops = AddDevice("caltrops", Challenge: 1, RepeatDice: null, Glyphs.caltrop_trap, Sonics.thump, D =>
       {
         D.Frequency = 10;
         D.Material = Materials.iron;
@@ -152,7 +152,7 @@ namespace Pathos
         D.TriggerApply.HarmEntity(Elements.physical, 1.d6());
       });
 
-      dart_trap = AddDevice("dart trap", Difficulty: 1, RepeatDice: 4.d4(), Glyphs.dart_trap, Sonics.throw_object, D =>
+      dart_trap = AddDevice("dart trap", Challenge: 1, RepeatDice: 4.d4(), Glyphs.dart_trap, Sonics.throw_object, D =>
       {
         D.Frequency = 10;
         D.Material = Materials.iron;
@@ -163,7 +163,7 @@ namespace Pathos
         D.UntrapLoot.AddKit(Chance.OneIn10, 1.d4(), Items.poison_dart);
       });
 
-      entropy_trap = AddDevice("entropy trap", Difficulty: 10, RepeatDice: 1.d10() + 10, Glyphs.entropy_trap, Sonics.magic, D =>
+      entropy_trap = AddDevice("entropy trap", Challenge: 10, RepeatDice: 1.d10() + 10, Glyphs.entropy_trap, Sonics.magic, D =>
       {
         D.Frequency = 10;
         D.Strike = Strikes.magic;
@@ -244,7 +244,7 @@ namespace Pathos
         });
       });
 
-      explosive_trap = AddDevice("explosive trap", Difficulty: 6, RepeatDice: Dice.One, Glyphs.explosive_trap, Sonics.explosion, D =>
+      explosive_trap = AddDevice("explosive trap", Challenge: 6, RepeatDice: Dice.One, Glyphs.explosive_trap, Sonics.explosion, D =>
       {
         D.Frequency = 10;
         D.Explosion = Explosions.fiery;
@@ -258,7 +258,7 @@ namespace Pathos
         D.UntrapLoot.AddKit(Items.land_mine);
       });
 
-      falling_boulder_trap = AddDevice("falling boulder trap", Difficulty: 20, RepeatDice: Dice.One, Glyphs.falling_boulder_trap, Sonics.scrape, D =>
+      falling_boulder_trap = AddDevice("falling boulder trap", Challenge: 20, RepeatDice: Dice.One, Glyphs.falling_boulder_trap, Sonics.scrape, D =>
       {
         D.Frequency = 10;
         D.Material = Materials.iron;
@@ -266,7 +266,7 @@ namespace Pathos
         D.SetMissileBlock(Blocks.stone_boulder);
       });
 
-      falling_rock_trap = AddDevice("falling rock trap", Difficulty: 1, RepeatDice: 1.d4() + 2, Glyphs.falling_rock_trap, Sonics.scrape, D =>
+      falling_rock_trap = AddDevice("falling rock trap", Challenge: 1, RepeatDice: 1.d4() + 2, Glyphs.falling_rock_trap, Sonics.scrape, D =>
       {
         D.Frequency = 10;
         D.Material = Materials.iron;
@@ -275,7 +275,7 @@ namespace Pathos
         D.UntrapLoot.AddKit(1.d4() + 2, Items.rock);
       });
 
-      fire_trap = AddDevice("fire trap", Difficulty: 5, RepeatDice: 4.d6(), Glyphs.fire_trap, Sonics.burn, D =>
+      fire_trap = AddDevice("fire trap", Challenge: 5, RepeatDice: 4.d6(), Glyphs.fire_trap, Sonics.burn, D =>
       {
         D.Frequency = 10;
         D.Explosion = Explosions.fiery;
@@ -286,7 +286,7 @@ namespace Pathos
         D.TriggerApply.WhenChance(Chance.OneIn3, T => T.CreateVolatile(Volatiles.blaze, 1.d100() + 100));
       });
 
-      grease_trap = AddDevice("grease trap", Difficulty: 1, RepeatDice: 1.d4() + 2, Glyphs.grease_trap, Sonics.splat, D =>
+      grease_trap = AddDevice("grease trap", Challenge: 1, RepeatDice: 1.d4() + 2, Glyphs.grease_trap, Sonics.splat, D =>
       {
         D.Frequency = 10;
         D.Explosion = Explosions.muddy;
@@ -297,7 +297,7 @@ namespace Pathos
         D.UntrapLoot.AddKit(Chance.OneIn4, Dice.One, Items.can_of_grease);
       });
 
-      hallucination_trap = AddDevice("hallucination trap", Difficulty: 3, RepeatDice: Dice.One, Glyphs.hallucination_trap, Sonics.magic, D =>
+      hallucination_trap = AddDevice("hallucination trap", Challenge: 3, RepeatDice: Dice.One, Glyphs.hallucination_trap, Sonics.magic, D =>
       {
         D.Frequency = 10;
         D.Explosion = Explosions.muddy;
@@ -306,7 +306,7 @@ namespace Pathos
         D.TriggerApply.ApplyTransient(Properties.hallucination, 10.d10());
       });
 
-      hole = AddDevice("hole", Difficulty: 4, RepeatDice: null, Glyphs.hole, Sonics.thump, D =>
+      hole = AddDevice("hole", Challenge: 4, RepeatDice: null, Glyphs.hole, Sonics.thump, D =>
       {
         D.Frequency = 5; // less frequent than other traps.
         D.CrushedByBoulder = true;
@@ -318,7 +318,7 @@ namespace Pathos
         D.SetEscapeProperty(Properties.flight, Properties.levitation);
       });
 
-      hunger_trap = AddDevice("hunger trap", Difficulty: 11, RepeatDice: 1.d4() + 1, Glyphs.hunger_trap, Sonics.eat, D =>
+      hunger_trap = AddDevice("hunger trap", Challenge: 11, RepeatDice: 1.d4() + 1, Glyphs.hunger_trap, Sonics.eat, D =>
       {
         D.Frequency = 10;
         D.Strike = Strikes.spirit;
@@ -328,7 +328,7 @@ namespace Pathos
         D.TriggerApply.LoseNutrition(4.d50() + 200);
       });
 
-      ice_trap = AddDevice("ice trap", Difficulty: 7, RepeatDice: 4.d6(), Glyphs.ice_trap, Sonics.magic, D =>
+      ice_trap = AddDevice("ice trap", Challenge: 7, RepeatDice: 4.d6(), Glyphs.ice_trap, Sonics.magic, D =>
       {
         D.Frequency = 10;
         D.Explosion = Explosions.frosty;
@@ -338,7 +338,7 @@ namespace Pathos
         D.TriggerApply.HarmEntity(Elements.cold, 4.d4());
       });
 
-      level_teleporter = AddDevice("level teleporter", Difficulty: 5, RepeatDice: Dice.One, Glyphs.level_teleporter, Sonics.magic, D =>
+      level_teleporter = AddDevice("level teleporter", Challenge: 5, RepeatDice: Dice.One, Glyphs.level_teleporter, Sonics.magic, D =>
       {
         D.Frequency = 10;
         D.Strike = Strikes.magic;
@@ -347,7 +347,7 @@ namespace Pathos
         D.TriggerApply.TransitionRandom(Properties.teleportation, 1.d4(), Fixed: false); // -4..+4
       });
 
-      lightning_trap = AddDevice("lightning trap", Difficulty: 8, RepeatDice: 4.d6(), Glyphs.lightning_trap, Sonics.electricity, D =>
+      lightning_trap = AddDevice("lightning trap", Challenge: 8, RepeatDice: 4.d6(), Glyphs.lightning_trap, Sonics.electricity, D =>
       {
         D.Frequency = 10;
         D.Explosion = Explosions.electric;
@@ -358,7 +358,7 @@ namespace Pathos
         D.TriggerApply.WhenChance(Chance.OneIn2, T => T.ApplyTransient(Properties.blindness, 1.d4() + 2));
       });
 
-      noxious_pool = AddDevice("noxious pool", Difficulty: 7, RepeatDice: 1.d6(), Glyphs.noxious_pool, Sonics.sizzle, D =>
+      noxious_pool = AddDevice("noxious pool", Challenge: 7, RepeatDice: 1.d6(), Glyphs.noxious_pool, Sonics.sizzle, D =>
       {
         D.Frequency = 10;
         D.CrushedByBoulder = true;
@@ -370,7 +370,7 @@ namespace Pathos
         D.SetEscapeProperty(Properties.flight, Properties.levitation);
       });
 
-      pit = AddDevice("pit", Difficulty: 1, RepeatDice: null, Glyphs.pit, Sonics.thump, D =>
+      pit = AddDevice("pit", Challenge: 1, RepeatDice: null, Glyphs.pit, Sonics.thump, D =>
       {
         D.Description = "This square-cut hole is deep enough to hurt and hard to escape.";
         D.Frequency = 10;
@@ -383,7 +383,7 @@ namespace Pathos
         D.SetEscapeProperty(Properties.flight, Properties.levitation);
       });
 
-      polymorph_trap = AddDevice("polymorph trap", Difficulty: 8, RepeatDice: Dice.One, Glyphs.polymorph_trap, Sonics.magic, D =>
+      polymorph_trap = AddDevice("polymorph trap", Challenge: 8, RepeatDice: Dice.One, Glyphs.polymorph_trap, Sonics.magic, D =>
       {
         D.Frequency = 10;
         D.Strike = Strikes.spirit;
@@ -393,7 +393,7 @@ namespace Pathos
         D.TriggerApply.PolymorphItemAndEntity();
       });
 
-      poison_gas_trap = AddDevice("poison gas trap", Difficulty: 9, RepeatDice: 1.d20(), Glyphs.poison_gas_trap, Sonics.gas, D =>
+      poison_gas_trap = AddDevice("poison gas trap", Challenge: 9, RepeatDice: 1.d20(), Glyphs.poison_gas_trap, Sonics.gas, D =>
       {
         D.Frequency = 10;
         D.Strike = Strikes.gas;
@@ -403,7 +403,7 @@ namespace Pathos
         D.TriggerApply.UnlessTargetResistant(Elements.poison, B => B.DecreaseAbility(Attributes.strength, Dice.One));
       });
 
-      pressure_plate = AddDevice("pressure plate", Difficulty: 0, RepeatDice: null, Glyphs.pressure_plate, Sonics.clunk, D =>
+      pressure_plate = AddDevice("pressure plate", Challenge: 0, RepeatDice: null, Glyphs.pressure_plate, Sonics.clunk, D =>
       {
         D.Frequency = 0; // never randomly generated because it needs generated sequences.
         D.Material = Materials.stone;
@@ -411,7 +411,7 @@ namespace Pathos
         D.SetEscapeProperty(Properties.levitation, Properties.flight);
       });
 
-      scything_blade_trap = AddDevice("scything blade trap", Difficulty: 19, RepeatDice: 2.d6(), Glyphs.scything_blade_trap, Sonics.weapon, D =>
+      scything_blade_trap = AddDevice("scything blade trap", Challenge: 19, RepeatDice: 2.d6(), Glyphs.scything_blade_trap, Sonics.weapon, D =>
       {
         D.Frequency = 10;
         D.Audibility = 30;
@@ -422,7 +422,7 @@ namespace Pathos
         D.UntrapLoot.AddKit(1.d2() + 1, Items.scimitar); // 2..3
       });
 
-      shock_trap = AddDevice("shock trap", Difficulty: 18, RepeatDice: 1.d6(), Glyphs.shock_trap, Sonics.electricity, D =>
+      shock_trap = AddDevice("shock trap", Challenge: 18, RepeatDice: 1.d6(), Glyphs.shock_trap, Sonics.electricity, D =>
       {
         D.Frequency = 10;
         D.Strike = Strikes.flash;
@@ -434,7 +434,7 @@ namespace Pathos
         D.TriggerApply.ApplyTransient(Properties.stunned, 1.d4() + 2);
       });
 
-      silence_trap = AddDevice("silence trap", Difficulty: 2, RepeatDice: 1.d20(), Glyphs.silence_trap, Sonics.gas, D =>
+      silence_trap = AddDevice("silence trap", Challenge: 2, RepeatDice: 1.d20(), Glyphs.silence_trap, Sonics.gas, D =>
       {
         D.Frequency = 10;
         D.Strike = Strikes.gas;
@@ -443,7 +443,7 @@ namespace Pathos
         D.TriggerApply.ApplyTransient(Properties.silence, 10.d10());
       });
 
-      sleeping_gas_trap = AddDevice("sleeping gas trap", Difficulty: 2, RepeatDice: 1.d20(), Glyphs.sleeping_gas_trap, Sonics.gas, D =>
+      sleeping_gas_trap = AddDevice("sleeping gas trap", Challenge: 2, RepeatDice: 1.d20(), Glyphs.sleeping_gas_trap, Sonics.gas, D =>
       {
         D.Frequency = 10;
         D.Strike = Strikes.gas;
@@ -452,7 +452,7 @@ namespace Pathos
         D.TriggerApply.ApplyTransient(Properties.sleeping, 5.d20());
       });
 
-      spear_trap = AddDevice("spear trap", Difficulty: 2, RepeatDice: 1.d6(), Glyphs.spear_trap, Sonics.throw_object, D =>
+      spear_trap = AddDevice("spear trap", Challenge: 2, RepeatDice: 1.d6(), Glyphs.spear_trap, Sonics.throw_object, D =>
       {
         D.Frequency = 10;
         D.AddMissile(Items.javelin);
@@ -461,7 +461,7 @@ namespace Pathos
         D.UntrapLoot.AddKit(1.d5() + 2, Items.javelin); // 3..7
       });
 
-      spiked_pit = AddDevice("spiked pit", Difficulty: 5, null, Glyphs.spiked_pit, Sonics.thump, D =>
+      spiked_pit = AddDevice("spiked pit", Challenge: 5, null, Glyphs.spiked_pit, Sonics.thump, D =>
       {
         D.Frequency = 10;
         D.CrushedByBoulder = true;
@@ -478,7 +478,7 @@ namespace Pathos
       //StatueTrap.Frequency = 10;
       // TODO: statue turns into monster?
 
-      squeaky_board = AddDevice("squeaky board", Difficulty: 1, RepeatDice: 1.d4() + 1, Glyphs.squeaky_board, Sonics.creak, D =>
+      squeaky_board = AddDevice("squeaky board", Challenge: 1, RepeatDice: 1.d4() + 1, Glyphs.squeaky_board, Sonics.creak, D =>
       {
         D.Frequency = 10;
         D.CrushedByBoulder = true; // squeaky board covers a hole.
@@ -490,7 +490,7 @@ namespace Pathos
         D.SetEscapeProperty(Properties.flight, Properties.levitation);
       });
 
-      trapdoor = AddDevice("trapdoor", Difficulty: 1, RepeatDice: null, Glyphs.trapdoor, Sonics.thump, D =>
+      trapdoor = AddDevice("trapdoor", Challenge: 1, RepeatDice: null, Glyphs.trapdoor, Sonics.thump, D =>
       {
         D.Frequency = 5;
         D.CrushedByBoulder = true;
@@ -501,7 +501,7 @@ namespace Pathos
         D.SetEscapeProperty(Properties.flight, Properties.levitation);
       });
 
-      teleporter = AddDevice("teleporter", Difficulty: 1, RepeatDice: null, Glyphs.teleporter, Sonics.magic, D =>
+      teleporter = AddDevice("teleporter", Challenge: 1, RepeatDice: null, Glyphs.teleporter, Sonics.magic, D =>
       {
         D.Frequency = 10;
         D.Strike = Strikes.magic;
@@ -511,7 +511,7 @@ namespace Pathos
         D.TriggerApply.TeleportEntity(Properties.teleportation);
       });
 
-      toxic_trap = AddDevice("toxic trap", Difficulty: 15, RepeatDice: Dice.One, Glyphs.toxic_trap, Sonics.sizzle, D =>
+      toxic_trap = AddDevice("toxic trap", Challenge: 15, RepeatDice: Dice.One, Glyphs.toxic_trap, Sonics.sizzle, D =>
       {
         D.Frequency = 10;
         D.Explosion = Explosions.acid;
@@ -522,7 +522,7 @@ namespace Pathos
         D.TriggerApply.CreateDevice(acid_trap, Destruction: false);
       });
 
-      water_trap = AddDevice("water trap", Difficulty: 1, RepeatDice: 2.d6(), Glyphs.water_trap, Sonics.water_crash, D =>
+      water_trap = AddDevice("water trap", Challenge: 1, RepeatDice: 2.d6(), Glyphs.water_trap, Sonics.water_crash, D =>
       {
         D.Frequency = 10;
         D.Explosion = Explosions.watery;
@@ -536,7 +536,7 @@ namespace Pathos
         D.TriggerApply.WhenChance(Chance.OneIn20, T => T.ConvertItem(Codex.Stocks.book, WholeStack: true, Items.book_of_blank_paper));
       });
 
-      web = AddDevice("web", Difficulty: 7, RepeatDice: 1.d4() + 1, Glyphs.web, Sonics.thump, D =>
+      web = AddDevice("web", Challenge: 7, RepeatDice: 1.d4() + 1, Glyphs.web, Sonics.thump, D =>
       {
         D.Frequency = 10;
         D.CrushedByBoulder = true;

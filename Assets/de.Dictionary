@@ -2045,6 +2045,7 @@ FormatText,{MotionPresentName} {AssetName} with which item?,{MotionPresentName} 
 FormatText,{MotionPresentName} {FeatureName} which direction?,In welche Richtung auf {FeatureName} {MotionPresentName}?
 FormatText,{MotionPresentName} which item on {FeatureName}?,Mit welchem Gegenstand auf {FeatureName} {MotionPresentName}?
 FormatText,{Mount:CharacterName} mounted {Steed:CharacterName},{Mount:CharacterName} sattelte auf {Steed:CharacterName} auf
+FormatText,{Points} XP,
 FormatText,{Prisoner:CharacterName} {BlockName},{Prisoner:CharacterName} {BlockName}
 FormatText,{QualificationName} cast,{QualificationName} zaubern
 FormatText,{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges},{Quantity} {SanctityName} {CharacterName} {Enchantment} {ItemName} {ContainerQualifier} {Charges}
@@ -3133,7 +3134,7 @@ LiteralText,actions,Aktionen
 LiteralText,ADD LEVEL,EBENE HINZUFÜGEN
 LiteralText,Add new adventurer,Neuen Abenteurer hinzufügen
 LiteralText,ADJUST,EINSTELLEN
-LiteralText,adjust difficulty,
+LiteralText,adjust challenge,
 LiteralText,adventurer,
 LiteralText,afflict,infizieren
 LiteralText,AFFLICTED,GEBRECHEN
@@ -3226,6 +3227,7 @@ LiteralText,CAST SPELLS,ZAUBER WIRKEN
 LiteralText,challenge,Herausforderung
 LiteralText,CHAMPION,CHAMPION
 LiteralText,Change,
+LiteralText,Change note,
 LiteralText,Character,Charakter
 LiteralText,charged items,aufgeladene Gegenstände
 LiteralText,check for updates?,auf Updates prüfen?
@@ -3315,6 +3317,7 @@ LiteralText,DEMOTE,DEGRADIEREN
 LiteralText,depth,Tiefe
 LiteralText,Descend,
 LiteralText,DESCEND TO NEXT LEVEL,ABSTIEG ZUR NÄCHSTEN EBENE
+LiteralText,Description,
 LiteralText,destination,Ziel
 LiteralText,destroy,zerstören
 LiteralText,detect,entdecken
@@ -3327,7 +3330,6 @@ LiteralText,DIALOGUE,
 LiteralText,dialogue?,
 LiteralText,DID NOT RANK,NICHT GEWERTET FÜR
 LiteralText,diet,Ernährung
-LiteralText,difficulty,Schwierigkeit
 LiteralText,digging,graben
 LiteralText,Disable ambient sounds,Umgebungsgeräusche deaktivieren
 LiteralText,Disable auto save on transition,Automatische Speicherung beim Übergang deaktivieren
@@ -3612,6 +3614,7 @@ LiteralText,no allies,keine Verbündeten
 LiteralText,no ambient sounds,keine Umgebungsgeräusche
 LiteralText,No appropriate items available,Keine geeigneten Gegenstände verfügbar
 LiteralText,No key,
+LiteralText,no link selected,
 LiteralText,no records found,keine Aufzeichnungen gefunden
 LiteralText,no resistances,widerstandsfrei
 LiteralText,no talents,talentfrei
@@ -3684,6 +3687,8 @@ LiteralText,Pray,Beten
 LiteralText,preservation,Erhaltung
 LiteralText,Press a button to assign it to this command.,
 LiteralText,Prevent revenant levels,keine Wiedergänger-Begegnungen
+LiteralText,Preview image,
+LiteralText,Preview image must be less than 1MB.,
 LiteralText,Previous character,
 LiteralText,prisoner,Gefangener
 LiteralText,probability,Wahrscheinlichkeit
@@ -3816,6 +3821,7 @@ LiteralText,SELECT ITEM,GEGENSTAND AUSWÄHLEN
 LiteralText,SELECT MAP,KARTE AUSWÄHLEN
 LiteralText,SELECT RESIDENT,WOHNORT AUSWÄHLEN
 LiteralText,SELECT SQUARE,FELD AUSWÄHLEN
+LiteralText,Select Workshop Preview Image,
 LiteralText,self,selbst
 LiteralText,Self menu,
 LiteralText,SELL,VERKAUFEN
@@ -3823,7 +3829,7 @@ LiteralText,SELL ALL,ALLES VERKAUFEN
 LiteralText,SEND,SENDEN
 LiteralText,Send me an email,Schick mir eine E-mail
 LiteralText,Services,Dienste
-LiteralText,SET DIFFICULTY,SCHWIERIGKEIT EINSTELLEN
+LiteralText,SET CHALLENGE,SCHWIERIGKEIT EINSTELLEN
 LiteralText,set starting location,Startort einstellen
 LiteralText,Settings,Einstellungen
 LiteralText,sfx volume,Effektlautstärke
@@ -3998,6 +4004,8 @@ LiteralText,when untrapped,falls entschärft
 LiteralText,with demolition,Zerstörung
 LiteralText,WON'T EAT,NICHT ESSEN
 LiteralText,WORKBENCH MATERIALS,WERKMATERIAL
+LiteralText,Workshop ID,
+LiteralText,Workshop ID must be blank or a valid number.,
 LiteralText,World,Welt
 LiteralText,WRONG WAY,FALSCHER WEG
 LiteralText,"You are playing as anonymous, please register!",Ihr spielt anonym – bitte registriert euch!

@@ -286,9 +286,9 @@
 . There are other magical items and spells that can be used to unlock.; Existem outros itens mágicos e feitiços que podem ser usados para destravar.
 
 # Traps; Armadilhas
-. Traps have a difficulty rating that reflects the lethality of the device.; Armadilhas têm uma classificação de dificuldade que reflete sua letalidade.
-. This difficulty rating is also the minimum dungeon level the trap can be generated.; A classificação de dificuldade também reflete o nível mínimo de masmorra em que a armadilha pode ser gerada.
-. The chance to untrap is calculated from the difficulty of the device against your skill and dexterity modifier.; A chance para desarmar uma armadilha é calculada da dificuldade a partir da dificuldade do dispositivo contra sua habilidade e modificador de destreza.
+. Traps have a challenge rating that reflects the lethality of the device.; Armadilhas têm uma classificação de dificuldade que reflete sua letalidade.
+. This challenge rating is also the minimum dungeon level the trap can be generated.; A classificação de dificuldade também reflete o nível mínimo de masmorra em que a armadilha pode ser gerada.
+. The chance to untrap is calculated from the challenge of the device against your skill and dexterity modifier.; A chance para desarmar uma armadilha é calculada da dificuldade a partir da dificuldade do dispositivo contra sua habilidade e modificador de destreza.
 . If you have any transients such as fumbling, blindness, stunned, confusion or hallucination, you will find it harder to untrap.; Se você estiver com algum efeito transitório como atrapalhamento, cegueira, atordoamento, confusão ou alucinação, você terá dificuldades em desarmar qualquer armadilha.
 . Untrapping requires you to move into the square.; Para desarmar uma armadilha, você terá que se mover para o seu quadrado.
 . A failure to untrap will cause it to be triggered.; Se houver uma falha, a armadilha será ativada.
@@ -375,6 +375,12 @@
 . They will be as tough as you were at full health and may be quite challenging at times.; Eles serão tão durões quanto você era com saúde máxima e por vezes podem ser bem desafiadores.
 . It is possible to die on a revenant level and your next character may have two revenants to deal with.; É possível morrer num nível com fantasma e seu próximo personagem ter que lidar com dois fantasmas de uma vez.
 . Level 1 will never create a revenant.; O nível de masmorra 1 nunca criará um fantasma.
+
+# Achievements;
+. Achievements are tracked per run and contribute to your fame score.;
+. This following list explains the requirements for unlocking each achievement.;
+/
+` {AchievementName}: {AchievementDescription};
 
 # Fame; Fama
 . Fame is calculated by the following formula.; A fama é calculada com a seguinte fórmula.

@@ -286,9 +286,9 @@
 . There are other magical items and spells that can be used to unlock.; ישנם חפצים קסומים נוספים ולחשי קסם שמשמשים לפתיחה
 
 # Traps; מלכודות
-. Traps have a difficulty rating that reflects the lethality of the device.; למלכודות יש דירוג קושי שמשקף את מידת הקטלניות שלהן
-. This difficulty rating is also the minimum dungeon level the trap can be generated.; דירוג הקושי הוא גם הקומה המינימלית במבוך שבה תוכל להיווצר מלכודת כזאת
-. The chance to untrap is calculated from the difficulty of the device against your skill and dexterity modifier.; הסיכוי לנטרל מלכודת הוא שילוב של רמת הקושי שלה עם נקודות המיומנות והזריזות שלך
+. Traps have a challenge rating that reflects the lethality of the device.; למלכודות יש דירוג קושי שמשקף את מידת הקטלניות שלהן
+. This challenge rating is also the minimum dungeon level the trap can be generated.; דירוג הקושי הוא גם הקומה המינימלית במבוך שבה תוכל להיווצר מלכודת כזאת
+. The chance to untrap is calculated from the challenge of the device against your skill and dexterity modifier.; הסיכוי לנטרל מלכודת הוא שילוב של רמת הקושי שלה עם נקודות המיומנות והזריזות שלך
 . If you have any transients such as fumbling, blindness, stunned, confusion or hallucination, you will find it harder to untrap.; אם יש עליך השפעות זמניות כמו מעידה, עיוורון, הלם, בלבול או הזיה, יהיה לך קשה יותר לנטרל מלכודות
 . Untrapping requires you to move into the square.; נטרול מלכודת דורש לזוז למשבצת שבה היא נמצאת
 . A failure to untrap will cause it to be triggered.; כישלון בנטרול מלכודת יפעיל אותה
@@ -375,6 +375,12 @@
 . They will be as tough as you were at full health and may be quite challenging at times.; רוחות הנקם קשות, כמו שהדמות שלך הייתה במלוא הבריאות שלה, ויכולות להיות מאתגרות לפעמים
 . It is possible to die on a revenant level and your next character may have two revenants to deal with.; מוות בקומה שנמצאת בה רוח הנקם, עלול לגרום לכך שדמותך הבאה תצטרך להתמודד עם שתי רוחות
 . Level 1 will never create a revenant.; בקומה 1 לעולם לא תיווצר רוח נקם
+
+# Achievements;
+. Achievements are tracked per run and contribute to your fame score.;
+. This following list explains the requirements for unlocking each achievement.;
+/
+` {AchievementName}: {AchievementDescription};
 
 # Fame; תהילה
 . Fame is calculated by the following formula.; תהילה מחושבת על פי הנוסחה הבאה:

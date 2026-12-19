@@ -7325,6 +7325,7 @@ namespace Pathos
         I.Material = Materials.gemstone;
         I.Essence = RingEssence6;
         I.Price = Gold.FromCoins(300);
+        I.DefaultSanctity = Codex.Sanctities.Cursed;
         I.AddObviousIngestUse(Motions.eat, 15, Delay.FromTurns(10), Sonics.ring, A =>
         {
           A.MajorProperty(Properties.conflict);

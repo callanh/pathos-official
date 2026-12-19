@@ -2045,6 +2045,7 @@ FormatText,{MotionPresentName} {AssetName} with which item?,{AssetName} 'ı hang
 FormatText,{MotionPresentName} {FeatureName} which direction?,{FeatureName} hangi yöne {MotionPresentName} ?
 FormatText,{MotionPresentName} which item on {FeatureName}?,Hangi eşyayı {FeatureName} üzerinde {MotionPresentName}?
 FormatText,{Mount:CharacterName} mounted {Steed:CharacterName},
+FormatText,{Points} XP,
 FormatText,{Prisoner:CharacterName} {BlockName},{Prisoner:CharacterName} {BlockName}
 FormatText,{QualificationName} cast,{QualificationName} kullan
 FormatText,{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges},{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges}
@@ -3133,7 +3134,7 @@ LiteralText,actions,aksiyon
 LiteralText,ADD LEVEL,SEVİYE EKLE
 LiteralText,Add new adventurer,Yeni maceracı ekle
 LiteralText,ADJUST,AYARLA
-LiteralText,adjust difficulty,
+LiteralText,adjust challenge,
 LiteralText,adventurer,
 LiteralText,afflict,bela et
 LiteralText,AFFLICTED,ETKİLENDİ
@@ -3226,6 +3227,7 @@ LiteralText,CAST SPELLS,büyü kullan
 LiteralText,challenge,meydan okuma
 LiteralText,CHAMPION,ŞAMPİYON
 LiteralText,Change,
+LiteralText,Change note,
 LiteralText,Character,Karakter
 LiteralText,charged items,şarjlı itemler
 LiteralText,check for updates?,güncellemeleri kontrol et?
@@ -3315,6 +3317,7 @@ LiteralText,DEMOTE,PATLAT
 LiteralText,depth,derinlik
 LiteralText,Descend,
 LiteralText,DESCEND TO NEXT LEVEL,BİR SONRAKİ SEVİYEYE İN
+LiteralText,Description,
 LiteralText,destination,hedef
 LiteralText,destroy,yok et
 LiteralText,detect,sapta
@@ -3327,7 +3330,6 @@ LiteralText,DIALOGUE,
 LiteralText,dialogue?,
 LiteralText,DID NOT RANK,SIRAYA ALINMADI
 LiteralText,diet,diyet
-LiteralText,difficulty,zorluk
 LiteralText,digging,kazmak
 LiteralText,Disable ambient sounds,ambians sesini kapat
 LiteralText,Disable auto save on transition,etkileşime geçince otomatik kaydetmeyi kapat
@@ -3612,6 +3614,7 @@ LiteralText,no allies,yoldaş yok
 LiteralText,no ambient sounds,
 LiteralText,No appropriate items available,uygun bir eşya yok
 LiteralText,No key,
+LiteralText,no link selected,
 LiteralText,no records found,
 LiteralText,no resistances,
 LiteralText,no talents,yeteneksiz
@@ -3684,6 +3687,8 @@ LiteralText,Pray,Dua et
 LiteralText,preservation,korunma
 LiteralText,Press a button to assign it to this command.,
 LiteralText,Prevent revenant levels,mezar kaçkını seviyelerini engelle
+LiteralText,Preview image,
+LiteralText,Preview image must be less than 1MB.,
 LiteralText,Previous character,
 LiteralText,prisoner,
 LiteralText,probability,olasılık
@@ -3816,6 +3821,7 @@ LiteralText,SELECT ITEM,
 LiteralText,SELECT MAP,
 LiteralText,SELECT RESIDENT,
 LiteralText,SELECT SQUARE,
+LiteralText,Select Workshop Preview Image,
 LiteralText,self,kendine
 LiteralText,Self menu,
 LiteralText,SELL,SAT
@@ -3823,7 +3829,7 @@ LiteralText,SELL ALL,HEPSİNİ SAT
 LiteralText,SEND,YOLLA
 LiteralText,Send me an email,Bana bir e-mail at
 LiteralText,Services,Hizmetler
-LiteralText,SET DIFFICULTY,
+LiteralText,SET CHALLENGE,
 LiteralText,set starting location,
 LiteralText,Settings,Ayarlar
 LiteralText,sfx volume,
@@ -3998,6 +4004,8 @@ LiteralText,when untrapped,silahsızlandırındığında
 LiteralText,with demolition,yık
 LiteralText,WON'T EAT,YEMİYOR
 LiteralText,WORKBENCH MATERIALS,ÇALIŞMA MASASI MALZEMELERİ
+LiteralText,Workshop ID,
+LiteralText,Workshop ID must be blank or a valid number.,
 LiteralText,World,
 LiteralText,WRONG WAY,YANLIŞ YÖN
 LiteralText,"You are playing as anonymous, please register!","Kimliksiz oynuyorsun, lütfen kayıt ol!"

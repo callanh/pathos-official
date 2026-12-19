@@ -100,6 +100,7 @@ namespace Pathos
       conflict = AddProperty("conflict", P =>
       {
         P.Description = "Incites aggression and violence in those around you, driving even normally peaceful entities to attack one another. Useful but dangerous, it demands caution and comes at the cost of increased nutritional needs.";
+        P.Unwanted = true;
         P.IncreasedMetabolism = true;
         P.InspireHostility = true;
       });
@@ -235,6 +236,7 @@ namespace Pathos
       levitation = AddProperty("levitation", P =>
       {
         P.Description = "Floating above the ground allows you avoid many types of traps. If only you could reach the floor at the same time.";
+        P.Unwanted = true;
         P.Incompatible = true;
         P.AirborneLifting = true;
       });

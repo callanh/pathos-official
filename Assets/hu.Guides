@@ -286,9 +286,9 @@
 . There are other magical items and spells that can be used to unlock.;A zárakat egyéb mágikus tárgyakkal és varázslatokkal is ki lehet nyitni.
 
 # Traps;Csapdák
-. Traps have a difficulty rating that reflects the lethality of the device.;A csapdák különböző nehézségi fokozat alá esnek, amely a halálosságukat tükrözi.
-. This difficulty rating is also the minimum dungeon level the trap can be generated.;A nehézségi fokozat egyben azt is megmutatja, hogy az adott csapda melyik kazamataszinttől kezdve jelenik meg.
-. The chance to untrap is calculated from the difficulty of the device against your skill and dexterity modifier.;A csapda hatástalanításának esélye az eszköz nehézsége, valamint a képesség- és ügyességmódosítók alapján kerül kiszámításra.
+. Traps have a challenge rating that reflects the lethality of the device.;A csapdák különböző nehézségi fokozat alá esnek, amely a halálosságukat tükrözi.
+. This challenge rating is also the minimum dungeon level the trap can be generated.;A nehézségi fokozat egyben azt is megmutatja, hogy az adott csapda melyik kazamataszinttől kezdve jelenik meg.
+. The chance to untrap is calculated from the challenge of the device against your skill and dexterity modifier.;A csapda hatástalanításának esélye az eszköz nehézsége, valamint a képesség- és ügyességmódosítók alapján kerül kiszámításra.
 . If you have any transients such as fumbling, blindness, stunned, confusion or hallucination, you will find it harder to untrap.;Ha bármilyen átmeneti állapot hatása alatt állsz – például ügyetlenség, vakság, kábulás, zavartság vagy hallucináció –, nehezebb lesz a csapda hatástalanítása.
 . Untrapping requires you to move into the square.;A hatástalanításhoz a csapdára kell lépned.
 . A failure to untrap will cause it to be triggered.;Amennyiben nem sikerül hatástalanítani a csapdát, az adott eszköz bekapcsol.
@@ -375,6 +375,12 @@
 . They will be as tough as you were at full health and may be quite challenging at times.;A kísértetek ugyanolyan erősek lesznek, mint amilyen te voltál teljes életerővel a halálod előtt, így időnként nehéz lesz megbirkózni velük.
 . It is possible to die on a revenant level and your next character may have two revenants to deal with.;Előfordulhat, hogy meghalsz egy kísértetszinten, és a következő karakterednek két kísértettel is meg kell majd küzdenie.
 . Level 1 will never create a revenant.;Az 1. szinten soha nem kelnek életre kísértetek.
+
+# Achievements;
+. Achievements are tracked per run and contribute to your fame score.;
+. This following list explains the requirements for unlocking each achievement.;
+/
+` {AchievementName}: {AchievementDescription};
 
 # Fame;Hírnév
 . Fame is calculated by the following formula.;A hírnév a következő képlet alapján kerül kiszámításra.

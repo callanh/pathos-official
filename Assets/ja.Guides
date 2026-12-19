@@ -286,9 +286,9 @@
 . There are other magical items and spells that can be used to unlock.; 他にも解錠することができる魔法のアイテムや呪文があります。
 
 # Traps; 罠
-. Traps have a difficulty rating that reflects the lethality of the device.; 罠にはその危険性を反映した難易度があります。
-. This difficulty rating is also the minimum dungeon level the trap can be generated.; この難易度は、その罠が生成される最も低い階に相当します。
-. The chance to untrap is calculated from the difficulty of the device against your skill and dexterity modifier.; 罠解除の成功率は、罠の難易度と対するスキルの技能値および技巧による修正値により計算されます。
+. Traps have a challenge rating that reflects the lethality of the device.; 罠にはその危険性を反映した難易度があります。
+. This challenge rating is also the minimum dungeon level the trap can be generated.; この難易度は、その罠が生成される最も低い階に相当します。
+. The chance to untrap is calculated from the challenge of the device against your skill and dexterity modifier.; 罠解除の成功率は、罠の難易度と対するスキルの技能値および技巧による修正値により計算されます。
 . If you have any transients such as fumbling, blindness, stunned, confusion or hallucination, you will find it harder to untrap.; 不器用、盲目、ふらつき、混乱、幻覚などの状態になっている場合、罠の解除がより困難になります。
 . Untrapping requires you to move into the square.; 罠を解除するには、罠のあるマスに移動する必要があります。
 . A failure to untrap will cause it to be triggered.; 罠の解除に失敗すると、その罠が起動します。
@@ -375,6 +375,12 @@
 . They will be as tough as you were at full health and may be quite challenging at times.; 彼らは生前と同じライフや能力を持ち、強敵となる場合があります。
 . It is possible to die on a revenant level and your next character may have two revenants to deal with.; 黄泉帰りがいる階層で死んでしまい、別なキャラクターの冒険では2体の黄泉帰りを相手しないといけない可能性もあります。
 . Level 1 will never create a revenant.; ダンジョンの地下1階では決してプレイヤーの黄泉帰りは出現しません。
+
+# Achievements;
+. Achievements are tracked per run and contribute to your fame score.;
+. This following list explains the requirements for unlocking each achievement.;
+/
+` {AchievementName}: {AchievementDescription};
 
 # Fame; 名声
 . Fame is calculated by the following formula.; 名声は次の式で計算されます。

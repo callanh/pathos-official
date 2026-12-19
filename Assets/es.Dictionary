@@ -3,7 +3,7 @@ AchievementDescription,acquire uncontrolled teleportation.,teletransportación s
 AchievementDescription,Complete the module with a deathless victory.,Completa el módulo sin morir.
 AchievementDescription,dig through a wall.,cava un agujero en una pared.
 AchievementDescription,discover every item.,descubre todos los objetos.
-AchievementDescription,earn every achievement in a single run.,
+AchievementDescription,earn every achievement in a single run.,Obtén todos los logros en una misma partida.
 AchievementDescription,eat a non-food item.,come un objeto no comestible.
 AchievementDescription,encounter every entity.,encuentra todas las entidades.
 AchievementDescription,gain complete natural resistances.,obtener resistencia total a efectos naturales.
@@ -27,7 +27,7 @@ AchievementName,immunity,inmunidad
 AchievementName,Kaloi Opus,Kaloi Opus
 AchievementName,NetHack Codex,NetHack Codex
 AchievementName,peak form,en forma
-AchievementName,perfectionist,
+AchievementName,perfectionist,perfeccionista
 AchievementName,Pixel Sojourn,Pixel Sojourn
 AchievementName,polymorphism,polimorfismo
 AchievementName,polypiling,reciclador
@@ -184,7 +184,7 @@ AppearanceName,forked polearm,lanza de asta bifurcada
 AppearanceName,frayed cloth,trozo de tela
 AppearanceName,fur boots,botas de piel
 AppearanceName,fuzzy book,libro borroso
-AppearanceName,gemstone earrings,
+AppearanceName,gemstone earrings,pendientes de gema
 AppearanceName,glass orb,orbe de vidrio
 AppearanceName,glass ring,anillo de vidrio
 AppearanceName,glass wand,varita de vidrio
@@ -328,7 +328,7 @@ AppearanceName,runed short sword,espada corta con runas
 AppearanceName,runed spear,lanza con runas
 AppearanceName,runed wand,varita con runas
 AppearanceName,rusty wand,varita oxidada
-AppearanceName,safety gloves,
+AppearanceName,safety gloves,guantes de seguridad
 AppearanceName,samurai sword,espada samurai
 AppearanceName,sapphire ring,anillo de zafiro
 AppearanceName,scoped long gun,arma larga con mira telescópica
@@ -1082,59 +1082,59 @@ EncumbranceName,stressed,estresado
 EncumbranceName,unencumbered,sin carga
 EngulfmentName,engulfed,tragado
 EngulfmentName,swallowed,engullido
-EntityDescription,"A bipedal and semi-flightless species of domesticated fowl. Their merit is almost exclusively in their sourcing of food, be it through their eggs or their own meat.",
-EntityDescription,"A cubic amorph, perfectly shaped for cleaning right-angled dungeons. Has a penchant for indiscriminate consumption, courtesy of its highly corrosive chemical composition.",
-EntityDescription,"A lowly-ranked religious assistant, devoted to the faith and its teachings.",
+EntityDescription,"A bipedal and semi-flightless species of domesticated fowl. Their merit is almost exclusively in their sourcing of food, be it through their eggs or their own meat.","Ave doméstica bípeda que apenas vuela. Su mérito radica casi exclusivamente en su fuente de alimento, ya sea a través de sus huevos o de su propia carne."
+EntityDescription,"A cubic amorph, perfectly shaped for cleaning right-angled dungeons. Has a penchant for indiscriminate consumption, courtesy of its highly corrosive chemical composition.","Un cubo amorfo, con una forma perfecta para limpiar mazmorras de ángulos rectos. Tiene predilección por el consumo indiscriminado, debido a su composición química altamente corrosiva."
+EntityDescription,"A lowly-ranked religious assistant, devoted to the faith and its teachings.","Un asistente religioso con un cargo bajo, con devoción por la fe y sus enseñanzas."
 EntityDescription,A medium-sized creature prone to great ambition. Short-lived but ubiquitous; they are not to be underestimated.,Una criatura mediana propensa a grandes ambiciones. Corta vida pero ubicua; no deben ser subestimados.
-EntityDescription,"A modestly-sized predatory canine, well-known for adaptability and resourcefulness.",
-EntityDescription,A particularly cowardly variant of lizard which cannot blink.,
-EntityDescription,"A repulsive insect grown to unprecedented size. Although they are frightening to behold, they are unlikely to pose any serious threat.",
-EntityDescription,"A small canine with bright reddish-orange coat, a triangular face, pointed ears and bushy tail.",
-EntityDescription,"A sorcerer who has sworn an oath of darkness to master death, and in doing so has cursed their soul.",
-EntityDescription,"A stoic specialist, dedicated to the thankless task of keeping the insect population in check. Armed with a fly swatter, he takes his duties very seriously.",
-EntityDescription,"A tiny salamander, frequently found scampering around or swimming in ponds and streams. According to folk legends, the eye of the newt contains a touch of magical essence.",
-EntityDescription,"A trader of ill-repute, carrying criminally acquired stocks. Not a problem for you, unless they attempt a hostile acquisition of your holdings.",
-EntityDescription,"A vicious and overgrown rodent. Despite their evolution, they are still widely regarded as nothing much more than pests.",
-EntityDescription,"A violent outlaw, only motivated by the contents of your coin purse.",
-EntityDescription,"A young knight-in-training, squire to some dead fool deep down in the dungeons, no doubt.",
+EntityDescription,"A modestly-sized predatory canine, well-known for adaptability and resourcefulness.","Un canino depredador de tamaño moderado, conocido por su adaptabilidad e ingenio."
+EntityDescription,A particularly cowardly variant of lizard which cannot blink.,Una variante cobarde de un lagarto que no puede parpadear.
+EntityDescription,"A repulsive insect grown to unprecedented size. Although they are frightening to behold, they are unlikely to pose any serious threat.","Un insecto repulsivo con un tamaño descomunal. Aunque aterrador a la vista, no representa una amenaza seria."
+EntityDescription,"A small canine with bright reddish-orange coat, a triangular face, pointed ears and bushy tail.","Un cánido pequeño con pelaje rojo anaranjado intenso, una cara triangular, orejas puntiagudas y una cola peluda."
+EntityDescription,"A sorcerer who has sworn an oath of darkness to master death, and in doing so has cursed their soul.","Un hechicero que ha hecho un juramento de oscuridad para dominar la muerte y, al hacerlo, ha maldecido su propia alma."
+EntityDescription,"A stoic specialist, dedicated to the thankless task of keeping the insect population in check. Armed with a fly swatter, he takes his duties very seriously.","Un especialista imperturbable, dedicado a la ingrata tarea de mantener bajo control la población de insectos. Armado con un matamoscas, se toma sus tareas muy en serio."
+EntityDescription,"A tiny salamander, frequently found scampering around or swimming in ponds and streams. According to folk legends, the eye of the newt contains a touch of magical essence.","Una pequeña salamandra que suele verse correteando o nadando en estanques y arroyos. Según las leyendas populares, el ojo del tritón contiene un toque de esencia mágica."
+EntityDescription,"A trader of ill-repute, carrying criminally acquired stocks. Not a problem for you, unless they attempt a hostile acquisition of your holdings.","Un comerciante con mala reputación que lleva bienes robados. No va a ser un problema para ti, a menos que intente una adquisición agresiva de tus bienes."
+EntityDescription,"A vicious and overgrown rodent. Despite their evolution, they are still widely regarded as nothing much more than pests.","Un roedor feroz y de gran tamaño. A pesar de su evolución, todavía se lo considera, en gran medida, poco más que una plaga."
+EntityDescription,"A violent outlaw, only motivated by the contents of your coin purse.","Un violento forajido, solo motivado por los contenidos de tu bolsa de monedas."
+EntityDescription,"A young knight-in-training, squire to some dead fool deep down in the dungeons, no doubt.","Un joven caballero en formación, escudero de algún tonto muerto en el fondo de las mazmorras, sin duda."
 EntityDescription,"Amorphous beings who have no typical shape but often take on a translucent humanoid form. While unmistakable for anything other than a plasma-like ooze, this form enables the use of clothing and tools.","Seres amorfos que carecen de una forma típica, pero a menudo adoptan una forma translúcida similar a la de un humanoide. Aunque son inconfundibles por cualquier cosa que no sea una masa similar al plasma, esta forma les permite usar ropa y herramientas."
 EntityDescription,"An ancient race of towering recluses. Their terrifying size gives them immense strength, supplemented by a voracious diet of meats and minerals.","Una antigua raza de imponentes reclusos. Su tamaño aterrador les da una fuerza inmensa, complementada por una dieta voraz de carnes y minerales."
-EntityDescription,"An especially squat, bold and swaggering halfling.",
-EntityDescription,An expert sorcerer whose focus is the manipulation of physical reality.,
-EntityDescription,"An overgrown, acrid fungus that seems to emit oddly chilling fumes.",
-EntityDescription,"An ugly, dimwitted, bestial sort of hominid, possessing remarkable strength.",
-EntityDescription,"An unbelievably slow composite organism made of algae and fungi that is very similar to a plant, evolved from a species that is nearly identical but immobile.",
+EntityDescription,"An especially squat, bold and swaggering halfling.",Un halfling rechoncho especialmente audaz y arrogante.
+EntityDescription,An expert sorcerer whose focus is the manipulation of physical reality.,Un hechicero experto centrado en la manipulación de la realidad física.
+EntityDescription,"An overgrown, acrid fungus that seems to emit oddly chilling fumes.",Hongo enorme irritante que parece desprender emanaciones extrañamente escalofriantes.
+EntityDescription,"An ugly, dimwitted, bestial sort of hominid, possessing remarkable strength.","Una especie de homínido bestial, feo y torpe, dotado de una fuerza extraordinaria."
+EntityDescription,"An unbelievably slow composite organism made of algae and fungi that is very similar to a plant, evolved from a species that is nearly identical but immobile.","Un organismo compuesto, increíblemente lento y formado por algas y hongos, como una planta, que evolucionó a partir de una especie casi idéntica pero inmóvil."
 EntityDescription,"Astral beings who are a vessel for the indomitable spirit of a vanquished adventurer. Having no motivations of their own, they are glad to permit the possession; for the deceased adventurer, it is a second chance at revenge or redemption. Born from astral matter, they are slightly built, translucent and can move freely through physical obstacles.","Entidades astrales que contienen el indomable espiritu de aventureros derrotados. Al no tener motivaciones propias, se alegran de permitir la posesión. Para el aventurero fallecido, es una segunda oportunidad de venganza o redención. Nacidos de materia astral, están ligeramente armados fisicamente, son translúcidos y pueden moverse libremente a través de obstáculos físicos."
-EntityDescription,Bats of demonic origin that cannot be burned. Their unpleasant flesh passes on this resistance when consumed.,
+EntityDescription,Bats of demonic origin that cannot be burned. Their unpleasant flesh passes on this resistance when consumed.,Murciélagos de origen demoníaco que no pueden quemarse. Su carne desagradable transmite esta resistencia al ser consumida.
 EntityDescription,"Beautiful, otherworldly beings characterised by their signature halo and feathered wings. Strongly attuned to the struggle between good and evil, they sense the divinity within anything they hold.","Hermosos seres de otro mundo caracterizados por su peculiar halo y sus alas emplumadas. Fuertemente adaptados al conflicto entre el bien y el mal, sienten la divinidad dentro de todo lo que poseen."
-EntityDescription,Benign critters prone to hopping and cuteness.,
+EntityDescription,Benign critters prone to hopping and cuteness.,"Criaturas inofensivas, propensas a dar saltos y a ser adorables."
 EntityDescription,Beware this clockwork machine of war.,Cuidado con esta máquina de guerra relojesca.
 EntityDescription,Bipedal mechanical automatons with nearly unbounded artificial intelligence. Powered by a molten core engine that requires a constant supply of raw metals and is susceptible to water damage.,"Automatas, mecanicos y bípedos con una casi ilimitada inteligencia artificial. Funcionando bajo el impulso de un núcleo de motor fundido que requiere del constante sustento de metales crudos, mas son vulnerables a recibir daños con el simple tacto del agua."
-EntityDescription,"Devious little monsters prone to mischief and treachery. However, their remarkably low intellect does not allow for anything more than petty scheming.",
-EntityDescription,"Evil monkeys with bat wings, perhaps created by a wizard experimenting with transformation magic. They are obsessed with food and notorious for stealing it before flying away!",
+EntityDescription,"Devious little monsters prone to mischief and treachery. However, their remarkably low intellect does not allow for anything more than petty scheming.","Pequeños monstruos retorcidos, propensos a las travesuras y a la traición. Sin embargo, su intelecto limitado no les permite más que tramar planes insignificantes."
+EntityDescription,"Evil monkeys with bat wings, perhaps created by a wizard experimenting with transformation magic. They are obsessed with food and notorious for stealing it before flying away!","Monos malvados con alas de murciélago, tal vez creados por un mago que experimentaba con magia de transformación. Están obsesionados con la comida y son conocidos por robarla y salir volando."
 EntityDescription,"Fey creatures linked by powerful nature spirits to fuel their antics. They are stocky with furry lower bodies, cloven hooves of a goat and curled horns of a ram. Ribald and clever, they cheerfully lead hedonistic escapades of drinking, dancing and fighting.","Criaturas mágicas vinculadas por poderosos espíritus de la naturaleza para alimentar sus payasadas. Son fornidos con la parte inferior del cuerpo peludo, pezuñas hendidas de cabra y cuernos de carnero enroscados. Atrevidos e inteligentes, lideran alegremente escapadas hedonistas de bebidas, bailes y peleas."
 EntityDescription,"Imposing and heavily built, they resemble humanoid dragons with a snout, scaly hide and functional wings.","Imponentes y fornidos, se asemejan a dragones humanoides con caracteristicas reptilianas incluyendo la piel escamosa, hocico y garras afiladas."
 EntityDescription,"Large, omnivorous reptilians whose bestial ancestors dominated the world long before the birth of civilisation. They are fearsome predators, capable of leaping impressive distances and warding off many attacks with their thick scaly hides.","Grandes reptiles carnívoros cuyos bestiales antepasados dominaron el mundo mucho antes del nacimiento de la civilización. Son depredadores temibles, capaces de saltar distancias impresionantes y evitar muchos ataques con sus gruesas pieles escamosas."
 EntityDescription,Monstrous creatures with the head and tail of a bull and the body of a man.,"Criaturas monstruosas, con la cola y cabeza de un toro, pero con el cuerpo de un hombre. Fueron condenados a vagar por la mazmorra desde que sus ancestros se revelaran contra los dioses, maldecidos con una rabia incontrolable que viene casi siempre en los peores momentos."
-EntityDescription,Oversized rodents who make their homes in cesspools and gutters.,
+EntityDescription,Oversized rodents who make their homes in cesspools and gutters.,Roedores de gran tamaño que hacen sus hogares en fosas sépticas y canaletas.
 EntityDescription,"Perverse creatures of many aberrations but always with crimson skin and horns. Their mere presence compels others to act out their darkest, most violent desires.","Criaturas perversas de muchas aberraciones, pero siempre con piel y cuernos carmesí. Su mera presencia obliga a otros a exteriorizar sus deseos más oscuros y violentos."
 EntityDescription,"Ravenous, predatory species of monstrous humanoid with a severe hunch that causes the backs of their hands to drag on the ground. Despite the awkward physical appearance, they are powerfully built and are infamous for their ability to rapidly recover from any wound to their rubbery hide.","Especie voraz y depredadora de humanoide gigante con una fuerte joroba que hace que el dorso de sus manos se arrastre por el suelo. A pesar de la incómoda apariencia física , tienen una fuerte constitución  y son famosos por su capacidad para recuperarse rápidamente de cualquier herida en su piel elástica."
 EntityDescription,"Shape-shifting deviants, who thrive on their deceptive talents.","Demonios que cambian de forma, que prosperan con sus talentos engañosos."
-EntityDescription,"Small canines with a talent for scavenging. They are long-legged opportunistic omnivores, feeding mainly on small game unless starved and desperate.",
+EntityDescription,"Small canines with a talent for scavenging. They are long-legged opportunistic omnivores, feeding mainly on small game unless starved and desperate.","Pequeños cánidos con talento para carroñear. Son omnívoros oportunistas de patas largas, se alimentan principalmente de pequeñas presas a menos que estén muertos de hambre."
 EntityDescription,Small folk who prefer simple lives. They are notably gregarious and their build lends them well to less-than-noble endeavours.,"Gente pequeña que prefiere vidas simples. Son notablemente gregarios, y su constitución los presta bien a esfuerzos menos que nobles."
-EntityDescription,Small red bats which feast upon blood. Drinking from magical creatures has enhanced their abilities far beyond those of ordinary bats.,
-EntityDescription,"Small, frail but swift, they feed on mosquitoes and moths in the wild. Little more than nuisances in the dungeon, they're not even worth eating.",
+EntityDescription,Small red bats which feast upon blood. Drinking from magical creatures has enhanced their abilities far beyond those of ordinary bats.,Pequeños murciélagos rojos que se alimentan de sangre. Beber de criaturas mágicas ha potenciado sus habilidades más allá de las de un murciélago común.
+EntityDescription,"Small, frail but swift, they feed on mosquitoes and moths in the wild. Little more than nuisances in the dungeon, they're not even worth eating.","Pequeños y frágiles pero rápidos, se alimentan de mosquitos y polillas en la naturaleza. No son más que una molestia en la mazmorra, ni siquiera merece la pena comerlos."
 EntityDescription,"Spiritual beings fond of nature and magic. They are physically similar to humans, but often smaller and nimbler.","Seres espirituales que gustan de la naturaleza y la magia. Son físicamente similares a los humanos, pero a menudo son más pequeños y ágiles."
 EntityDescription,"Stout, short and hardy folk. They are known for their stubbornness, metalworking and love of alcohol.","Gente robusta, baja y resistente. Son conocidos por su obstinación, metalurgia y amor por el alcohol."
 EntityDescription,"Subterranean peoples of diminutive stature, fond of tinkering and magic. Evolved for subsistence living, their metabolism is suited for long adventures where food is scarce.","Gentes subterráneas de estatura diminuta, aficionados al jugueteo y la magia. Evolucionados para una vida de subsistencia, su metabolismo es adecuado para largas aventuras donde la comida escasea."
-EntityDescription,"The bane of ghouls and ghasts, vampire hunter extraordinaire - or so he would call himself. Always comes prepared with the standard assortment of silver and stakes to fulfil his lifelong purpose.",
-EntityDescription,"The head of a monastic operation, wise in all manners except for his meditative decision to delve into the dungeon.",
-EntityDescription,"The leader of a warrior clan somewhere out on the surface, carrying out the vengeful will of their ancestors. Their mountainous physique makes short work of anyone foolish enough to cross them.",
+EntityDescription,"The bane of ghouls and ghasts, vampire hunter extraordinaire - or so he would call himself. Always comes prepared with the standard assortment of silver and stakes to fulfil his lifelong purpose.","La pesadilla de ghouls y ghasts, cazador de vampiros extraordinario, o al menos así se autodenomina. Siempre viene preparado con el repertorio habitual de plata y estacas para cumplir su propósito de vida."
+EntityDescription,"The head of a monastic operation, wise in all manners except for his meditative decision to delve into the dungeon.","El jefe de una operación monástica, sabio en todos los sentidos excepto por su decisión meditativa de adentrarse en la mazmorra."
+EntityDescription,"The leader of a warrior clan somewhere out on the surface, carrying out the vengeful will of their ancestors. Their mountainous physique makes short work of anyone foolish enough to cross them.","El líder de un clan de guerreros en algún lugar de la superficie, que lleva la voluntad vengativa de sus ancestros. Su físico descomunal acaba rápidamente con cualquiera lo suficientemente tonto como para cruzarse en su camino."
 EntityDescription,"The lesser of the two ferrozygotic puddings, the brown pudding is said to taste more akin to rotted milk than a chocolate dessert. The pudding itself feeds upon fabrics and hides of all kind but its most known ability is its unique reproductive method. When brought into contact with iron the miracle of rotten slime binary fission takes place, creating two voracious offspring. Owing to the ubiquity of iron in the arms wielded by adventurers, this creature's population has only been growing with time.","Se dice que el pudding marrón, el menor de los puddings ferrocigóticos, tiene un sabor más parecido a la leche podrida que a un postre de chocolate. Se alimenta de telas y pieles de todo tipo pero su habilidad más conocida es su método reproductivo único. Cuando entra en contacto con hierro, el milagro de la fisión binaria de la baba podrida tiene lugar, creando dos descendientes voraces. Debido a la ubicuidad del hierro en las armas empuñadas por los aventureros, la población de esta criatura sólo ha ido creciendo con el tiempo."
-EntityDescription,"These flying beasts lurk in the upper floors of the dungeon, seeking easy meals with their massive jaws. They prefer to avoid a difficult fight.",
+EntityDescription,"These flying beasts lurk in the upper floors of the dungeon, seeking easy meals with their massive jaws. They prefer to avoid a difficult fight.","Estas bestias voladoras acechan los pisos superiores de la mazmorra, buscando presas fáciles con sus mandíbulas gigantes. Prefieren evitar las peleas difíciles."
 EntityDescription,"This mummy confection was created by steeping a human cadaver in honey. Somehow reanimated by an obscure cult of monks, it is both deadly and delicious.","Esta dulce momia se creó sumergiendo un cadáver humano en miel. De alguna manera reanimado por un oscuro culto de monjes, es a la vez mortal y delicioso."
 EntityDescription,This strange living bubble of corrosive fluids doesn't appear to have any offensive capabilities.,Esta extraña burbuja viviente de fluidos corrosivos no parece tener ninguna capacidad ofensiva.
-EntityDescription,"Though it may look like an insect, this bat behaves more like a howler monkey. Its piercing shriek is deafening and alerts nearby creatures to the presence of intruders.",
+EntityDescription,"Though it may look like an insect, this bat behaves more like a howler monkey. Its piercing shriek is deafening and alerts nearby creatures to the presence of intruders.","Aunque parezca un insecto, este murciélago se comporta más como un mono aullador. Su chillido agudo es ensordecedor y alerta a las criaturas cercanas de la presencia de intrusos."
 EntityDescription,"Tiny winged spirits, inherently magical and extraordinarily beautiful. When threatened, they can escape through distortions in spatial reality.","Pequeños espíritus alados, intrínsecamente mágicos y extraordinariamente bellos. Cuando se sienten amenazados, pueden escapar a través de distorsiones en la realidad espacial."
 EntityDescription,"Tortoise-like nomadic survivalists who leave their birthplace, from the moment they can walk, to travel the world with the comfort and protection of home on their backs.","Supervivientes nómadas similares a tortugas que, desde el momento en que pueden caminar, recorren el mundo llevando consigo la comodidad y protección de su hogar en sus espaldas, que es el lugar donde nacieron."
 EntityDescription,"Ugly, brutish creatures with cannibalistic tendencies; this warlike race is known for their impressive strength and intellectual incapabilities.",Criaturas feas y brutales con tendencias caníbales; esta raza guerrera es conocida por su impresionante fuerza e incapacidades intelectuales.
@@ -2045,6 +2045,7 @@ FormatText,{MotionPresentName} {AssetName} with which item?,¿{MotionPresentName
 FormatText,{MotionPresentName} {FeatureName} which direction?,¿{MotionPresentName} {FeatureName} en qué dirección?
 FormatText,{MotionPresentName} which item on {FeatureName}?,¿{MotionPresentName} qué objeto en {FeatureName}?
 FormatText,{Mount:CharacterName} mounted {Steed:CharacterName},{Mount:CharacterName} montado por {Steed:CharacterName}
+FormatText,{Points} XP,
 FormatText,{Prisoner:CharacterName} {BlockName},{Prisoner:CharacterName} {BlockName}
 FormatText,{QualificationName} cast,{QualificationName} lanzar
 FormatText,{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges},{Quantity} {Enchantment} {ItemName} {CharacterName} {SanctityName} {ContainerQualifier} {Charges}
@@ -2167,7 +2168,7 @@ GenerationType,workshop,workshop
 GradeName,artifact,artefacto
 GradeName,exotic,exótico
 GradeName,standard,estándard
-GroundDescription,"A dark, deep fissure in the ground. Stepping into it sends you plunging into the depths below.",
+GroundDescription,"A dark, deep fissure in the ground. Stepping into it sends you plunging into the depths below.",Una grieta oscura y profunda en el suelo. Pisar en ella te hace caer hacia las profundidades.
 GroundDescription,The cool stone surface has immaculate craftsmanship but is marked by damage and time.,La fría piedra fue inmaculadamente elaborada pero está marcada por el daño y el tiempo.
 GroundName,cave floor,suelo de cueva
 GroundName,chasm,abismo
@@ -2555,7 +2556,7 @@ ItemName,dilithium crystal,cristal de dilitio
 ItemName,dimension key,llave dimensional
 ItemName,Dire Needle,Aguja Sanguinaria
 ItemName,disencumbrance boots,botas de descarga
-ItemName,divine earrings,
+ItemName,divine earrings,pendientes divinos
 ItemName,Dragonbane,Rebanadragones
 ItemName,dread staff,bastón aterrador
 ItemName,Drilanze,Lanzaladro
@@ -2614,7 +2615,7 @@ ItemName,gauntlets of dexterity,guanteletes de destreza
 ItemName,gauntlets of fumbling,guanteletes de torpeza
 ItemName,gauntlets of phasing,guanteletes cambio de fase
 ItemName,gauntlets of power,guanteletes de poder
-ItemName,gauntlets of tunnelling,
+ItemName,gauntlets of tunnelling,guanteletes de excavación
 ItemName,Giantslayer,Cazagigantes
 ItemName,glaive,guja
 ItemName,gold coin,moneda de oro
@@ -3133,7 +3134,7 @@ LiteralText,actions,acciones
 LiteralText,ADD LEVEL,AÑADIR NIVEL
 LiteralText,Add new adventurer,Añadir aventurero
 LiteralText,ADJUST,AJUSTAR
-LiteralText,adjust difficulty,ajustar dificultad
+LiteralText,adjust challenge,ajustar dificultad
 LiteralText,adventurer,aventurero
 LiteralText,afflict,afligir
 LiteralText,AFFLICTED,AFLIJIDO
@@ -3226,6 +3227,7 @@ LiteralText,CAST SPELLS,LANZAR HECHIZOS
 LiteralText,challenge,desafío
 LiteralText,CHAMPION,CAMPEÓN
 LiteralText,Change,Cambiar
+LiteralText,Change note,
 LiteralText,Character,Personaje
 LiteralText,charged items,ítems cargados
 LiteralText,check for updates?,¿buscar actualizaciones?
@@ -3244,7 +3246,7 @@ LiteralText,Close,Cerrar
 LiteralText,closed,cerrado
 LiteralText,coins,monedas
 LiteralText,Command,Comando
-LiteralText,Community,
+LiteralText,Community,Comunidad
 LiteralText,companion,compañero
 LiteralText,compression,compresión
 LiteralText,Conceal,Ocultar
@@ -3252,7 +3254,7 @@ LiteralText,CONCEALED,OCULTADO
 LiteralText,concealing,encubrimiento
 LiteralText,CONDUCT,CONDUCTA
 LiteralText,Confirm,Confirma para
-LiteralText,Connect,
+LiteralText,Connect,Conectar
 LiteralText,connect portal,pasaje de conexión
 LiteralText,Connect to game hosted by another player.,Conéctate al juego hosteado por otro jugador.
 LiteralText,Console,Consola
@@ -3315,6 +3317,7 @@ LiteralText,DEMOTE,DEGRADAR
 LiteralText,depth,profundidad
 LiteralText,Descend,Descender
 LiteralText,DESCEND TO NEXT LEVEL,DESCENDER AL SIGUIENTE NIVEL
+LiteralText,Description,
 LiteralText,destination,destino
 LiteralText,destroy,destruir
 LiteralText,detect,detectar
@@ -3327,7 +3330,6 @@ LiteralText,DIALOGUE,DIALOGO
 LiteralText,dialogue?,dialogo?
 LiteralText,DID NOT RANK,NO OBTUVISTE RANGO
 LiteralText,diet,dieta
-LiteralText,difficulty,dificultad
 LiteralText,digging,cavar
 LiteralText,Disable ambient sounds,Desactivar los sonidos ambientales
 LiteralText,Disable auto save on transition,deshabilitar guardado automático en transición
@@ -3382,7 +3384,7 @@ LiteralText,drain item,drenar objeto
 LiteralText,Drop,Soltar
 LiteralText,DUAL WIELD,DOBLE EMPUÑADURA
 LiteralText,duration,duración
-LiteralText,Eat,
+LiteralText,Eat,Comer
 LiteralText,edible items,ítems comestibles
 LiteralText,egg,huevo de
 LiteralText,else,de otro modo
@@ -3612,6 +3614,7 @@ LiteralText,no allies,sin aliados
 LiteralText,no ambient sounds,sin sonidos ambientales
 LiteralText,No appropriate items available,No hay ítems apropiados disponibles
 LiteralText,No key,Sin tecla asignada
+LiteralText,no link selected,
 LiteralText,no records found,no se encontraron registros
 LiteralText,no resistances,sin resistencias
 LiteralText,no talents,sin talentos
@@ -3632,7 +3635,7 @@ LiteralText,nutrition,nutrición
 LiteralText,NUTRITION,NUTRICIÓN
 LiteralText,OBSTRUCTED,OBSTRUÍDO
 LiteralText,OFFLINE,DESCONECTADO
-LiteralText,On Steam,
+LiteralText,On Steam,En Steam
 LiteralText,ONE AT A TIME,UNO POR VEZ
 LiteralText,oOo,oOo
 LiteralText,Open,Abrir
@@ -3684,6 +3687,8 @@ LiteralText,Pray,Orar
 LiteralText,preservation,preservación
 LiteralText,Press a button to assign it to this command.,Pulsa un botón para asignarlo.
 LiteralText,Prevent revenant levels,prevenir niveles de renacidos
+LiteralText,Preview image,
+LiteralText,Preview image must be less than 1MB.,
 LiteralText,Previous character,Personaje anterior
 LiteralText,prisoner,prisionero
 LiteralText,probability,probabilidad
@@ -3695,7 +3700,7 @@ LiteralText,punish,castigar
 LiteralText,PUNISHED,CASTIGADO
 LiteralText,punishment?,castigo?
 LiteralText,PUNISHMENTS,CASTIGOS
-LiteralText,Purchase,
+LiteralText,Purchase,Comprar
 LiteralText,QUANTITY,CANTIDAD
 LiteralText,QUESTS,MISIONES
 LiteralText,Quick load,Carga rápida
@@ -3816,6 +3821,7 @@ LiteralText,SELECT ITEM,ESCOGER ÍTEM
 LiteralText,SELECT MAP,SELECCIONAR MAPA
 LiteralText,SELECT RESIDENT,SELECCIONAR RESIDENTE
 LiteralText,SELECT SQUARE,SELECCIONAR CUADRADO
+LiteralText,Select Workshop Preview Image,
 LiteralText,self,personalidad
 LiteralText,Self menu,Menú de personaje
 LiteralText,SELL,VENDER
@@ -3823,7 +3829,7 @@ LiteralText,SELL ALL,VENDER TODO
 LiteralText,SEND,ENVIAR
 LiteralText,Send me an email,envíame un e-mail
 LiteralText,Services,Servicios
-LiteralText,SET DIFFICULTY,ESCOGER DIFICULTAD
+LiteralText,SET CHALLENGE,ESCOGER DIFICULTAD
 LiteralText,set starting location,escoge ubicación de inicio
 LiteralText,Settings,Configuraciones
 LiteralText,sfx volume,volumen sfx
@@ -3998,6 +4004,8 @@ LiteralText,when untrapped,cuando está desarmado
 LiteralText,with demolition,destrucción
 LiteralText,WON'T EAT,NO COME
 LiteralText,WORKBENCH MATERIALS,MATERIALES PARA LA MESA DE TRABAJO
+LiteralText,Workshop ID,
+LiteralText,Workshop ID must be blank or a valid number.,
 LiteralText,World,Mundo
 LiteralText,WRONG WAY,SENTIDO INCORRECTO
 LiteralText,"You are playing as anonymous, please register!","Estás jugando de manera anónima, ¡por favor regístrate!"
@@ -4744,7 +4752,7 @@ SonicName,explosion,explosión
 SonicName,fizzle,chisporrotear
 SonicName,flash,destello
 SonicName,flute,flauta
-SonicName,focus tap,
+SonicName,focus tap,toque para enfocar
 SonicName,food,comida
 SonicName,footsteps,pasos
 SonicName,force,forzar

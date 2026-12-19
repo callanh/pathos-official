@@ -2045,6 +2045,7 @@ FormatText,{MotionPresentName} {AssetName} with which item?,{AssetName} {MotionP
 FormatText,{MotionPresentName} {FeatureName} which direction?,{FeatureName} {MotionPresentName} באיזה כיוון?
 FormatText,{MotionPresentName} which item on {FeatureName}?,איזה חפץ {MotionPresentName} על ה{FeatureName}?
 FormatText,{Mount:CharacterName} mounted {Steed:CharacterName},רכיבה של {Mount:CharacterName} על {Steed:CharacterName}
+FormatText,{Points} XP,
 FormatText,{Prisoner:CharacterName} {BlockName},{BlockName} {Prisoner:CharacterName}
 FormatText,{QualificationName} cast,קסם {QualificationName}
 FormatText,{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges},{Charges} {ItemName} {ContainerQualifier} {Enchantment} {CharacterName} {SanctityName} {Quantity}
@@ -3133,7 +3134,7 @@ LiteralText,actions,פעולות
 LiteralText,ADD LEVEL,הוספת רמה
 LiteralText,Add new adventurer,הוספת דמות חדשה
 LiteralText,ADJUST,תיקון
-LiteralText,adjust difficulty,תיקון רמת קושי
+LiteralText,adjust challenge,תיקון רמת קושי
 LiteralText,adventurer,דמות
 LiteralText,afflict,צרה
 LiteralText,AFFLICTED,בצרה
@@ -3226,6 +3227,7 @@ LiteralText,CAST SPELLS,הטלת קסם
 LiteralText,challenge,הסתערות
 LiteralText,CHAMPION,אליפות
 LiteralText,Change,שינוי
+LiteralText,Change note,
 LiteralText,Character,דמות
 LiteralText,charged items,חפצים טעונים
 LiteralText,check for updates?,לבדוק עדכונים?
@@ -3315,6 +3317,7 @@ LiteralText,DEMOTE,להוריד רמה
 LiteralText,depth,עומק
 LiteralText,Descend,ירידה
 LiteralText,DESCEND TO NEXT LEVEL,ירידה לקומה הבאה
+LiteralText,Description,
 LiteralText,destination,יעד
 LiteralText,destroy,להשמיד
 LiteralText,detect,איתור
@@ -3327,7 +3330,6 @@ LiteralText,DIALOGUE,דיאלוג
 LiteralText,dialogue?,דיאלוג?
 LiteralText,DID NOT RANK,לא בהיכל התהילה
 LiteralText,diet,תזונה
-LiteralText,difficulty,קושי
 LiteralText,digging,לחפור
 LiteralText,Disable ambient sounds,ביטול צלילי רקע
 LiteralText,Disable auto save on transition,ביטול שמירה אוטומטית במעבר
@@ -3612,6 +3614,7 @@ LiteralText,no allies,אין בני ברית
 LiteralText,no ambient sounds,אין צלילי רקע
 LiteralText,No appropriate items available,אין חפצים מתאימים
 LiteralText,No key,אין מפתח
+LiteralText,no link selected,
 LiteralText,no records found,לא מצאתי תיעוד
 LiteralText,no resistances,אין עמידויות
 LiteralText,no talents,אין כשרונות
@@ -3684,6 +3687,8 @@ LiteralText,Pray,להתפלל
 LiteralText,preservation,שימור
 LiteralText,Press a button to assign it to this command.,לחיצה על לחצן תשייך אותו לפקודה הזאת
 LiteralText,Prevent revenant levels,להימנע מרוחות נקם של עצמך
+LiteralText,Preview image,
+LiteralText,Preview image must be less than 1MB.,
 LiteralText,Previous character,הדמות הקודמת
 LiteralText,prisoner,במעצר
 LiteralText,probability,הסתברות
@@ -3816,6 +3821,7 @@ LiteralText,SELECT ITEM,בחירת פריט
 LiteralText,SELECT MAP,בחירת מפה
 LiteralText,SELECT RESIDENT,בחירת קבוע
 LiteralText,SELECT SQUARE,בחירת משבצת
+LiteralText,Select Workshop Preview Image,
 LiteralText,self,עצמי
 LiteralText,Self menu,תפריט עצמי
 LiteralText,SELL,למכור
@@ -3823,7 +3829,7 @@ LiteralText,SELL ALL,למכור הכל
 LiteralText,SEND,לשלוח
 LiteralText,Send me an email,לשלוח לי מייל
 LiteralText,Services,שירותים
-LiteralText,SET DIFFICULTY,קביעת רמת קושי
+LiteralText,SET CHALLENGE,קביעת רמת קושי
 LiteralText,set starting location,קביעת נקודת התחלה
 LiteralText,Settings,הגדרות
 LiteralText,sfx volume,עוצמת אפקטים קוליים
@@ -3998,6 +4004,8 @@ LiteralText,when untrapped,כאשר מנוטרלת
 LiteralText,with demolition,הרס
 LiteralText,WON'T EAT,סירוב לאכול
 LiteralText,WORKBENCH MATERIALS,חומרי שולחן העבודה
+LiteralText,Workshop ID,
+LiteralText,Workshop ID must be blank or a valid number.,
 LiteralText,World,עולם
 LiteralText,WRONG WAY,טעות בדרך
 LiteralText,"You are playing as anonymous, please register!",המשחק שלך במצב עילום-שם. נא להירשם!

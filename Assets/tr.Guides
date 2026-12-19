@@ -286,9 +286,9 @@
 . There are other magical items and spells that can be used to unlock.;Kilitlerde kullanabileceğin başka bir eşyalar ve büyülerde mevcuttur.
 
 # Traps;Tuzaklar
-. Traps have a difficulty rating that reflects the lethality of the device.; Tuzakların zorluk seviyeleri vardır ve bu seviyeler tuzağın ölümcüllüğünü belirlerler.
-. This difficulty rating is also the minimum dungeon level the trap can be generated.;Bu zorluk seviyesi tuzağın yaratılacağı asgari derinliği de belirler.
-. The chance to untrap is calculated from the difficulty of the device against your skill and dexterity modifier.;Bir tuzağı bozma ihtimalin beceri ve çevikliğinle hesaplanır.
+. Traps have a challenge rating that reflects the lethality of the device.; Tuzakların zorluk seviyeleri vardır ve bu seviyeler tuzağın ölümcüllüğünü belirlerler.
+. This challenge rating is also the minimum dungeon level the trap can be generated.;Bu zorluk seviyesi tuzağın yaratılacağı asgari derinliği de belirler.
+. The chance to untrap is calculated from the challenge of the device against your skill and dexterity modifier.;Bir tuzağı bozma ihtimalin beceri ve çevikliğinle hesaplanır.
 . If you have any transients such as fumbling, blindness, stunned, confusion or hallucination, you will find it harder to untrap.;Sakarlık, körlük, kafa karışıklığı, sersemlik veya varsanı etkisi altındaysan tuzakları bozmak zorlaşır.
 . Untrapping requires you to move into the square.;Tuzak bozmak seni tuzağın üstüne itecektir.
 . A failure to untrap will cause it to be triggered.;Eğer tuzağı bozamazsan bu tuzağı tetiklemene neden olacaktır.
@@ -375,6 +375,12 @@
 . They will be as tough as you were at full health and may be quite challenging at times.; Canın tamken ne kadar güçlüysen bu hortlak da o kadar güçlü olur ve bazen zorlayabilir.
 . It is possible to die on a revenant level and your next character may have two revenants to deal with.; Mezar kaçkınlı bir seviyede ölürsen bir sonraki karakterin iki kaçkınla uğraşmak zorunda kalabilir.
 . Level 1 will never create a revenant.; Birinci derinlikte asla kaçkın oluşmaz.
+
+# Achievements;
+. Achievements are tracked per run and contribute to your fame score.;
+. This following list explains the requirements for unlocking each achievement.;
+/
+` {AchievementName}: {AchievementDescription};
 
 # Fame;Şan
 . Fame is calculated by the following formula.;Şan bu formül ile hesaplanır:

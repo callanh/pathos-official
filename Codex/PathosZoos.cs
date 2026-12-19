@@ -38,7 +38,7 @@ namespace Pathos
 
       ant_hole = AddZoo("ant hole", Sonics.scuttle, Z =>
       {
-        Z.Difficulty = Entities.giant_ant.Difficulty + 1;
+        Z.Challenge = Entities.giant_ant.Challenge + 1;
         Z.Rarity = 2;
         Z.Loot.AddKit(Chance.OneIn8, Dice.One, Items.sandwich);
         Z.Loot.AddKit(Chance.OneIn8, Dice.One, Items.cheese);
@@ -49,7 +49,7 @@ namespace Pathos
 
       bee_hive = AddZoo("bee hive", Sonics.buzz, Z =>
       {
-        Z.Difficulty = Entities.killer_bee.Difficulty + 1;
+        Z.Challenge = Entities.killer_bee.Challenge + 1;
         Z.Rarity = 2;
         Z.Ground = Grounds.hive_floor;
         Z.Loot.AddKit(Chance.OneIn5, Dice.One, Items.lump_of_royal_jelly);
@@ -59,7 +59,7 @@ namespace Pathos
 
       barracks = AddZoo("barracks", Sonics.bugle, Z =>
       {
-        Z.Difficulty = Entities.captain.Difficulty + 1;
+        Z.Challenge = Entities.captain.Challenge + 1;
         Z.Rarity = 2;
         Z.Feature = Features.bed;
         Z.Loot.AddKit(Chance.OneIn10, Dice.One, Items.brass_bugle);
@@ -73,7 +73,7 @@ namespace Pathos
 
       cocknest = AddZoo("cocknest", Sonics.cluck, Z =>
       {
-        Z.Difficulty = Entities.cockatrice.Difficulty + 1;
+        Z.Challenge = Entities.cockatrice.Challenge + 1;
         Z.Rarity = 2;
         Z.Ground = Grounds.cave_floor;
         Z.Loot.AddKit(Chance.OneIn5, Dice.One, Items.egg);
@@ -95,7 +95,7 @@ namespace Pathos
         Debug.Assert(CollegeEntityArray.All(E => E.IsMercenary), "All college entities are intended to be mercenaries.");
         Debug.Assert(CollegeEntityArray.All(E => E.Level <= 21), "All college entities are expected to be less than level 20.");
 
-        Z.Difficulty = CollegeEntityArray.Max(E => E.Difficulty) + 1;
+        Z.Challenge = CollegeEntityArray.Max(E => E.Challenge) + 1;
         Z.Rarity = 2;
         Z.Feature = Features.workbench;
         Z.Ground = Grounds.obsidian_floor;
@@ -109,7 +109,7 @@ namespace Pathos
 
       dragon_nest = AddZoo("dragon nest", Sonics.roar, Z =>
       {
-        Z.Difficulty = Entities.adult_red_dragon.Difficulty + 1;
+        Z.Challenge = Entities.adult_red_dragon.Challenge + 1;
         Z.Rarity = 2;
         Z.Ground = Grounds.obsidian_floor;
         foreach (var DragonScaleItem in Items.DragonScales)
@@ -121,7 +121,7 @@ namespace Pathos
 
       graveyard = AddZoo("graveyard", Sonics.moan, Z =>
       {
-        Z.Difficulty = 1;
+        Z.Challenge = 1;
         Z.Rarity = 2;
         Z.Ground = Grounds.dirt;
         Z.Feature = Features.grave;
@@ -130,7 +130,7 @@ namespace Pathos
 
       gremlin_pit = AddZoo("gremlin pit", Sonics.cackle, Z =>
       {
-        Z.Difficulty = Entities.gremlin.Difficulty + 1;
+        Z.Challenge = Entities.gremlin.Challenge + 1;
         Z.Rarity = 2;
         Z.Loot.AddKit(Chance.OneIn8, Dice.One, Items.tripe_ration);
         Z.Loot.AddKit(Chance.OneIn8, Dice.One, Items.fortune_cookie);
@@ -141,7 +141,7 @@ namespace Pathos
 
       leprechaun_hall = AddZoo("leprechaun hall", Sonics.giggle, Z =>
       {
-        Z.Difficulty = Entities.leprechaun.Difficulty + 1;
+        Z.Challenge = Entities.leprechaun.Challenge + 1;
         Z.Rarity = 2;
         Z.Loot.AddKit(Chance.Always, Dice.Zero, Items.gold_coin);
         Z.AddSpawn(Chance.Always, Dice.One, [Entities.leprechaun_wizard]);
@@ -152,7 +152,7 @@ namespace Pathos
       {
         var MarineArray = Entities.List.Where(E => E.HasOnlyTerrain(Materials.water)).ToArray();
 
-        Z.Difficulty = MarineArray.Min(E => E.Level) + 1;
+        Z.Challenge = MarineArray.Min(E => E.Level) + 1;
         Z.Rarity = 2;
         Z.Ground = Grounds.water;
         Z.AddSpawn(Chance.OneIn3, Count: null, MarineArray);
@@ -161,7 +161,7 @@ namespace Pathos
 
       science_lab = AddZoo("science lab", Sonics.potion, Z =>
       {
-        Z.Difficulty = Math.Max(Math.Max(Entities.flesh_golem.Difficulty, Entities.quantum_mechanic.Difficulty), Entities.genetic_engineer.Difficulty) + 1;
+        Z.Challenge = Math.Max(Math.Max(Entities.flesh_golem.Challenge, Entities.quantum_mechanic.Challenge), Entities.genetic_engineer.Challenge) + 1;
         Z.Rarity = 2;
         Z.Ground = Grounds.marble_floor;
         Z.Loot.AddKit(Chance.OneIn10, Dice.One, Items.potion_of_acid);
@@ -180,7 +180,7 @@ namespace Pathos
 
       spider_nest = AddZoo("spider nest", Sonics.scuttle, Z =>
       {
-        Z.Difficulty = Entities.spider_queen.Difficulty + 1;
+        Z.Challenge = Entities.spider_queen.Challenge + 1;
         Z.Rarity = 2;
         //Z.Loot.AddKit(Chance.OneIn8, Dice.One, Items.egg); // TODO: spider egg?
         Z.Ground = Grounds.dirt;
@@ -191,7 +191,7 @@ namespace Pathos
 
       slumber_party = AddZoo("slumber party", Sonics.sigh, Z =>
       {
-        Z.Difficulty = Entities.mountain_nymph.Difficulty + 1;
+        Z.Challenge = Entities.mountain_nymph.Challenge + 1;
         Z.Rarity = 2;
         Z.Loot.AddKit(Chance.ThreeIn7, Dice.Zero, Items.gold_coin);
         Z.Loot.AddKit(Chance.OneIn60, Dice.One, Items.crystal_ball);
@@ -203,10 +203,10 @@ namespace Pathos
 
       tavern = AddZoo("tavern", Sonics.quaff, Z =>
       {
-        var TavernEntityArray = Codex.Kinds.mercenary.Entities.Where(E => E.Frequency != Frequency.None && E.IsEncounter && E.Difficulty <= 20).ToArray();
+        var TavernEntityArray = Codex.Kinds.mercenary.Entities.Where(E => E.Frequency != Frequency.None && E.IsEncounter && E.Challenge <= 20).ToArray();
         Debug.Assert(TavernEntityArray.All(E => E.IsMercenary), "All tavern entities are intended to be mercenaries.");
 
-        Z.Difficulty = 15;
+        Z.Challenge = 15;
         Z.Rarity = 2;
         Z.Feature = null;
         Z.Ground = Grounds.stone_floor;
@@ -220,7 +220,7 @@ namespace Pathos
 
       treasure_zoo = AddZoo("treasure zoo", Sonics.coins, Z =>
       {
-        Z.Difficulty = 1;
+        Z.Challenge = 1;
         Z.Rarity = 8;
         Z.Loot.AddKit(Chance.ThreeIn4, Dice.Zero, Items.gold_coin);
         Z.AddSpawn(Chance.Always, Count: null, []);

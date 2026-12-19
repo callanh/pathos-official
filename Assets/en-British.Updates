@@ -1,3 +1,23 @@
+2026-12-19
+- new guide: achievements.
+
+2026-12-16
+- levitation is now classified as an 'unwanted' property.
+
+2026-12-15
+- sound acoustics including relative left/right balance and (Windows only) environmental reverb.
+- animated gif support for Android. 
+- animated gif support for iOS. 
+- unidentified items no longer reveal their BCU via their price and essence, as shown in contextual help.
+- conflict is now classified as an 'unwanted' property.
+
+2026-12-14
+- consolidated challenge level and reward XP in the entity help (eg. challenge 6 (17 XP).
+- new blame XP system where experience points for killing an enemy are now shared proportionally by damage dealt per individual.
+
+2026-12-13
+- candidate fix for Android stutter when a sfx is first played.
+
 2026-12-06
 - help for blocks/boulders now includes it's elemental weakness and what happens when it is destroyed.
 - help for features now includes what happens when it is destroyed.

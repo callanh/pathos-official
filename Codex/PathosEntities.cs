@@ -198,8 +198,8 @@ namespace Pathos
         E.Description = "Beautiful, otherworldly beings characterised by their signature halo and feathered wings. Strongly attuned to the struggle between good and evil, they sense the divinity within anything they hold.";
         E.Glyph = Glyphs.angel;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.herbivore);
@@ -239,8 +239,8 @@ namespace Pathos
         E.Description = "Shape-shifting deviants, who thrive on their deceptive talents.";
         E.Glyph = Glyphs.changeling;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.herbivore);
@@ -279,8 +279,8 @@ namespace Pathos
         E.Description = "Perverse creatures of many aberrations but always with crimson skin and horns. Their mere presence compels others to act out their darkest, most violent desires.";
         E.Glyph = Glyphs.demon;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -320,8 +320,8 @@ namespace Pathos
         E.Description = "Stout, short and hardy folk. They are known for their stubbornness, metalworking and love of alcohol.";
         E.Glyph = Glyphs.dwarf;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -360,8 +360,8 @@ namespace Pathos
         E.Description = "Small folk who prefer simple lives. They are notably gregarious and their build lends them well to less-than-noble endeavours.";
         E.Glyph = Glyphs.halfling;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -399,8 +399,8 @@ namespace Pathos
         E.Description = "Spiritual beings fond of nature and magic. They are physically similar to humans, but often smaller and nimbler.";
         E.Glyph = Glyphs.elf;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -439,8 +439,8 @@ namespace Pathos
         E.Description = "Astral beings who are a vessel for the indomitable spirit of a vanquished adventurer. Having no motivations of their own, they are glad to permit the possession; for the deceased adventurer, it is a second chance at revenge or redemption. Born from astral matter, they are slightly built, translucent and can move freely through physical obstacles.";
         E.Glyph = Glyphs.echo;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 8, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.inediate);
@@ -478,8 +478,8 @@ namespace Pathos
         E.Description = "Tiny winged spirits, inherently magical and extraordinarily beautiful. When threatened, they can escape through distortions in spatial reality.";
         E.Glyph = Glyphs.fairy;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -518,8 +518,8 @@ namespace Pathos
         E.Description = "An ancient race of towering recluses. Their terrifying size gives them immense strength, supplemented by a voracious diet of meats and minerals.";
         E.Glyph = Glyphs.giant;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.geophagy);
@@ -557,8 +557,8 @@ namespace Pathos
         E.Description = "Subterranean peoples of diminutive stature, fond of tinkering and magic. Evolved for subsistence living, their metabolism is suited for long adventures where food is scarce.";
         E.Glyph = Glyphs.gnome;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -596,8 +596,8 @@ namespace Pathos
         E.Description = "A medium-sized creature prone to great ambition. Short-lived but ubiquitous; they are not to be underestimated.";
         E.Glyph = Glyphs.human;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -635,8 +635,8 @@ namespace Pathos
         E.Description = "Unfairly characterised as cowardly and weak, these diminutive reptilian creatures overcome their physical limitations by employing vicious and cunning strategies.";
         E.Glyph = Glyphs.kobold;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -677,8 +677,8 @@ namespace Pathos
         E.Description = "Large, omnivorous reptilians whose bestial ancestors dominated the world long before the birth of civilisation. They are fearsome predators, capable of leaping impressive distances and warding off many attacks with their thick scaly hides.";
         E.Glyph = Glyphs.lizardman;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // strong natural skin
         E.SetDiet(Diets.omnivore);
@@ -719,8 +719,8 @@ namespace Pathos
         E.Description = "Monstrous creatures with the head and tail of a bull and the body of a man.";
         E.Glyph = Glyphs.minotaur;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -760,8 +760,8 @@ namespace Pathos
         E.Description = "Imposing and heavily built, they resemble humanoid dragons with a snout, scaly hide and functional wings.";
         E.Glyph = Glyphs.dracon;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 13, P: +1, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -801,8 +801,8 @@ namespace Pathos
         E.Description = "Ugly, brutish creatures with cannibalistic tendencies; this warlike race is known for their impressive strength and intellectual incapabilities.";
         E.Glyph = Glyphs.orc;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -843,8 +843,8 @@ namespace Pathos
         E.Description = "Amorphous beings who have no typical shape but often take on a translucent humanoid form. While unmistakable for anything other than a plasma-like ooze, this form enables the use of clothing and tools.";
         E.Glyph = Glyphs.plasmoid;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 9, P: +1, S: +1, B: -2);
         E.SetDiet(Diets.organivore);
@@ -884,8 +884,8 @@ namespace Pathos
         E.Description = "Bipedal mechanical automatons with nearly unbounded artificial intelligence. Powered by a molten core engine that requires a constant supply of raw metals and is susceptible to water damage.";
         E.Glyph = Glyphs.robot;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 11, P: -1, S: +0, B: +1);
         E.SetDiet(Diets.metalivore);
@@ -930,8 +930,8 @@ namespace Pathos
         E.Description = "Fey creatures linked by powerful nature spirits to fuel their antics. They are stocky with furry lower bodies, cloven hooves of a goat and curled horns of a ram. Ribald and clever, they cheerfully lead hedonistic escapades of drinking, dancing and fighting.";
         E.Glyph = Glyphs.satyr_male;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -971,8 +971,8 @@ namespace Pathos
         E.Description = "Tortoise-like nomadic survivalists who leave their birthplace, from the moment they can walk, to travel the world with the comfort and protection of home on their backs.";
         E.Glyph = Glyphs.tortle;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -1015,8 +1015,8 @@ namespace Pathos
         E.Description = "Ravenous, predatory species of monstrous humanoid with a severe hunch that causes the backs of their hands to drag on the ground. Despite the awkward physical appearance, they are powerfully built and are infamous for their ability to rapidly recover from any wound to their rubbery hide.";
         E.Glyph = Glyphs.troll_male;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // tough natural skin.
         E.SetDiet(Diets.geophagy);
@@ -1057,8 +1057,8 @@ namespace Pathos
         E.Glyph = Glyphs.archangel;
         E.Sonic = Sonics.prayer;
         E.Level = 14;
-        E.Challenge = 415;
-        E.Difficulty = 19;
+        E.RewardXP = 415;
+        E.Challenge = 19;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.herbivore);
@@ -1109,8 +1109,8 @@ namespace Pathos
         E.Glyph = Glyphs.astral_deva;
         E.Sonic = Sonics.prayer;
         E.Level = 18;
-        E.Challenge = 604;
-        E.Difficulty = 24;
+        E.RewardXP = 604;
+        E.Challenge = 24;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +5 from dex = 26.
         E.SetDiet(Diets.herbivore);
@@ -1160,8 +1160,8 @@ namespace Pathos
         E.Glyph = Glyphs.monadic_deva;
         E.Sonic = Sonics.prayer;
         E.Level = 15;
-        E.Challenge = 456;
-        E.Difficulty = 21;
+        E.RewardXP = 456;
+        E.Challenge = 21;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +4 from dex = 24.
         E.SetDiet(Diets.herbivore);
@@ -1210,8 +1210,8 @@ namespace Pathos
         E.Glyph = Glyphs.movanic_deva;
         E.Sonic = Sonics.prayer;
         E.Level = 12;
-        E.Challenge = 386;
-        E.Difficulty = 19;
+        E.RewardXP = 386;
+        E.Challenge = 19;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // +3 from dex = 22.
         E.SetDiet(Diets.herbivore);
@@ -1256,8 +1256,8 @@ namespace Pathos
         E.Glyph = Glyphs.archon;
         E.Sonic = Sonics.electricity;
         E.Level = 19;
-        E.Challenge = 662;
-        E.Difficulty = 26;
+        E.RewardXP = 662;
+        E.Challenge = 26;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 22, P: +0, S: +0, B: +0); // +5 from dex = 27.
         E.SetDiet(Diets.herbivore);
@@ -1311,8 +1311,8 @@ namespace Pathos
         E.Glyph = Glyphs.couatl;
         E.Sonic = Sonics.hiss;
         E.Level = 8;
-        E.Challenge = 148;
-        E.Difficulty = 11;
+        E.RewardXP = 148;
+        E.Challenge = 11;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0); // +5 from dex = 15.
         E.SetDiet(Diets.carnivore);
@@ -1365,8 +1365,8 @@ namespace Pathos
         E.Glyph = Glyphs.kirin;
         E.Sonic = Sonics.neigh;
         E.Level = 16;
-        E.Challenge = 472;
-        E.Difficulty = 21;
+        E.RewardXP = 472;
+        E.Challenge = 21;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +5 from dex = 23.
         E.SetDiet(Diets.herbivore);
@@ -1419,8 +1419,8 @@ namespace Pathos
         E.Glyph = Glyphs.Aleax;
         E.Sonic = Sonics.prayer;
         E.Level = 50;
-        E.Challenge = 5208;
-        E.Difficulty = 55;
+        E.RewardXP = 5208;
+        E.Challenge = 55;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 30, P: +0, S: +0, B: +0); // +4 fromd ex.
@@ -1469,8 +1469,8 @@ namespace Pathos
         E.Glyph = Glyphs.Planetar;
         E.Sonic = Sonics.prayer;
         E.Level = 50;
-        E.Challenge = 5642;
-        E.Difficulty = 55;
+        E.RewardXP = 5642;
+        E.Challenge = 55;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 30, P: +0, S: +0, B: +0); // +5 from dex = 35.
@@ -1527,8 +1527,8 @@ namespace Pathos
         E.Glyph = Glyphs.Solar;
         E.Sonic = Sonics.prayer;
         E.Level = 50;
-        E.Challenge = 5100;
-        E.Difficulty = 55;
+        E.RewardXP = 5100;
+        E.Challenge = 55;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 30, P: +0, S: +0, B: +0); // +6 from dex = 36.
@@ -1589,8 +1589,8 @@ namespace Pathos
         E.Glyph = Glyphs.assassin_bug;
         E.Sonic = Sonics.scuttle;
         E.Level = 7;
-        E.Challenge = 121;
-        E.Difficulty = 9;
+        E.RewardXP = 121;
+        E.Challenge = 9;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +2 from dex = 15.
         E.SetDiet(Diets.carnivore);
@@ -1638,8 +1638,8 @@ namespace Pathos
         E.Glyph = Glyphs.black_wasp;
         E.Sonic = Sonics.buzz;
         E.Level = 11;
-        E.Challenge = 349;
-        E.Difficulty = 13;
+        E.RewardXP = 349;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +2 from dex = 19.
         E.SetDiet(Diets.herbivore);
@@ -1691,8 +1691,8 @@ namespace Pathos
         E.Glyph = Glyphs.fire_ant;
         E.Sonic = Sonics.scuttle;
         E.Level = 17;
-        E.Challenge = 237;
-        E.Difficulty = 15;
+        E.RewardXP = 237;
+        E.Challenge = 15;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // +1 from dex = 20.
         E.SetDiet(Diets.carnivore);
@@ -1737,8 +1737,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_ant;
         E.Sonic = Sonics.scuttle;
         E.Level = 2;
-        E.Challenge = 8;
-        E.Difficulty = 4;
+        E.RewardXP = 8;
+        E.Challenge = 4;
         E.Frequency = Frequency.Typical;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +1 from dex.
         E.SetDiet(Diets.carnivore);
@@ -1780,8 +1780,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_beetle;
         E.Sonic = Sonics.scuttle;
         E.Level = 22;
-        E.Challenge = 684;
-        E.Difficulty = 23;
+        E.RewardXP = 684;
+        E.Challenge = 23;
         E.Frequency = Frequency.Typical;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // -1 from dex = 18.
         E.SetDiet(Diets.carnivore);
@@ -1827,8 +1827,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_cockroach;
         E.Sonic = Sonics.scuttle;
         E.Level = 0;
+        E.RewardXP = 1;
         E.Challenge = 1;
-        E.Difficulty = 1;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.omnivore);
@@ -1870,8 +1870,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_flea;
         E.Sonic = Sonics.buzz;
         E.Level = 3;
-        E.Challenge = 16;
-        E.Difficulty = 5;
+        E.RewardXP = 16;
+        E.Challenge = 5;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0); // +2 from dex = 14.
         E.SetDiet(Diets.carnivore);
@@ -1914,8 +1914,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_louse;
         E.Sonic = Sonics.buzz;
         E.Level = 5;
-        E.Challenge = 32;
-        E.Difficulty = 7;
+        E.RewardXP = 32;
+        E.Challenge = 7;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +3 from dex = 14.
         E.SetDiet(Diets.carnivore);
@@ -1965,8 +1965,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_tick;
         E.Sonic = Sonics.buzz;
         E.Level = 1;
-        E.Challenge = 5;
-        E.Difficulty = 1;
+        E.RewardXP = 5;
+        E.Challenge = 1;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -2008,8 +2008,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_termite;
         E.Sonic = Sonics.buzz;
         E.Level = 3;
-        E.Challenge = 19;
-        E.Difficulty = 4;
+        E.RewardXP = 19;
+        E.Challenge = 4;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.xylophagy);
@@ -2055,8 +2055,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_wasp;
         E.Sonic = Sonics.buzz;
         E.Level = 17;
-        E.Challenge = 362;
-        E.Difficulty = 19;
+        E.RewardXP = 362;
+        E.Challenge = 19;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2 from dex = 20.
         E.SetDiet(Diets.herbivore);
@@ -2108,8 +2108,8 @@ namespace Pathos
         E.Glyph = Glyphs.killer_bee;
         E.Sonic = Sonics.buzz;
         E.Level = 1;
-        E.Challenge = 26;
-        E.Difficulty = 5;
+        E.RewardXP = 26;
+        E.Challenge = 5;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // +2 from dex = 21.
         E.SetDiet(Diets.carnivore);
@@ -2157,8 +2157,8 @@ namespace Pathos
         E.Glyph = Glyphs.killer_beetle;
         E.Sonic = Sonics.scuttle;
         E.Level = 28;
-        E.Challenge = 1153;
-        E.Difficulty = 29;
+        E.RewardXP = 1153;
+        E.Challenge = 29;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 26, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.carnivore);
@@ -2206,8 +2206,8 @@ namespace Pathos
         E.Glyph = Glyphs.migo_drone;
         E.Sonic = Sonics.buzz;
         E.Level = 7;
-        E.Challenge = 74;
-        E.Difficulty = 10;
+        E.RewardXP = 74;
+        E.Challenge = 10;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 22, P: +0, S: +0, B: +0); // -2 from dex = 20.
         E.SetDiet(Diets.carnivore);
@@ -2255,8 +2255,8 @@ namespace Pathos
         E.Glyph = Glyphs.migo_warrior;
         E.Sonic = Sonics.buzz;
         E.Level = 10;
-        E.Challenge = 197;
-        E.Difficulty = 14;
+        E.RewardXP = 197;
+        E.Challenge = 14;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0); // -1 from dex = 23.
         E.SetDiet(Diets.carnivore);
@@ -2305,8 +2305,8 @@ namespace Pathos
         E.Glyph = Glyphs.migo_queen;
         E.Sonic = Sonics.buzz;
         E.Level = 15;
-        E.Challenge = 332;
-        E.Difficulty = 18;
+        E.RewardXP = 332;
+        E.Challenge = 18;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 22, P: +0, S: +0, B: +0); // +1 from dex = 23.
         E.SetDiet(Diets.carnivore);
@@ -2364,8 +2364,8 @@ namespace Pathos
         E.Glyph = Glyphs.queen_bee;
         E.Sonic = Sonics.buzz;
         E.Level = 19;
-        E.Challenge = 648;
-        E.Difficulty = 21;
+        E.RewardXP = 648;
+        E.Challenge = 21;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.herbivore);
@@ -2419,8 +2419,8 @@ namespace Pathos
         E.Glyph = Glyphs.snow_ant;
         E.Sonic = Sonics.scuttle;
         E.Level = 17;
-        E.Challenge = 237;
-        E.Difficulty = 15;
+        E.RewardXP = 237;
+        E.Challenge = 15;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -2464,8 +2464,8 @@ namespace Pathos
         E.Glyph = Glyphs.soldier_ant;
         E.Sonic = Sonics.scuttle;
         E.Level = 3;
-        E.Challenge = 22;
-        E.Difficulty = 6;
+        E.RewardXP = 22;
+        E.Challenge = 6;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -2513,8 +2513,8 @@ namespace Pathos
         E.Glyph = Glyphs.spitting_beetle;
         E.Sonic = Sonics.scuttle;
         E.Level = 25;
-        E.Challenge = 946;
-        E.Difficulty = 27;
+        E.RewardXP = 946;
+        E.Challenge = 27;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 26, P: +0, S: +0, B: +0); // +2 from dex = 28.
         E.SetDiet(Diets.carnivore);
@@ -2564,8 +2564,8 @@ namespace Pathos
         E.Glyph = Glyphs.tsetse_fly;
         E.Sonic = Sonics.buzz;
         E.Level = 3;
-        E.Challenge = 68;
-        E.Difficulty = 8;
+        E.RewardXP = 68;
+        E.Challenge = 8;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +4 from dex = 20.
         E.SetDiet(Diets.hematophagy);
@@ -2622,8 +2622,8 @@ namespace Pathos
         E.Glyph = Glyphs.yellow_jacket;
         E.Sonic = Sonics.buzz;
         E.Level = 13;
-        E.Challenge = 182;
-        E.Difficulty = 15;
+        E.RewardXP = 182;
+        E.Challenge = 15;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +3 from dex = 18.
         E.SetDiet(Diets.carnivore);
@@ -2679,8 +2679,8 @@ namespace Pathos
         E.Glyph = Glyphs.athol;
         E.Sonic = Sonics.chirp;
         E.Level = 5;
-        E.Challenge = 22;
-        E.Difficulty = 6;
+        E.RewardXP = 22;
+        E.Challenge = 6;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +2 from DEX.
         E.SetDiet(Diets.carnivore);
@@ -2724,8 +2724,8 @@ namespace Pathos
         E.Glyph = Glyphs.bat;
         E.Sonic = Sonics.chirp;
         E.Level = 0;
-        E.Challenge = 6;
-        E.Difficulty = 2;
+        E.RewardXP = 6;
+        E.Challenge = 2;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0); // +2 from dex = 12.
         E.SetDiet(Diets.carnivore);
@@ -2769,8 +2769,8 @@ namespace Pathos
         E.Glyph = Glyphs.byakhee;
         E.Sonic = Sonics.chirp;
         E.Level = 18;
-        E.Challenge = 575;
-        E.Difficulty = 22;
+        E.RewardXP = 575;
+        E.Challenge = 22;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +3 from dex = 24
         E.SetDiet(Diets.carnivore);
@@ -2821,8 +2821,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_bat;
         E.Sonic = Sonics.chirp;
         E.Level = 2;
-        E.Challenge = 10;
-        E.Difficulty = 3;
+        E.RewardXP = 10;
+        E.Challenge = 3;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +2 from dex = 13.
         E.SetDiet(Diets.carnivore);
@@ -2865,8 +2865,8 @@ namespace Pathos
         E.Glyph = Glyphs.harpy;
         E.Sonic = Sonics.chirp;
         E.Level = 16;
-        E.Challenge = 397;
-        E.Difficulty = 18;
+        E.RewardXP = 397;
+        E.Challenge = 18;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +3 from dex = 24
         E.SetDiet(Diets.carnivore);
@@ -2918,8 +2918,8 @@ namespace Pathos
         E.Glyph = Glyphs.hellbat;
         E.Sonic = Sonics.chirp;
         E.Level = 7;
-        E.Challenge = 69;
-        E.Difficulty = 9;
+        E.RewardXP = 69;
+        E.Challenge = 9;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0); // +3 from dex = 13.
         E.SetDiet(Diets.carnivore);
@@ -2964,8 +2964,8 @@ namespace Pathos
         E.Glyph = Glyphs.mobat;
         E.Sonic = Sonics.chirp;
         E.Level = 10;
-        E.Challenge = 152;
-        E.Difficulty = 12;
+        E.RewardXP = 152;
+        E.Challenge = 12;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +5 from dex
         E.SetDiet(Diets.carnivore);
@@ -3015,8 +3015,8 @@ namespace Pathos
         E.Glyph = Glyphs.mongbat;
         E.Sonic = Sonics.chirp;
         E.Level = 7;
-        E.Challenge = 55;
-        E.Difficulty = 9;
+        E.RewardXP = 55;
+        E.Challenge = 9;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 9, P: +0, S: +0, B: +0); // +4 from DEX.
         E.SetDiet(Diets.carnivore);
@@ -3063,8 +3063,8 @@ namespace Pathos
         E.Glyph = Glyphs.nightgaunt;
         //E.Sonic = Sonics.chirp;
         E.Level = 27;
-        E.Challenge = 827;
-        E.Difficulty = 27;
+        E.RewardXP = 827;
+        E.Challenge = 27;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0); // +3 from dex = 27.
         E.SetDiet(Diets.carnivore);
@@ -3114,8 +3114,8 @@ namespace Pathos
         E.Glyph = Glyphs.rhumbat;
         E.Sonic = Sonics.chirp;
         E.Level = 7;
-        E.Challenge = 54;
-        E.Difficulty = 9;
+        E.RewardXP = 54;
+        E.Challenge = 9;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +2 from DEX.
         E.SetDiet(Diets.carnivore);
@@ -3159,8 +3159,8 @@ namespace Pathos
         E.Glyph = Glyphs.vampire_bat;
         E.Sonic = Sonics.chirp;
         E.Level = 13;
-        E.Challenge = 225;
-        E.Difficulty = 15;
+        E.RewardXP = 225;
+        E.Challenge = 15;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +3 from DEX = 21.
         E.SetDiet(Diets.hematophagy);
@@ -3211,8 +3211,8 @@ namespace Pathos
         E.Glyph = Glyphs.fledgling_raven;
         E.Sonic = Sonics.squawk;
         E.Level = 2;
-        E.Challenge = 11;
-        E.Difficulty = 3;
+        E.RewardXP = 11;
+        E.Challenge = 3;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -3255,8 +3255,8 @@ namespace Pathos
         E.Glyph = Glyphs.juvenile_raven;
         E.Sonic = Sonics.squawk;
         E.Level = 4;
-        E.Challenge = 33;
-        E.Difficulty = 6;
+        E.RewardXP = 33;
+        E.Challenge = 6;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +1 from dex.
         E.SetDiet(Diets.carnivore);
@@ -3299,8 +3299,8 @@ namespace Pathos
         E.Glyph = Glyphs.adult_raven;
         E.Sonic = Sonics.squawk;
         E.Level = 6;
-        E.Challenge = 63;
-        E.Difficulty = 8;
+        E.RewardXP = 63;
+        E.Challenge = 8;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -3343,8 +3343,8 @@ namespace Pathos
         E.Glyph = Glyphs.chickatrice;
         E.Sonic = Sonics.cluck;
         E.Level = 3;
-        E.Challenge = 60;
-        E.Difficulty = 5;
+        E.RewardXP = 60;
+        E.Challenge = 5;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -3399,8 +3399,8 @@ namespace Pathos
         E.Glyph = Glyphs.chicken;
         E.Sonic = Sonics.cluck;
         E.Level = 2;
-        E.Challenge = 2;
-        E.Difficulty = 1;
+        E.RewardXP = 2;
+        E.Challenge = 1;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.herbivore); // TODO: should chicken be omnivore?
@@ -3442,8 +3442,8 @@ namespace Pathos
         E.Glyph = Glyphs.cockatoo;
         E.Sonic = Sonics.chirp;
         E.Level = 3;
-        E.Challenge = 13;
-        E.Difficulty = 4;
+        E.RewardXP = 13;
+        E.Challenge = 4;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.herbivore);
@@ -3485,8 +3485,8 @@ namespace Pathos
         E.Glyph = Glyphs.cockatrice;
         E.Sonic = Sonics.hiss;
         E.Level = 5;
-        E.Challenge = 129;
-        E.Difficulty = 7;
+        E.RewardXP = 129;
+        E.Challenge = 7;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -3541,8 +3541,8 @@ namespace Pathos
         E.Glyph = Glyphs.parrot;
         E.Sonic = Sonics.chirp;
         E.Level = 8;
-        E.Challenge = 53;
-        E.Difficulty = 9;
+        E.RewardXP = 53;
+        E.Challenge = 9;
         E.Frequency = Frequency.Elusive;
         E.Imitation = true; // imitate other monsters.
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0);
@@ -3585,8 +3585,8 @@ namespace Pathos
         E.Glyph = Glyphs.pyrolisk;
         E.Sonic = Sonics.chirp;
         E.Level = 11;
-        E.Challenge = 203;
-        E.Difficulty = 13;
+        E.RewardXP = 203;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +1 from dex.
         E.SetDiet(Diets.carnivore);
@@ -3649,8 +3649,8 @@ namespace Pathos
         E.Sonic = Sonics.burble;
         E.Glyph = Glyphs.acid_blob;
         E.Level = 1;
-        E.Challenge = 4;
-        E.Difficulty = 2;
+        E.RewardXP = 4;
+        E.Challenge = 2;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewBlobDefence(14); // -2 from dex.
         E.SetDiet(Diets.omnivore);
@@ -3699,8 +3699,8 @@ namespace Pathos
         E.Glyph = Glyphs.burbling_blob;
         E.Sonic = Sonics.burble;
         E.Level = 14;
-        E.Challenge = 278;
-        E.Difficulty = 15;
+        E.RewardXP = 278;
+        E.Challenge = 15;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewBlobDefence(13); // -1 from dex.
         E.SetDiet(Diets.omnivore);
@@ -3750,8 +3750,8 @@ namespace Pathos
         E.Glyph = Glyphs.gelatinous_cube;
         E.Sonic = Sonics.burble;
         E.Level = 6;
-        E.Challenge = 52;
-        E.Difficulty = 8;
+        E.RewardXP = 52;
+        E.Challenge = 8;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewBlobDefence(12);
         E.SetDiet(Diets.organivore);
@@ -3810,8 +3810,8 @@ namespace Pathos
         E.Glyph = Glyphs.jiggling_blob;
         E.Sonic = Sonics.burble;
         E.Level = 10;
-        E.Challenge = 174;
-        E.Difficulty = 11;
+        E.RewardXP = 174;
+        E.Challenge = 11;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewBlobDefence(13); // -1 from dex.
         E.SetDiet(Diets.omnivore);
@@ -3859,8 +3859,8 @@ namespace Pathos
         E.Glyph = Glyphs.lava_blob;
         E.Sonic = Sonics.burble;
         E.Level = 10;
-        E.Challenge = 194;
-        E.Difficulty = 12;
+        E.RewardXP = 194;
+        E.Challenge = 12;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewBlobDefence(18); // -1 from dex.
         E.SetTerrain(Materials.air, Materials.fire, Materials.lava);
@@ -3910,8 +3910,8 @@ namespace Pathos
         E.Glyph = Glyphs.quivering_blob;
         E.Sonic = Sonics.burble;
         E.Level = 5;
-        E.Challenge = 29;
-        E.Difficulty = 6;
+        E.RewardXP = 29;
+        E.Challenge = 6;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewBlobDefence(14); // -2 from dex.
         E.SetDiet(Diets.omnivore);
@@ -3955,8 +3955,8 @@ namespace Pathos
         E.Glyph = Glyphs.static_blob;
         E.Sonic = Sonics.burble;
         E.Level = 12;
-        E.Challenge = 258;
-        E.Difficulty = 14;
+        E.RewardXP = 258;
+        E.Challenge = 14;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewBlobDefence(21); // -1 from dex.
         E.SetDiet(Diets.omnivore);
@@ -4009,8 +4009,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.plains_centaur;
         E.Level = 4;
-        E.Challenge = 25;
-        E.Difficulty = 6;
+        E.RewardXP = 25;
+        E.Challenge = 6;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -4057,8 +4057,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.forest_centaur;
         E.Level = 10;
-        E.Challenge = 160;
-        E.Difficulty = 12;
+        E.RewardXP = 160;
+        E.Challenge = 12;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -4105,8 +4105,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.mountain_centaur;
         E.Level = 18;
-        E.Challenge = 520;
-        E.Difficulty = 24;
+        E.RewardXP = 520;
+        E.Challenge = 24;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -4157,8 +4157,8 @@ namespace Pathos
         E.Glyph = Glyphs.Asmodeus;
         E.Sonic = Sonics.chant;
         E.Level = 75;
-        E.Challenge = 10164;
-        E.Difficulty = 80;
+        E.RewardXP = 10164;
+        E.Challenge = 80;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 30, P: +0, S: +0, B: +0); // +6 from dex.
         E.SetDiet(Diets.omnivore);
@@ -4208,8 +4208,8 @@ namespace Pathos
         E.Glyph = Glyphs.Baalzebub;
         E.Sonic = Sonics.chant;
         E.Level = 75;
-        E.Challenge = 10889;
-        E.Difficulty = 80;
+        E.RewardXP = 10889;
+        E.Challenge = 80;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 29, P: +0, S: +0, B: +0); // +7 from dex.
         E.SetDiet(Diets.carnivore);
@@ -4268,8 +4268,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Dispater;
         E.Level = 75;
-        E.Challenge = 10951;
-        E.Difficulty = 80;
+        E.RewardXP = 10951;
+        E.Challenge = 80;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 30, P: +0, S: +0, B: +0); // +6 from dex.
         E.SetDiet(Diets.inediate);
@@ -4314,8 +4314,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Geryon;
         E.Level = 75;
-        E.Challenge = 10006;
-        E.Difficulty = 80;
+        E.RewardXP = 10006;
+        E.Challenge = 80;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 29, P: +0, S: +0, B: +0); // +7 from dex.
         E.SetDiet(Diets.inediate);
@@ -4365,8 +4365,8 @@ namespace Pathos
         E.Glyph = Glyphs.babau;
         E.Sonic = Sonics.chant;
         E.Level = 9;
-        E.Challenge = 239;
-        E.Difficulty = 14;
+        E.RewardXP = 239;
+        E.Challenge = 14;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +4 from dex.
         E.SetDiet(Diets.carnivore);
@@ -4424,8 +4424,8 @@ namespace Pathos
         E.Glyph = Glyphs.decinder;
         E.Sonic = Sonics.chant;
         E.Level = 35;
-        E.Challenge = 1236;
-        E.Difficulty = 38;
+        E.RewardXP = 1236;
+        E.Challenge = 38;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 28, P: +0, S: +0, B: +0); // +1 from dex.
         E.SetDiet(Diets.carnivore);
@@ -4481,8 +4481,8 @@ namespace Pathos
         E.Glyph = Glyphs.barbed_devil;
         E.Sonic = Sonics.chant;
         E.Level = 28;
-        E.Challenge = 1073;
-        E.Difficulty = 30;
+        E.RewardXP = 1073;
+        E.Challenge = 30;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +3 from dex = 24.
         E.SetDiet(Diets.carnivore);
@@ -4530,8 +4530,8 @@ namespace Pathos
         E.Glyph = Glyphs.barlgura;
         E.Sonic = Sonics.chant;
         E.Level = 32;
-        E.Challenge = 1303;
-        E.Difficulty = 35;
+        E.RewardXP = 1303;
+        E.Challenge = 35;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 26, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -4580,8 +4580,8 @@ namespace Pathos
         E.Glyph = Glyphs.bearded_devil;
         E.Sonic = Sonics.chant;
         E.Level = 29;
-        E.Challenge = 1088;
-        E.Difficulty = 31;
+        E.RewardXP = 1088;
+        E.Challenge = 31;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0); // +2 from dex = 26.
         E.SetDiet(Diets.carnivore);
@@ -4628,8 +4628,8 @@ namespace Pathos
         E.Glyph = Glyphs.bone_devil;
         E.Sonic = Sonics.chant;
         E.Level = 29;
-        E.Challenge = 1435;
-        E.Difficulty = 33;
+        E.RewardXP = 1435;
+        E.Challenge = 33;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0); // +3 from dex = 27.
         E.SetDiet(Diets.carnivore);
@@ -4679,8 +4679,8 @@ namespace Pathos
         E.Glyph = Glyphs.chasme;
         E.Sonic = Sonics.chant;
         E.Level = 22;
-        E.Challenge = 959;
-        E.Difficulty = 27;
+        E.RewardXP = 959;
+        E.Challenge = 27;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 27, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -4733,8 +4733,8 @@ namespace Pathos
         E.Glyph = Glyphs.Cthulhu;
         E.Sonic = Sonics.chant;
         E.Level = 90;
-        E.Challenge = 20837;
-        E.Difficulty = 95;
+        E.RewardXP = 20837;
+        E.Challenge = 95;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 22, P: +0, S: +0, B: +0); // +13 from dex.
         E.SetDiet(Diets.carnivore);
@@ -4794,8 +4794,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Death;
         E.Level = 45;
-        E.Challenge = 4311;
-        E.Difficulty = 50;
+        E.RewardXP = 4311;
+        E.Challenge = 50;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +7 from dex.
         E.SetDiet(Diets.inediate);
@@ -4856,8 +4856,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Famine;
         E.Level = 45;
-        E.Challenge = 4311;
-        E.Difficulty = 50;
+        E.RewardXP = 4311;
+        E.Challenge = 50;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 28, P: +0, S: +0, B: +0); // +7 from dex.
         E.SetDiet(Diets.inediate);
@@ -4909,8 +4909,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Pestilence;
         E.Level = 45;
-        E.Challenge = 4311;
-        E.Difficulty = 50;
+        E.RewardXP = 4311;
+        E.Challenge = 50;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 28, P: +0, S: +0, B: +0); // +7 from dex.
         E.SetDiet(Diets.inediate);
@@ -4965,8 +4965,8 @@ namespace Pathos
         E.Glyph = Glyphs.demon_orc;
         E.Sonic = Sonics.grunt;
         E.Level = 19;
-        E.Challenge = 606;
-        E.Difficulty = 21;
+        E.RewardXP = 606;
+        E.Challenge = 21;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -5013,8 +5013,8 @@ namespace Pathos
         E.Glyph = Glyphs.erinys;
         E.Sonic = Sonics.chant;
         E.Level = 34;
-        E.Challenge = 1305;
-        E.Difficulty = 37;
+        E.RewardXP = 1305;
+        E.Challenge = 37;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0); // +6 from dex = 30.
         E.SetDiet(Diets.omnivore);
@@ -5064,8 +5064,8 @@ namespace Pathos
         E.Glyph = Glyphs.hezrou;
         E.Sonic = Sonics.chant;
         E.Level = 28;
-        E.Challenge = 1334;
-        E.Difficulty = 31;
+        E.RewardXP = 1334;
+        E.Challenge = 31;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -5113,8 +5113,8 @@ namespace Pathos
         E.Glyph = Glyphs.horned_devil;
         E.Sonic = Sonics.chant;
         E.Level = 29;
-        E.Challenge = 1114;
-        E.Difficulty = 32;
+        E.RewardXP = 1114;
+        E.Challenge = 32;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0); // +3 from dex = 27.
         E.SetDiet(Diets.carnivore);
@@ -5163,8 +5163,8 @@ namespace Pathos
         E.Glyph = Glyphs.ice_devil;
         E.Sonic = Sonics.freeze;
         E.Level = 11;
-        E.Challenge = 296;
-        E.Difficulty = 14;
+        E.RewardXP = 296;
+        E.Challenge = 14;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 22, P: +0, S: +0, B: +0); // +2 from dex = 24.
         E.SetDiet(Diets.carnivore);
@@ -5212,8 +5212,8 @@ namespace Pathos
         E.Glyph = Glyphs.incubus;
         E.Sonic = Sonics.sigh;
         E.Level = 13;
-        E.Challenge = 220;
-        E.Difficulty = 15;
+        E.RewardXP = 220;
+        E.Challenge = 15;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex = 20.
         E.SetDiet(Diets.carnivore);
@@ -5269,8 +5269,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Demogorgon;
         E.Level = 50;
-        E.Challenge = 5549;
-        E.Difficulty = 55;
+        E.RewardXP = 5549;
+        E.Challenge = 55;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +12 from dex.
         E.SetDiet(Diets.carnivore);
@@ -5328,8 +5328,8 @@ namespace Pathos
         E.Glyph = Glyphs.Oeziblegh;
         E.Sonic = Sonics.burble;
         E.Level = 50;
-        E.Challenge = 5135;
-        E.Difficulty = 55;
+        E.RewardXP = 5135;
+        E.Challenge = 55;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // +4 from dex.
         E.SetDiet(Diets.carnivore);
@@ -5387,8 +5387,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Orcus;
         E.Level = 50;
-        E.Challenge = 5177;
-        E.Difficulty = 55;
+        E.RewardXP = 5177;
+        E.Challenge = 55;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +5 from dex.
         E.SetDiet(Diets.carnivore);
@@ -5443,8 +5443,8 @@ namespace Pathos
         E.Glyph = Glyphs.Ghuyaxil;
         E.Sonic = Sonics.chant;
         E.Level = 50;
-        E.Challenge = 5850;
-        E.Difficulty = 55;
+        E.RewardXP = 5850;
+        E.Challenge = 55;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 23, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -5498,8 +5498,8 @@ namespace Pathos
         E.Glyph = Glyphs.living_wall;
         E.Sonic = Sonics.slime;
         E.Level = 10;
-        E.Challenge = 82;
-        E.Difficulty = 12;
+        E.RewardXP = 82;
+        E.Challenge = 12;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // -2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -5548,8 +5548,8 @@ namespace Pathos
         E.Glyph = Glyphs.marilith;
         E.Sonic = Sonics.chant;
         E.Level = 28;
-        E.Challenge = 1075;
-        E.Difficulty = 35;
+        E.RewardXP = 1075;
+        E.Challenge = 35;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 23, P: +0, S: +0, B: +0); // +5 from dex = 28.
         E.SetDiet(Diets.carnivore);
@@ -5599,8 +5599,8 @@ namespace Pathos
         E.Glyph = Glyphs.Huhetotl;
         E.Sonic = Sonics.chant;
         E.Level = 10;
-        E.Challenge = 333;
-        E.Difficulty = 15;
+        E.RewardXP = 333;
+        E.Challenge = 15;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.carnivore);
@@ -5651,8 +5651,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Maugneshaagar;
         E.Level = 10;
-        E.Challenge = 333;
-        E.Difficulty = 15;
+        E.RewardXP = 333;
+        E.Challenge = 15;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.carnivore);
@@ -5703,8 +5703,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Nalzok;
         E.Level = 10;
-        E.Challenge = 333;
-        E.Difficulty = 15;
+        E.RewardXP = 333;
+        E.Challenge = 15;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +4 from dex.
         E.SetDiet(Diets.carnivore);
@@ -5758,8 +5758,8 @@ namespace Pathos
         E.Glyph = Glyphs.nabassu;
         E.Sonic = Sonics.chant;
         E.Level = 20;
-        E.Challenge = 723;
-        E.Difficulty = 25;
+        E.RewardXP = 723;
+        E.Challenge = 25;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +4 from dex.
         E.SetDiet(Diets.carnivore);
@@ -5817,8 +5817,8 @@ namespace Pathos
         E.Glyph = Glyphs.nalfeshnee;
         E.Sonic = Sonics.chant;
         E.Level = 31;
-        E.Challenge = 1069;
-        E.Difficulty = 35;
+        E.RewardXP = 1069;
+        E.Challenge = 35;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 25, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -5868,8 +5868,8 @@ namespace Pathos
         E.Glyph = Glyphs.pit_fiend;
         E.Sonic = Sonics.chant;
         E.Level = 33;
-        E.Challenge = 1421;
-        E.Difficulty = 36;
+        E.RewardXP = 1421;
+        E.Challenge = 36;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 23, P: +0, S: +0, B: +0); // +2 from dex = 25.
         E.SetDiet(Diets.carnivore);
@@ -5927,8 +5927,8 @@ namespace Pathos
         E.Glyph = Glyphs.sandestin;
         E.Sonic = Sonics.chant;
         E.Level = 21;
-        E.Challenge = 702;
-        E.Difficulty = 23;
+        E.RewardXP = 702;
+        E.Challenge = 23;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -5973,8 +5973,8 @@ namespace Pathos
         E.Glyph = Glyphs.spined_devil;
         E.Sonic = Sonics.chant;
         E.Level = 26;
-        E.Challenge = 1244;
-        E.Difficulty = 29;
+        E.RewardXP = 1244;
+        E.Challenge = 29;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 22, P: +0, S: +0, B: +0); // +2 from dex = 24.
         E.SetDiet(Diets.carnivore);
@@ -6023,8 +6023,8 @@ namespace Pathos
         E.Glyph = Glyphs.succubus;
         E.Sonic = Sonics.sigh;
         E.Level = 13;
-        E.Challenge = 220;
-        E.Difficulty = 15;
+        E.RewardXP = 220;
+        E.Challenge = 15;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex = 20.
         E.SetDiet(Diets.carnivore);
@@ -6080,8 +6080,8 @@ namespace Pathos
         E.Glyph = Glyphs.vrock;
         E.Sonic = Sonics.squawk;
         E.Level = 25;
-        E.Challenge = 950;
-        E.Difficulty = 28;
+        E.RewardXP = 950;
+        E.Challenge = 28;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 25, P: +0, S: +0, B: +0); // +2 from dex = 27.
         E.SetDiet(Diets.carnivore);
@@ -6130,8 +6130,8 @@ namespace Pathos
         E.Glyph = Glyphs.water_demon;
         E.Sonic = Sonics.water_splash;
         E.Level = 8;
-        E.Challenge = 148;
-        E.Difficulty = 11;
+        E.RewardXP = 148;
+        E.Challenge = 11;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // +5 from dex.
         E.SetTerrain(Materials.water, Materials.air);
@@ -6179,8 +6179,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.disenchanter;
         E.Level = 12;
-        E.Challenge = 253;
-        E.Difficulty = 14;
+        E.RewardXP = 253;
+        E.Challenge = 14;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 30, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -6230,8 +6230,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.disintegrator;
         E.Level = 18;
-        E.Challenge = 634;
-        E.Difficulty = 20;
+        E.RewardXP = 634;
+        E.Challenge = 20;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2 from dex = 20.
         E.SetDiet(Diets.inediate);
@@ -6287,8 +6287,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.rust_monster;
         E.Level = 5;
-        E.Challenge = 55;
-        E.Difficulty = 8;
+        E.RewardXP = 55;
+        E.Challenge = 8;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.metalivore);
@@ -6344,8 +6344,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Cerberus;
         E.Level = 45;
-        E.Challenge = 4453;
-        E.Difficulty = 50;
+        E.RewardXP = 4453;
+        E.Challenge = 50;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.carnivore);
@@ -6397,8 +6397,8 @@ namespace Pathos
         E.Glyph = Glyphs.coyote;
         E.Sonic = Sonics.howl;
         E.Level = 1;
+        E.RewardXP = 2;
         E.Challenge = 2;
-        E.Difficulty = 2;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // +1 from DEX = 13.
         E.SetDiet(Diets.carnivore);
@@ -6440,8 +6440,8 @@ namespace Pathos
         E.Glyph = Glyphs.death_dog;
         E.Sonic = Sonics.woof;
         E.Level = 23;
-        E.Challenge = 556;
-        E.Difficulty = 25;
+        E.RewardXP = 556;
+        E.Challenge = 25;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2 from dex = 20.
         E.SetDiet(Diets.carnivore);
@@ -6487,8 +6487,8 @@ namespace Pathos
         E.Glyph = Glyphs.dingo;
         E.Sonic = Sonics.howl;
         E.Level = 6;
-        E.Challenge = 40;
-        E.Difficulty = 7;
+        E.RewardXP = 40;
+        E.Challenge = 7;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +2 from DEX = 15.
         E.SetDiet(Diets.omnivore);
@@ -6530,8 +6530,8 @@ namespace Pathos
         E.Glyph = Glyphs.dingo_puppy;
         E.Sonic = Sonics.howl;
         E.Level = 2;
-        E.Challenge = 8;
-        E.Difficulty = 3;
+        E.RewardXP = 8;
+        E.Challenge = 3;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // -1 from DEX = 14.
         E.SetDiet(Diets.omnivore);
@@ -6574,8 +6574,8 @@ namespace Pathos
         E.Glyph = Glyphs.dog;
         E.Sonic = Sonics.woof;
         E.Level = 4;
-        E.Challenge = 20;
-        E.Difficulty = 5;
+        E.RewardXP = 20;
+        E.Challenge = 5;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +2 from dex = 15.
         E.SetDiet(Diets.omnivore);
@@ -6618,8 +6618,8 @@ namespace Pathos
         E.Glyph = Glyphs.fox;
         E.Sonic = Sonics.woof;
         E.Level = 0;
-        E.Challenge = 4;
-        E.Difficulty = 1;
+        E.RewardXP = 4;
+        E.Challenge = 1;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.omnivore);
@@ -6661,8 +6661,8 @@ namespace Pathos
         E.Glyph = Glyphs.hell_hound;
         E.Sonic = Sonics.woof;
         E.Level = 20;
-        E.Challenge = 604;
-        E.Difficulty = 22;
+        E.RewardXP = 604;
+        E.Challenge = 22;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetTerrain(Materials.air, Materials.fire);
@@ -6713,8 +6713,8 @@ namespace Pathos
         E.Glyph = Glyphs.hell_hound_pup;
         E.Sonic = Sonics.woof;
         E.Level = 12;
-        E.Challenge = 240;
-        E.Difficulty = 14;
+        E.RewardXP = 240;
+        E.Challenge = 14;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetTerrain(Materials.air, Materials.fire);
@@ -6766,8 +6766,8 @@ namespace Pathos
         E.Glyph = Glyphs.jackal;
         E.Sonic = Sonics.howl;
         E.Level = 0;
+        E.RewardXP = 1;
         E.Challenge = 1;
-        E.Difficulty = 1;
         E.Frequency = Frequency.Typical;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +2 from dex = 13.
         E.SetDiet(Diets.carnivore);
@@ -6809,8 +6809,8 @@ namespace Pathos
         E.Glyph = Glyphs.large_dingo;
         E.Sonic = Sonics.howl;
         E.Level = 9;
-        E.Challenge = 85;
-        E.Difficulty = 10;
+        E.RewardXP = 85;
+        E.Challenge = 10;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.omnivore);
@@ -6853,8 +6853,8 @@ namespace Pathos
         E.Glyph = Glyphs.large_dog;
         E.Sonic = Sonics.woof;
         E.Level = 6;
-        E.Challenge = 40;
-        E.Difficulty = 7;
+        E.RewardXP = 40;
+        E.Challenge = 7;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // +2 from DEX = 16.
         E.SetDiet(Diets.omnivore);
@@ -6896,8 +6896,8 @@ namespace Pathos
         E.Glyph = Glyphs.little_dog;
         E.Sonic = Sonics.woof;
         E.Level = 2;
-        E.Challenge = 8;
-        E.Difficulty = 3;
+        E.RewardXP = 8;
+        E.Challenge = 3;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -6939,8 +6939,8 @@ namespace Pathos
         E.Glyph = Glyphs.mist_wolf;
         E.Sonic = Sonics.howl;
         E.Level = 30;
-        E.Challenge = 1320;
-        E.Difficulty = 32;
+        E.RewardXP = 1320;
+        E.Challenge = 32;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 28, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -6992,8 +6992,8 @@ namespace Pathos
         E.Glyph = Glyphs.pit_bull;
         E.Sonic = Sonics.woof;
         E.Level = 11;
-        E.Challenge = 175;
-        E.Difficulty = 12;
+        E.RewardXP = 175;
+        E.Challenge = 12;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.omnivore);
@@ -7035,8 +7035,8 @@ namespace Pathos
         E.Glyph = Glyphs.rabid_wolf;
         E.Sonic = Sonics.howl;
         E.Level = 17;
-        E.Challenge = 405;
-        E.Difficulty = 17;
+        E.RewardXP = 405;
+        E.Challenge = 17;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +3 from DEX = 18.
         E.SetDiet(Diets.carnivore);
@@ -7086,8 +7086,8 @@ namespace Pathos
         E.Glyph = Glyphs.shadow_wolf;
         E.Sonic = Sonics.howl;
         E.Level = 25;
-        E.Challenge = 965;
-        E.Difficulty = 27;
+        E.RewardXP = 965;
+        E.Challenge = 27;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +2 from DEX = 23.
         E.SetDiet(Diets.carnivore);
@@ -7132,8 +7132,8 @@ namespace Pathos
         E.Glyph = Glyphs.warg;
         E.Sonic = Sonics.howl;
         E.Level = 9;
-        E.Challenge = 78;
-        E.Difficulty = 10;
+        E.RewardXP = 78;
+        E.Challenge = 10;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +1 from dex = 17.
         E.SetDiet(Diets.carnivore);
@@ -7176,8 +7176,8 @@ namespace Pathos
         E.Glyph = Glyphs.winter_wolf;
         E.Sonic = Sonics.howl;
         E.Level = 17;
-        E.Challenge = 426;
-        E.Difficulty = 19;
+        E.RewardXP = 426;
+        E.Challenge = 19;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +2 from dex = 23.
         E.SetDiet(Diets.carnivore);
@@ -7226,8 +7226,8 @@ namespace Pathos
         E.Glyph = Glyphs.winter_wolf_cub;
         E.Sonic = Sonics.howl;
         E.Level = 10;
-        E.Challenge = 185;
-        E.Difficulty = 12;
+        E.RewardXP = 185;
+        E.Challenge = 12;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // + 1 from dex = 15.
         E.SetDiet(Diets.carnivore);
@@ -7276,8 +7276,8 @@ namespace Pathos
         E.Glyph = Glyphs.wolf;
         E.Sonic = Sonics.howl;
         E.Level = 7;
-        E.Challenge = 54;
-        E.Difficulty = 8;
+        E.RewardXP = 54;
+        E.Challenge = 8;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // +2 from dex = 16.
         E.SetDiet(Diets.carnivore);
@@ -7319,8 +7319,8 @@ namespace Pathos
         E.Glyph = Glyphs.wolverine;
         E.Sonic = Sonics.howl;
         E.Level = 13;
-        E.Challenge = 211;
-        E.Difficulty = 15;
+        E.RewardXP = 211;
+        E.Challenge = 15;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +1 from DEX = 16.
         E.SetDiet(Diets.carnivore);
@@ -7373,8 +7373,8 @@ namespace Pathos
       var BabyDragonLevel = 4;
       var BabyDragonDefence = NewDragonDefence(18);
       var BabyDragonFrequency = Frequency.Scarce;
-      var BabyDragonChallenge = 22;
-      var BabyDragonDifficulty = 5;
+      var BabyDragonRewardXP = 22;
+      var BabyDragonChallenge = 5;
       var BabyDragonLifeDice = 1.d8();
       var BabyDragonManaDice = 1.d4();
 
@@ -7413,8 +7413,8 @@ namespace Pathos
         E.Glyph = Glyphs.baby_black_dragon;
         E.Sonic = BabyDragonSonic;
         E.Level = BabyDragonLevel;
-        E.Challenge = BabyDragonChallenge + 2;
-        E.Difficulty = BabyDragonDifficulty + 1;
+        E.RewardXP = BabyDragonRewardXP + 2;
+        E.Challenge = BabyDragonChallenge + 1;
         E.Frequency = BabyDragonFrequency;
         E.Defence = BabyDragonDefence; // +2 from Dex.
         E.SetDiet(DragonDiet);
@@ -7458,8 +7458,8 @@ namespace Pathos
         E.Glyph = Glyphs.baby_blue_dragon;
         E.Sonic = BabyDragonSonic;
         E.Level = BabyDragonLevel;
+        E.RewardXP = BabyDragonRewardXP;
         E.Challenge = BabyDragonChallenge;
-        E.Difficulty = BabyDragonDifficulty;
         E.Frequency = BabyDragonFrequency;
         E.Defence = BabyDragonDefence;
         E.SetDiet(DragonDiet);
@@ -7503,8 +7503,8 @@ namespace Pathos
         E.Glyph = Glyphs.baby_deep_dragon;
         E.Sonic = BabyDragonSonic;
         E.Level = BabyDragonLevel;
+        E.RewardXP = BabyDragonRewardXP;
         E.Challenge = BabyDragonChallenge;
-        E.Difficulty = BabyDragonDifficulty;
         E.Frequency = BabyDragonFrequency;
         E.Defence = BabyDragonDefence;
         E.SetDiet(DragonDiet);
@@ -7551,8 +7551,8 @@ namespace Pathos
         E.Glyph = Glyphs.baby_gold_dragon;
         E.Sonic = BabyDragonSonic;
         E.Level = BabyDragonLevel;
-        E.Challenge = BabyDragonChallenge + 2;
-        E.Difficulty = BabyDragonDifficulty + 1;
+        E.RewardXP = BabyDragonRewardXP + 2;
+        E.Challenge = BabyDragonChallenge + 1;
         E.Frequency = BabyDragonFrequency;
         E.IsGuardian = true; // neutral/friendly dragon.
         E.Defence = BabyDragonDefence;
@@ -7597,8 +7597,8 @@ namespace Pathos
         E.Glyph = Glyphs.baby_green_dragon;
         E.Sonic = BabyDragonSonic;
         E.Level = BabyDragonLevel;
-        E.Challenge = BabyDragonChallenge + 2;
-        E.Difficulty = BabyDragonDifficulty + 1;
+        E.RewardXP = BabyDragonRewardXP + 2;
+        E.Challenge = BabyDragonChallenge + 1;
         E.Frequency = BabyDragonFrequency;
         E.Defence = BabyDragonDefence; // +1 from Dex.
         E.SetDiet(DragonDiet);
@@ -7643,8 +7643,8 @@ namespace Pathos
         E.Glyph = Glyphs.baby_orange_dragon;
         E.Sonic = BabyDragonSonic;
         E.Level = BabyDragonLevel;
+        E.RewardXP = BabyDragonRewardXP;
         E.Challenge = BabyDragonChallenge;
-        E.Difficulty = BabyDragonDifficulty;
         E.Frequency = BabyDragonFrequency;
         E.Defence = BabyDragonDefence;
         E.SetDiet(DragonDiet);
@@ -7688,8 +7688,8 @@ namespace Pathos
         E.Glyph = Glyphs.baby_red_dragon;
         E.Sonic = BabyDragonSonic;
         E.Level = BabyDragonLevel;
+        E.RewardXP = BabyDragonRewardXP;
         E.Challenge = BabyDragonChallenge;
-        E.Difficulty = BabyDragonDifficulty;
         E.Frequency = BabyDragonFrequency;
         E.Defence = BabyDragonDefence;
         E.SetDiet(DragonDiet);
@@ -7733,8 +7733,8 @@ namespace Pathos
         E.Glyph = Glyphs.baby_shimmering_dragon;
         E.Sonic = BabyDragonSonic;
         E.Level = BabyDragonLevel;
-        E.Challenge = BabyDragonChallenge + 2;
-        E.Difficulty = BabyDragonDifficulty + 1;
+        E.RewardXP = BabyDragonRewardXP + 2;
+        E.Challenge = BabyDragonChallenge + 1;
         E.Frequency = BabyDragonFrequency;
         E.Defence = BabyDragonDefence; // +1 from dex.
         E.SetDiet(DragonDiet);
@@ -7778,8 +7778,8 @@ namespace Pathos
         E.Glyph = Glyphs.baby_silver_dragon;
         E.Sonic = BabyDragonSonic;
         E.Level = BabyDragonLevel;
-        E.Challenge = BabyDragonChallenge + 2;
-        E.Difficulty = BabyDragonDifficulty + 1;
+        E.RewardXP = BabyDragonRewardXP + 2;
+        E.Challenge = BabyDragonChallenge + 1;
         E.Frequency = BabyDragonFrequency;
         E.IsGuardian = true; // neutral/friendly dragon.
         E.Defence = BabyDragonDefence;
@@ -7824,8 +7824,8 @@ namespace Pathos
         E.Glyph = Glyphs.baby_white_dragon;
         E.Sonic = BabyDragonSonic;
         E.Level = BabyDragonLevel;
+        E.RewardXP = BabyDragonRewardXP;
         E.Challenge = BabyDragonChallenge;
-        E.Difficulty = BabyDragonDifficulty;
         E.Frequency = BabyDragonFrequency;
         E.Defence = BabyDragonDefence;
         E.SetDiet(DragonDiet);
@@ -7869,8 +7869,8 @@ namespace Pathos
         E.Glyph = Glyphs.baby_yellow_dragon;
         E.Sonic = BabyDragonSonic;
         E.Level = BabyDragonLevel;
+        E.RewardXP = BabyDragonRewardXP;
         E.Challenge = BabyDragonChallenge;
-        E.Difficulty = BabyDragonDifficulty;
         E.Frequency = BabyDragonFrequency;
         E.Defence = BabyDragonDefence;
         E.SetDiet(DragonDiet);
@@ -7915,8 +7915,8 @@ namespace Pathos
         E.Glyph = Glyphs.young_black_dragon;
         E.Sonic = YoungDragonSonic;
         E.Level = 12;
-        E.Challenge = 294;
-        E.Difficulty = 15;
+        E.RewardXP = 294;
+        E.Challenge = 15;
         E.Frequency = Frequency.Scarce;
         E.Defence = NewDragonDefence(20); // +3 from Dex.
         E.SetDiet(DragonDiet);
@@ -7965,8 +7965,8 @@ namespace Pathos
         E.Glyph = Glyphs.young_blue_dragon;
         E.Sonic = YoungDragonSonic;
         E.Level = 12;
-        E.Challenge = 298;
-        E.Difficulty = 15;
+        E.RewardXP = 298;
+        E.Challenge = 15;
         E.Frequency = Frequency.Scarce;
         E.Defence = NewDragonDefence(20);
         E.SetDiet(DragonDiet);
@@ -8015,8 +8015,8 @@ namespace Pathos
         E.Glyph = Glyphs.young_deep_dragon;
         E.Sonic = YoungDragonSonic;
         E.Level = 14;
-        E.Challenge = 344;
-        E.Difficulty = 17;
+        E.RewardXP = 344;
+        E.Challenge = 17;
         E.Frequency = Frequency.Scarce;
         E.Defence = NewDragonDefence(22);
         E.SetDiet(DragonDiet);
@@ -8069,8 +8069,8 @@ namespace Pathos
         E.Glyph = Glyphs.young_gold_dragon;
         E.Sonic = YoungDragonSonic;
         E.Level = 15;
-        E.Challenge = 336;
-        E.Difficulty = 17;
+        E.RewardXP = 336;
+        E.Challenge = 17;
         E.Frequency = Frequency.Scarce;
         E.IsGuardian = true; // neutral/friendly dragon.
         E.Defence = NewDragonDefence(21);
@@ -8120,8 +8120,8 @@ namespace Pathos
         E.Glyph = Glyphs.young_green_dragon;
         E.Sonic = YoungDragonSonic;
         E.Level = 12;
-        E.Challenge = 285;
-        E.Difficulty = 17;
+        E.RewardXP = 285;
+        E.Challenge = 17;
         E.Frequency = Frequency.Scarce;
         E.Defence = NewDragonDefence(21);
         E.SetDiet(DragonDiet);
@@ -8172,8 +8172,8 @@ namespace Pathos
         E.Glyph = Glyphs.young_orange_dragon;
         E.Sonic = YoungDragonSonic;
         E.Level = 10;
-        E.Challenge = 187;
-        E.Difficulty = 11;
+        E.RewardXP = 187;
+        E.Challenge = 11;
         E.Frequency = Frequency.Scarce;
         E.Defence = NewDragonDefence(20);
         E.SetDiet(DragonDiet);
@@ -8222,8 +8222,8 @@ namespace Pathos
         E.Glyph = Glyphs.young_red_dragon;
         E.Sonic = YoungDragonSonic;
         E.Level = 12;
-        E.Challenge = 298;
-        E.Difficulty = 13;
+        E.RewardXP = 298;
+        E.Challenge = 13;
         E.Frequency = Frequency.Scarce;
         E.Defence = NewDragonDefence(20);
         E.SetDiet(DragonDiet);
@@ -8272,8 +8272,8 @@ namespace Pathos
         E.Glyph = Glyphs.young_shimmering_dragon;
         E.Sonic = YoungDragonSonic;
         E.Level = 17;
-        E.Challenge = 409;
-        E.Difficulty = 19;
+        E.RewardXP = 409;
+        E.Challenge = 19;
         E.Frequency = Frequency.Scarce;
         E.Defence = NewDragonDefence(23); // +2 from dex.
         E.SetDiet(DragonDiet);
@@ -8322,8 +8322,8 @@ namespace Pathos
         E.Glyph = Glyphs.young_silver_dragon;
         E.Sonic = YoungDragonSonic;
         E.Level = 17;
-        E.Challenge = 564;
-        E.Difficulty = 20;
+        E.RewardXP = 564;
+        E.Challenge = 20;
         E.Frequency = Frequency.Scarce;
         E.IsGuardian = true; // neutral/friendly dragon.
         E.Defence = NewDragonDefence(21);
@@ -8377,8 +8377,8 @@ namespace Pathos
         E.Glyph = Glyphs.young_white_dragon;
         E.Sonic = YoungDragonSonic;
         E.Level = 12;
-        E.Challenge = 198;
-        E.Difficulty = 13;
+        E.RewardXP = 198;
+        E.Challenge = 13;
         E.Frequency = Frequency.Scarce;
         E.Defence = NewDragonDefence(20);
         E.SetDiet(DragonDiet);
@@ -8427,8 +8427,8 @@ namespace Pathos
         E.Glyph = Glyphs.young_yellow_dragon;
         E.Sonic = YoungDragonSonic;
         E.Level = 12;
-        E.Challenge = 310;
-        E.Difficulty = 15;
+        E.RewardXP = 310;
+        E.Challenge = 15;
         E.Frequency = Frequency.Scarce;
         E.Defence = NewDragonDefence(20);
         E.SetDiet(DragonDiet);
@@ -8478,8 +8478,8 @@ namespace Pathos
         E.Glyph = Glyphs.adult_black_dragon;
         E.Sonic = AdultDragonSonic;
         E.Level = 20;
-        E.Challenge = 894;
-        E.Difficulty = 25;
+        E.RewardXP = 894;
+        E.Challenge = 25;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(23); // +2 from dex = 25.
         E.SetDiet(DragonDiet);
@@ -8532,8 +8532,8 @@ namespace Pathos
         E.Glyph = Glyphs.adult_blue_dragon;
         E.Sonic = AdultDragonSonic;
         E.Level = 20;
-        E.Challenge = 598;
-        E.Difficulty = 23;
+        E.RewardXP = 598;
+        E.Challenge = 23;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(24);
         E.SetDiet(DragonDiet);
@@ -8588,8 +8588,8 @@ namespace Pathos
         E.Glyph = Glyphs.adult_deep_dragon;
         E.Sonic = AdultDragonSonic;
         E.Level = 22;
-        E.Challenge = 944;
-        E.Difficulty = 27;
+        E.RewardXP = 944;
+        E.Challenge = 27;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(26);
         E.SetDiet(DragonDiet);
@@ -8654,8 +8654,8 @@ namespace Pathos
         E.Glyph = Glyphs.adult_gold_dragon;
         E.Sonic = AdultDragonSonic;
         E.Level = 23;
-        E.Challenge = 936;
-        E.Difficulty = 27;
+        E.RewardXP = 936;
+        E.Challenge = 27;
         E.Frequency = Frequency.Occasional;
         E.IsGuardian = true; // neutral/friendly dragon.
         E.Defence = NewDragonDefence(25);
@@ -8710,8 +8710,8 @@ namespace Pathos
         E.Glyph = Glyphs.adult_green_dragon;
         E.Sonic = AdultDragonSonic;
         E.Level = 20;
-        E.Challenge = 785;
-        E.Difficulty = 27;
+        E.RewardXP = 785;
+        E.Challenge = 27;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(23); // +1 from dex.
         E.SetDiet(DragonDiet);
@@ -8767,8 +8767,8 @@ namespace Pathos
         E.Glyph = Glyphs.adult_orange_dragon;
         E.Sonic = AdultDragonSonic;
         E.Level = 18;
-        E.Challenge = 557;
-        E.Difficulty = 21;
+        E.RewardXP = 557;
+        E.Challenge = 21;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(24);
         E.SetDiet(DragonDiet);
@@ -8822,8 +8822,8 @@ namespace Pathos
         E.Glyph = Glyphs.adult_red_dragon;
         E.Sonic = AdultDragonSonic;
         E.Level = 20;
-        E.Challenge = 598;
-        E.Difficulty = 23;
+        E.RewardXP = 598;
+        E.Challenge = 23;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(24);
         E.SetDiet(DragonDiet);
@@ -8877,8 +8877,8 @@ namespace Pathos
         E.Glyph = Glyphs.adult_shimmering_dragon;
         E.Sonic = AdultDragonSonic;
         E.Level = 25;
-        E.Challenge = 1109;
-        E.Difficulty = 29;
+        E.RewardXP = 1109;
+        E.Challenge = 29;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(26); // +2 from dex.
         E.SetDiet(DragonDiet);
@@ -8931,8 +8931,8 @@ namespace Pathos
         E.Glyph = Glyphs.adult_silver_dragon;
         E.Sonic = AdultDragonSonic;
         E.Level = 25;
-        E.Challenge = 1264;
-        E.Difficulty = 30;
+        E.RewardXP = 1264;
+        E.Challenge = 30;
         E.Frequency = Frequency.Occasional;
         E.IsGuardian = true; // neutral/friendly dragon.
         E.Defence = NewDragonDefence(25);
@@ -8990,8 +8990,8 @@ namespace Pathos
         E.Glyph = Glyphs.adult_white_dragon;
         E.Sonic = AdultDragonSonic;
         E.Level = 20;
-        E.Challenge = 598;
-        E.Difficulty = 23;
+        E.RewardXP = 598;
+        E.Challenge = 23;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(24);
         E.SetDiet(DragonDiet);
@@ -9045,8 +9045,8 @@ namespace Pathos
         E.Glyph = Glyphs.adult_yellow_dragon;
         E.Sonic = AdultDragonSonic;
         E.Level = 20;
-        E.Challenge = 910;
-        E.Difficulty = 25;
+        E.RewardXP = 910;
+        E.Challenge = 25;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(24);
         E.SetDiet(DragonDiet);
@@ -9101,8 +9101,8 @@ namespace Pathos
         E.Glyph = Glyphs.ancient_black_dragon;
         E.Sonic = AncientDragonSonic;
         E.Level = 30;
-        E.Challenge = 1894;
-        E.Difficulty = 35;
+        E.RewardXP = 1894;
+        E.Challenge = 35;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(27); // +2 from dex = 25.
         E.SetDiet(DragonDiet);
@@ -9155,8 +9155,8 @@ namespace Pathos
         E.Glyph = Glyphs.ancient_blue_dragon;
         E.Sonic = AncientDragonSonic;
         E.Level = 30;
-        E.Challenge = 1598;
-        E.Difficulty = 33;
+        E.RewardXP = 1598;
+        E.Challenge = 33;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(28);
         E.SetDiet(DragonDiet);
@@ -9212,8 +9212,8 @@ namespace Pathos
         E.Glyph = Glyphs.ancient_deep_dragon;
         E.Sonic = AncientDragonSonic;
         E.Level = 34;
-        E.Challenge = 1944;
-        E.Difficulty = 37;
+        E.RewardXP = 1944;
+        E.Challenge = 37;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(30);
         E.SetDiet(DragonDiet);
@@ -9278,8 +9278,8 @@ namespace Pathos
         E.Glyph = Glyphs.ancient_gold_dragon;
         E.Sonic = AncientDragonSonic;
         E.Level = 38;
-        E.Challenge = 1936;
-        E.Difficulty = 40;
+        E.RewardXP = 1936;
+        E.Challenge = 40;
         E.Frequency = Frequency.Occasional;
         E.IsGuardian = true; // neutral/friendly dragon.
         E.Defence = NewDragonDefence(29);
@@ -9335,8 +9335,8 @@ namespace Pathos
         E.Glyph = Glyphs.ancient_green_dragon;
         E.Sonic = AncientDragonSonic;
         E.Level = 30;
-        E.Challenge = 1785;
-        E.Difficulty = 36;
+        E.RewardXP = 1785;
+        E.Challenge = 36;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(27); // +1 from dex.
         E.SetDiet(DragonDiet);
@@ -9392,8 +9392,8 @@ namespace Pathos
         E.Glyph = Glyphs.ancient_orange_dragon;
         E.Sonic = AncientDragonSonic;
         E.Level = 28;
-        E.Challenge = 1557;
-        E.Difficulty = 31;
+        E.RewardXP = 1557;
+        E.Challenge = 31;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(28);
         E.SetDiet(DragonDiet);
@@ -9447,8 +9447,8 @@ namespace Pathos
         E.Glyph = Glyphs.ancient_red_dragon;
         E.Sonic = AncientDragonSonic;
         E.Level = 30;
-        E.Challenge = 1598;
-        E.Difficulty = 33;
+        E.RewardXP = 1598;
+        E.Challenge = 33;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(28);
         E.SetDiet(DragonDiet);
@@ -9503,8 +9503,8 @@ namespace Pathos
         E.Glyph = Glyphs.ancient_shimmering_dragon;
         E.Sonic = AncientDragonSonic;
         E.Level = 35;
-        E.Challenge = 2109;
-        E.Difficulty = 37;
+        E.RewardXP = 2109;
+        E.Challenge = 37;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(30); // +2 from dex.
         E.SetDiet(DragonDiet);
@@ -9557,8 +9557,8 @@ namespace Pathos
         E.Glyph = Glyphs.ancient_silver_dragon;
         E.Sonic = AncientDragonSonic;
         E.Level = 37;
-        E.Challenge = 2264;
-        E.Difficulty = 39;
+        E.RewardXP = 2264;
+        E.Challenge = 39;
         E.Frequency = Frequency.Occasional;
         E.IsGuardian = true; // neutral/friendly dragon.
         E.Defence = NewDragonDefence(29);
@@ -9616,8 +9616,8 @@ namespace Pathos
         E.Glyph = Glyphs.ancient_white_dragon;
         E.Sonic = AncientDragonSonic;
         E.Level = 30;
-        E.Challenge = 1598;
-        E.Difficulty = 33;
+        E.RewardXP = 1598;
+        E.Challenge = 33;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(28);
         E.SetDiet(DragonDiet);
@@ -9672,8 +9672,8 @@ namespace Pathos
         E.Glyph = Glyphs.ancient_yellow_dragon;
         E.Sonic = AncientDragonSonic;
         E.Level = 30;
-        E.Challenge = 1910;
-        E.Difficulty = 35;
+        E.RewardXP = 1910;
+        E.Challenge = 35;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewDragonDefence(28);
         E.SetDiet(DragonDiet);
@@ -9728,8 +9728,8 @@ namespace Pathos
         E.Glyph = Glyphs.chromatic_dragon;
         E.Sonic = Sonics.roar;
         E.Level = 32;
-        E.Challenge = 1446;
-        E.Difficulty = 33;
+        E.RewardXP = 1446;
+        E.Challenge = 33;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewDragonDefence(27);
         E.SetDiet(Diets.carnivore);
@@ -9792,8 +9792,8 @@ namespace Pathos
         E.Glyph = Glyphs.dragon_king;
         E.Sonic = Sonics.roar;
         E.Level = 39;
-        E.Challenge = 1713;
-        E.Difficulty = 38;
+        E.RewardXP = 1713;
+        E.Challenge = 38;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewDragonDefence(30); // +2 from str = 32.
         E.SetDiet(Diets.carnivore);
@@ -9859,8 +9859,8 @@ namespace Pathos
         E.Glyph = Glyphs.hydra;
         E.Sonic = Sonics.roar;
         E.Level = 34;
-        E.Challenge = 1350;
-        E.Difficulty = 36;
+        E.RewardXP = 1350;
+        E.Challenge = 36;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 27, P: +0, S: +0, B: +0); // +1 from dex = 28.
         E.SetDiet(Diets.carnivore);
@@ -9910,8 +9910,8 @@ namespace Pathos
         E.Glyph = Glyphs.Ixoth;
         E.Sonic = Sonics.roar;
         E.Level = 35;
-        E.Challenge = 3500;
-        E.Difficulty = 40;
+        E.RewardXP = 3500;
+        E.Challenge = 40;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 30, P: +0, S: +0, B: +0); // +1 from dex.
         E.SetDiet(Diets.carnivore);
@@ -9972,8 +9972,8 @@ namespace Pathos
         E.Glyph = Glyphs.wyvern;
         E.Sonic = Sonics.squall;
         E.Level = 16;
-        E.Challenge = 530;
-        E.Difficulty = 20;
+        E.RewardXP = 530;
+        E.Challenge = 20;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -10026,8 +10026,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.duergar;
         E.Level = 11;
-        E.Challenge = 224;
-        E.Difficulty = 13;
+        E.RewardXP = 224;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // +1 from dex = 13.
         E.SetDiet(Diets.omnivore);
@@ -10077,8 +10077,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.dwarf_king;
         E.Level = 20;
-        E.Challenge = 668;
-        E.Difficulty = 21;
+        E.RewardXP = 668;
+        E.Challenge = 21;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +3 from dex = 16.
         E.SetDiet(Diets.omnivore);
@@ -10134,8 +10134,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.dwarf_lord;
         E.Level = 14;
-        E.Challenge = 257;
-        E.Difficulty = 16;
+        E.RewardXP = 257;
+        E.Challenge = 16;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +1 from dex = 12.
         E.SetDiet(Diets.omnivore);
@@ -10185,8 +10185,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.dwarf_thief;
         E.Level = 8;
-        E.Challenge = 78;
-        E.Difficulty = 10;
+        E.RewardXP = 78;
+        E.Challenge = 10;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0); // +3 from dex = 13.
         E.SetDiet(Diets.omnivore);
@@ -10235,8 +10235,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.dwarf_warrior;
         E.Level = 11;
-        E.Challenge = 204;
-        E.Difficulty = 13;
+        E.RewardXP = 204;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -10286,8 +10286,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Tholmak;
         E.Level = 20;
-        E.Challenge = 963;
-        E.Difficulty = 22;
+        E.RewardXP = 963;
+        E.Challenge = 22;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2 from dex.
@@ -10343,8 +10343,8 @@ namespace Pathos
         E.Glyph = Glyphs.deep_one;
         E.Sonic = Sonics.cackle;
         E.Level = 16;
-        E.Challenge = 418;
-        E.Difficulty = 18;
+        E.RewardXP = 418;
+        E.Challenge = 18;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // +3 from dex = 17.
         E.SetTerrain(Materials.water, Materials.air);
@@ -10392,8 +10392,8 @@ namespace Pathos
         E.Glyph = Glyphs.deeper_one;
         E.Sonic = Sonics.cackle;
         E.Level = 23;
-        E.Challenge = 848;
-        E.Difficulty = 26;
+        E.RewardXP = 848;
+        E.Challenge = 26;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetTerrain(Materials.water, Materials.air);
@@ -10441,8 +10441,8 @@ namespace Pathos
         E.Glyph = Glyphs.deepest_one;
         E.Sonic = Sonics.cackle;
         E.Level = 30;
-        E.Challenge = 1008;
-        E.Difficulty = 33;
+        E.RewardXP = 1008;
+        E.Challenge = 33;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +4 from dex.
         E.SetTerrain(Materials.water, Materials.air);
@@ -10490,8 +10490,8 @@ namespace Pathos
         E.Glyph = Glyphs.electric_eel;
         E.Sonic = Sonics.electricity;
         E.Level = 7;
-        E.Challenge = 67;
-        E.Difficulty = 10;
+        E.RewardXP = 67;
+        E.Challenge = 10;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -10535,8 +10535,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.giant_crab;
         E.Level = 12;
-        E.Challenge = 217;
-        E.Difficulty = 14;
+        E.RewardXP = 217;
+        E.Challenge = 14;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +2 from dex = 22.
         E.SetDiet(Diets.omnivore);
@@ -10579,8 +10579,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.giant_eel;
         E.Level = 14;
-        E.Challenge = 305;
-        E.Difficulty = 16;
+        E.RewardXP = 305;
+        E.Challenge = 16;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -10626,8 +10626,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.giant_frog;
         E.Level = 9;
-        E.Challenge = 105;
-        E.Difficulty = 11;
+        E.RewardXP = 105;
+        E.Challenge = 11;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.omnivore);
@@ -10674,8 +10674,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.jellyfish;
         E.Level = 5;
-        E.Challenge = 49;
-        E.Difficulty = 7;
+        E.RewardXP = 49;
+        E.Challenge = 7;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.herbivore);
@@ -10724,8 +10724,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.kraken;
         E.Level = 20;
-        E.Challenge = 447;
-        E.Difficulty = 22;
+        E.RewardXP = 447;
+        E.Challenge = 22;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +1 from dex.
         E.SetDiet(Diets.carnivore);
@@ -10774,8 +10774,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.piranha;
         E.Level = 7;
-        E.Challenge = 46;
-        E.Difficulty = 8;
+        E.RewardXP = 46;
+        E.Challenge = 8;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +2 from dex = 18.
         E.SetDiet(Diets.carnivore);
@@ -10818,8 +10818,8 @@ namespace Pathos
         E.Glyph = Glyphs.seal;
         E.Sonic = Sonics.arf;
         E.Level = 10;
-        E.Challenge = 125;
-        E.Difficulty = 12;
+        E.RewardXP = 125;
+        E.Challenge = 12;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 18, P: +2, S: +2, B: -2);
         E.SetTerrain(Materials.water, Materials.air);
@@ -10864,8 +10864,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.shark;
         E.Level = 18;
-        E.Challenge = 482;
-        E.Difficulty = 20;
+        E.RewardXP = 482;
+        E.Challenge = 20;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +1 from dex = 21.
         E.SetDiet(Diets.carnivore);
@@ -10909,8 +10909,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.animate_object;
         E.Level = 0;
+        E.RewardXP = 0;
         E.Challenge = 0;
-        E.Difficulty = 0;
         E.Frequency = Frequency.None;
         E.IsAnimate = true;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
@@ -10952,8 +10952,8 @@ namespace Pathos
         E.Glyph = Glyphs.water_sphere;
         E.Sonic = Sonics.water_splash;
         E.Level = 3;
-        E.Challenge = 24;
-        E.Difficulty = 5;
+        E.RewardXP = 24;
+        E.Challenge = 5;
         E.Frequency = Frequency.Scarce;
         E.Defence = NewEyeDefence(11); // +1 from dex.
         E.SetDiet(Diets.inediate);
@@ -11003,8 +11003,8 @@ namespace Pathos
         E.Glyph = Glyphs.flame_sphere;
         E.Sonic = Sonics.burn;
         E.Level = 5;
-        E.Challenge = 54;
-        E.Difficulty = 7;
+        E.RewardXP = 54;
+        E.Challenge = 7;
         E.Frequency = Frequency.Scarce;
         E.Defence = NewEyeDefence(11); // +3 from dex.
         E.SetDiet(Diets.inediate);
@@ -11054,8 +11054,8 @@ namespace Pathos
         E.Glyph = Glyphs.frost_sphere;
         E.Sonic = Sonics.freeze;
         E.Level = 7;
-        E.Challenge = 80;
-        E.Difficulty = 9;
+        E.RewardXP = 80;
+        E.Challenge = 9;
         E.Frequency = Frequency.Scarce;
         E.Defence = NewEyeDefence(13); // +3 from dex.
         E.SetDiet(Diets.inediate);
@@ -11106,8 +11106,8 @@ namespace Pathos
         E.Glyph = Glyphs.earth_sphere;
         E.Sonic = Sonics.broken_boulder;
         E.Level = 9;
-        E.Challenge = 54;
-        E.Difficulty = 11;
+        E.RewardXP = 54;
+        E.Challenge = 11;
         E.Frequency = Frequency.Scarce;
         E.Defence = NewEyeDefence(21); // -1 from dex.
         E.SetDiet(Diets.inediate);
@@ -11159,8 +11159,8 @@ namespace Pathos
         E.Glyph = Glyphs.shock_sphere;
         E.Sonic = Sonics.electricity;
         E.Level = 11;
-        E.Challenge = 156;
-        E.Difficulty = 13;
+        E.RewardXP = 156;
+        E.Challenge = 13;
         E.Frequency = Frequency.Scarce;
         E.Defence = NewEyeDefence(15); // +3 from dex.
         E.SetDiet(Diets.inediate);
@@ -11209,8 +11209,8 @@ namespace Pathos
         E.Glyph = Glyphs.air_elemental;
         E.Sonic = Sonics.gas;
         E.Level = 18;
-        E.Challenge = 505;
-        E.Difficulty = 20;
+        E.RewardXP = 505;
+        E.Challenge = 20;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +5 from dex = 22
         E.SetDiet(Diets.inediate);
@@ -11262,8 +11262,8 @@ namespace Pathos
         E.Glyph = Glyphs.ice_elemental;
         E.Sonic = Sonics.freeze;
         E.Level = 20;
-        E.Challenge = 605;
-        E.Difficulty = 22;
+        E.RewardXP = 605;
+        E.Challenge = 22;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +1 from dex = 21
         E.SetTerrain(Materials.air, Materials.ice, Materials.water);
@@ -11315,8 +11315,8 @@ namespace Pathos
         E.Glyph = Glyphs.earth_elemental;
         E.Sonic = Sonics.scrape;
         E.Level = 16;
-        E.Challenge = 405;
-        E.Difficulty = 18;
+        E.RewardXP = 405;
+        E.Challenge = 18;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // -1 from dex = 20
         E.SetTerrain(Materials.air);
@@ -11360,8 +11360,8 @@ namespace Pathos
         E.Glyph = Glyphs.fire_elemental;
         E.Sonic = Sonics.burn;
         E.Level = 14;
-        E.Challenge = 327;
-        E.Difficulty = 16;
+        E.RewardXP = 327;
+        E.Challenge = 16;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +3 from dex = 18
         E.SetTerrain(Materials.air, Materials.fire, Materials.lava);
@@ -11413,8 +11413,8 @@ namespace Pathos
         E.Glyph = Glyphs.water_elemental;
         E.Sonic = Sonics.water_splash;
         E.Level = 12;
-        E.Challenge = 226;
-        E.Difficulty = 14;
+        E.RewardXP = 226;
+        E.Challenge = 14;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +2 from dex = 18
         E.SetTerrain(Materials.water, Materials.air);
@@ -11459,8 +11459,8 @@ namespace Pathos
         E.Glyph = Glyphs.dao;
         E.Sonic = Sonics.chant;
         E.Level = 7;
-        E.Challenge = 55;
-        E.Difficulty = 8;
+        E.RewardXP = 55;
+        E.Challenge = 8;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +1 from dex = 16.
         E.SetDiet(Diets.carnivore);
@@ -11502,8 +11502,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.djinni;
         E.Level = 17;
-        E.Challenge = 455;
-        E.Difficulty = 18;
+        E.RewardXP = 455;
+        E.Challenge = 18;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2 from dex = 20.
         E.SetDiet(Diets.inediate);
@@ -11547,8 +11547,8 @@ namespace Pathos
         E.Glyph = Glyphs.efreeti;
         E.Sonic = Sonics.burn;
         E.Level = 37;
-        E.Challenge = 2055;
-        E.Difficulty = 38;
+        E.RewardXP = 2055;
+        E.Challenge = 38;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +1 from dex = 16.
         E.SetTerrain(Materials.fire, Materials.air);
@@ -11600,8 +11600,8 @@ namespace Pathos
         E.Glyph = Glyphs.marid;
         E.Sonic = Sonics.chant;
         E.Level = 27;
-        E.Challenge = 979;
-        E.Difficulty = 28;
+        E.RewardXP = 979;
+        E.Challenge = 28;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +4 from dex = 25.
         E.SetDiet(Diets.carnivore);
@@ -11646,8 +11646,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.stalker;
         E.Level = 8;
-        E.Challenge = 65;
-        E.Difficulty = 9;
+        E.RewardXP = 65;
+        E.Challenge = 9;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +4 from dex = 17
         E.SetDiet(Diets.carnivore);
@@ -11692,8 +11692,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.drow;
         E.Level = 10;
-        E.Challenge = 225;
-        E.Difficulty = 13;
+        E.RewardXP = 225;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -11746,8 +11746,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Raedilan;
         E.Level = 20;
-        E.Challenge = 963;
-        E.Difficulty = 22;
+        E.RewardXP = 963;
+        E.Challenge = 22;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0);
@@ -11792,8 +11792,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.elf_king;
         E.Level = 22;
-        E.Challenge = 713;
-        E.Difficulty = 24;
+        E.RewardXP = 713;
+        E.Challenge = 24;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +4 from dex.
         E.SetDiet(Diets.omnivore);
@@ -11848,8 +11848,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.elf_lord;
         E.Level = 20;
-        E.Challenge = 636;
-        E.Difficulty = 22;
+        E.RewardXP = 636;
+        E.Challenge = 22;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.omnivore);
@@ -11896,8 +11896,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Sairou;
         E.Level = 20;
-        E.Challenge = 963;
-        E.Difficulty = 22;
+        E.RewardXP = 963;
+        E.Challenge = 22;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0);
@@ -11942,8 +11942,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.green_elf;
         E.Level = 10;
-        E.Challenge = 189;
-        E.Difficulty = 12;
+        E.RewardXP = 189;
+        E.Challenge = 12;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // +1 from dex.
         E.SetDiet(Diets.omnivore);
@@ -11995,8 +11995,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.grey_elf;
         E.Level = 14;
-        E.Challenge = 242;
-        E.Difficulty = 16;
+        E.RewardXP = 242;
+        E.Challenge = 16;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +1 from dex = 14.
         E.SetDiet(Diets.omnivore);
@@ -12045,8 +12045,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.high_elf;
         E.Level = 17;
-        E.Challenge = 427;
-        E.Difficulty = 19;
+        E.RewardXP = 427;
+        E.Challenge = 19;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.omnivore);
@@ -12097,8 +12097,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.woodland_elf;
         E.Level = 7;
-        E.Challenge = 60;
-        E.Difficulty = 9;
+        E.RewardXP = 60;
+        E.Challenge = 9;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0); // +1 from dex.
         E.SetDiet(Diets.omnivore);
@@ -12150,8 +12150,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.beholder;
         E.Level = 32;
-        E.Challenge = 1508;
-        E.Difficulty = 34;
+        E.RewardXP = 1508;
+        E.Challenge = 34;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewEyeDefence(26); // +1 from dex=27.
         E.SetDiet(Diets.carnivore);
@@ -12223,8 +12223,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.blinking_eye;
         E.Level = 7;
-        E.Challenge = 76;
-        E.Difficulty = 9;
+        E.RewardXP = 76;
+        E.Challenge = 9;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewEyeDefence(16); // +2 from dex.
         E.SetDiet(Diets.inediate);
@@ -12275,8 +12275,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.bloodshot_eye;
         E.Level = 21;
-        E.Challenge = 406;
-        E.Difficulty = 19;
+        E.RewardXP = 406;
+        E.Challenge = 19;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewEyeDefence(13); // +3 from dex.
         E.SetDiet(Diets.inediate);
@@ -12325,8 +12325,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.floating_eye;
         E.Level = 2;
-        E.Challenge = 7;
-        E.Difficulty = 3;
+        E.RewardXP = 7;
+        E.Challenge = 3;
         E.Frequency = Frequency.Abundant;
         E.Defence = NewEyeDefence(8); // +3 from dex.
         E.SetDiet(Diets.inediate);
@@ -12374,8 +12374,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.gas_spore;
         E.Level = 1;
-        E.Challenge = 6;
-        E.Difficulty = 2;
+        E.RewardXP = 6;
+        E.Challenge = 2;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewEyeDefence(15); // -5 from dex.
         E.SetDiet(Diets.inediate);
@@ -12421,8 +12421,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.glowing_eye;
         E.Level = 5;
-        E.Challenge = 34;
-        E.Difficulty = 7;
+        E.RewardXP = 34;
+        E.Challenge = 7;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewEyeDefence(13); // +3 from dex.
         E.SetDiet(Diets.inediate);
@@ -12486,8 +12486,8 @@ namespace Pathos
         E.Glyph = Glyphs.caterwaul;
         E.Sonic = Sonics.meow;
         E.Level = 6;
-        E.Challenge = 42;
-        E.Difficulty = 8;
+        E.RewardXP = 42;
+        E.Challenge = 8;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.carnivore);
@@ -12538,8 +12538,8 @@ namespace Pathos
         E.Glyph = Glyphs.displacer_beast;
         E.Sonic = Sonics.growl;
         E.Level = 30;
-        E.Challenge = 1450;
-        E.Difficulty = 32;
+        E.RewardXP = 1450;
+        E.Challenge = 32;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 26, P: +0, S: +0, B: +0); // +2 from dex, +2 from displacement = 30.
         E.SetDiet(Diets.carnivore);
@@ -12584,8 +12584,8 @@ namespace Pathos
         E.Glyph = Glyphs.hellcat;
         E.Sonic = Sonics.meow;
         E.Level = 19;
-        E.Challenge = 531;
-        E.Difficulty = 21;
+        E.RewardXP = 531;
+        E.Challenge = 21;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // +3 from dex = 22.
         E.SetDiet(Diets.carnivore);
@@ -12630,8 +12630,8 @@ namespace Pathos
         E.Glyph = Glyphs.housecat;
         E.Sonic = Sonics.meow;
         E.Level = 4;
-        E.Challenge = 20;
-        E.Difficulty = 5;
+        E.RewardXP = 20;
+        E.Challenge = 5;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +2 DEX
         E.SetDiet(Diets.carnivore);
@@ -12674,8 +12674,8 @@ namespace Pathos
         E.Glyph = Glyphs.jaguar;
         E.Sonic = Sonics.growl;
         E.Level = 16;
-        E.Challenge = 374;
-        E.Difficulty = 18;
+        E.RewardXP = 374;
+        E.Challenge = 18;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -12719,8 +12719,8 @@ namespace Pathos
         E.Glyph = Glyphs.kamadan;
         E.Sonic = Sonics.growl;
         E.Level = 9;
-        E.Challenge = 161;
-        E.Difficulty = 12;
+        E.RewardXP = 161;
+        E.Challenge = 12;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +2 from dex = 19.
         E.SetDiet(Diets.carnivore);
@@ -12771,8 +12771,8 @@ namespace Pathos
         E.Glyph = Glyphs.kitten;
         E.Sonic = Sonics.meow;
         E.Level = 2;
-        E.Challenge = 8;
-        E.Difficulty = 3;
+        E.RewardXP = 8;
+        E.Challenge = 3;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // +2 DEX
         E.SetDiet(Diets.carnivore);
@@ -12815,8 +12815,8 @@ namespace Pathos
         E.Glyph = Glyphs.large_cat;
         E.Sonic = Sonics.meow;
         E.Level = 6;
-        E.Challenge = 40;
-        E.Difficulty = 7;
+        E.RewardXP = 40;
+        E.Challenge = 7;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // +2 DEX
         E.SetDiet(Diets.carnivore);
@@ -12861,8 +12861,8 @@ namespace Pathos
         E.Glyph = Glyphs.lynx;
         E.Sonic = Sonics.growl;
         E.Level = 11;
-        E.Challenge = 208;
-        E.Difficulty = 13;
+        E.RewardXP = 208;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -12906,8 +12906,8 @@ namespace Pathos
         E.Glyph = Glyphs.panther;
         E.Sonic = Sonics.growl;
         E.Level = 7;
-        E.Challenge = 45;
-        E.Difficulty = 9;
+        E.RewardXP = 45;
+        E.Challenge = 9;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -12951,8 +12951,8 @@ namespace Pathos
         E.Glyph = Glyphs.sabretoothed_cat;
         E.Sonic = Sonics.growl;
         E.Level = 23;
-        E.Challenge = 691;
-        E.Difficulty = 25;
+        E.RewardXP = 691;
+        E.Challenge = 25;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.carnivore);
@@ -12997,8 +12997,8 @@ namespace Pathos
         E.Glyph = Glyphs.tiger;
         E.Sonic = Sonics.growl;
         E.Level = 12;
-        E.Challenge = 252;
-        E.Difficulty = 15;
+        E.RewardXP = 252;
+        E.Challenge = 15;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +2 from dex = 15.
         E.SetDiet(Diets.carnivore);
@@ -13044,8 +13044,8 @@ namespace Pathos
         E.Glyph = Glyphs.black_mould;
         E.Sonic = Sonics.burble;
         E.Level = 6;
-        E.Challenge = 61;
-        E.Difficulty = 8;
+        E.RewardXP = 61;
+        E.Challenge = 8;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // -5 from dex.
         E.SetDiet(Diets.carnivore);
@@ -13099,8 +13099,8 @@ namespace Pathos
         E.Glyph = Glyphs.brown_mould;
         E.Sonic = Sonics.burble;
         E.Level = 1;
-        E.Challenge = 4;
-        E.Difficulty = 2;
+        E.RewardXP = 4;
+        E.Challenge = 2;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -5 from dex.
         E.SetDiet(Diets.omnivore);
@@ -13156,8 +13156,8 @@ namespace Pathos
         E.Glyph = Glyphs.disgusting_mould;
         E.Sonic = Sonics.burble;
         E.Level = 5;
-        E.Challenge = 46;
-        E.Difficulty = 7;
+        E.RewardXP = 46;
+        E.Challenge = 7;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // -5 from dex.
         E.SetDiet(Diets.carnivore);
@@ -13210,8 +13210,8 @@ namespace Pathos
         E.Glyph = Glyphs.green_mould;
         E.Sonic = Sonics.burble;
         E.Level = 1;
-        E.Challenge = 4;
-        E.Difficulty = 2;
+        E.RewardXP = 4;
+        E.Challenge = 2;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -5 from dex.
         E.SetDiet(Diets.omnivore);
@@ -13260,8 +13260,8 @@ namespace Pathos
         E.Glyph = Glyphs.lichen;
         E.Sonic = Sonics.burble;
         E.Level = 0;
+        E.RewardXP = 1;
         E.Challenge = 1;
-        E.Difficulty = 1;
         E.Frequency = Frequency.Typical;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -5 from dex.
         E.SetDiet(Diets.herbivore);
@@ -13303,8 +13303,8 @@ namespace Pathos
         E.Glyph = Glyphs.red_mould;
         E.Sonic = Sonics.burble;
         E.Level = 1;
-        E.Challenge = 4;
-        E.Difficulty = 2;
+        E.RewardXP = 4;
+        E.Challenge = 2;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -5 from dex.
         E.SetDiet(Diets.carnivore);
@@ -13355,8 +13355,8 @@ namespace Pathos
         E.Glyph = Glyphs.shrieker;
         E.Sonic = Sonics.shriek;
         E.Level = 3;
-        E.Challenge = 10;
-        E.Difficulty = 2;
+        E.RewardXP = 10;
+        E.Challenge = 2;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // -5 from dex.
         E.SetDiet(Diets.carnivore);
@@ -13405,8 +13405,8 @@ namespace Pathos
         E.Glyph = Glyphs.violet_fungus;
         E.Sonic = Sonics.burble;
         E.Level = 3;
-        E.Challenge = 19;
-        E.Difficulty = 5;
+        E.RewardXP = 19;
+        E.Challenge = 5;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // -5 from dex = 13.
         E.SetDiet(Diets.carnivore);
@@ -13450,8 +13450,8 @@ namespace Pathos
         E.Glyph = Glyphs.yellow_mould;
         E.Sonic = Sonics.burble;
         E.Level = 1;
-        E.Challenge = 3;
-        E.Difficulty = 2;
+        E.RewardXP = 3;
+        E.Challenge = 2;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -5 from dex.
         E.SetDiet(Diets.omnivore);
@@ -13502,8 +13502,8 @@ namespace Pathos
         E.Glyph = Glyphs.banshee;
         E.Sonic = Sonics.moan;
         E.Level = 21;
-        E.Challenge = 678;
-        E.Difficulty = 24;
+        E.RewardXP = 678;
+        E.Challenge = 24;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0); // +3 from dex = 27.
         E.SetDiet(Diets.inediate);
@@ -13556,8 +13556,8 @@ namespace Pathos
         E.Glyph = Glyphs.ghost;
         E.Sonic = Sonics.moan;
         E.Level = 10;
-        E.Challenge = 178;
-        E.Difficulty = 12;
+        E.RewardXP = 178;
+        E.Challenge = 12;
         E.Frequency = Frequency.None; // graveyard zoo.
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0); // +1 from dex = 25.
         E.SetDiet(Diets.inediate);
@@ -13600,8 +13600,8 @@ namespace Pathos
         E.Glyph = Glyphs.shade;
         E.Sonic = Sonics.moan;
         E.Level = 12;
-        E.Challenge = 309;
-        E.Difficulty = 14;
+        E.RewardXP = 309;
+        E.Challenge = 14;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.inediate);
@@ -13651,8 +13651,8 @@ namespace Pathos
         E.Glyph = Glyphs.shadow;
         E.Sonic = Sonics.moan;
         E.Level = 4;
-        E.Challenge = 67;
-        E.Difficulty = 6;
+        E.RewardXP = 67;
+        E.Challenge = 6;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // +2 from dex = 16.
         E.SetDiet(Diets.inediate);
@@ -13703,8 +13703,8 @@ namespace Pathos
         E.Glyph = Glyphs.cyclops;
         E.Sonic = Sonics.grumble;
         E.Level = 23;
-        E.Challenge = 1005;
-        E.Difficulty = 28;
+        E.RewardXP = 1005;
+        E.Challenge = 28;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 26, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.geophagy);
@@ -13749,8 +13749,8 @@ namespace Pathos
         E.Glyph = Glyphs.ettin;
         E.Sonic = Sonics.grumble;
         E.Level = 22;
-        E.Challenge = 658;
-        E.Difficulty = 25;
+        E.RewardXP = 658;
+        E.Challenge = 25;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 26, P: +0, S: +0, B: +0); // -1 from dex = 25.
         E.SetDiet(Diets.geophagy);
@@ -13795,8 +13795,8 @@ namespace Pathos
         E.Glyph = Glyphs.Father_Dagon;
         E.Sonic = Sonics.grumble;
         E.Level = 80;
-        E.Challenge = 12388;
-        E.Difficulty = 85;
+        E.RewardXP = 12388;
+        E.Challenge = 85;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 27, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.geophagy);
@@ -13843,8 +13843,8 @@ namespace Pathos
         E.Glyph = Glyphs.Mother_Hydra;
         E.Sonic = Sonics.grumble;
         E.Level = 80;
-        E.Challenge = 12802;
-        E.Difficulty = 85;
+        E.RewardXP = 12802;
+        E.Challenge = 85;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 29, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.geophagy);
@@ -13891,8 +13891,8 @@ namespace Pathos
         E.Glyph = Glyphs.fire_giant;
         E.Sonic = Sonics.grumble;
         E.Level = 15;
-        E.Challenge = 414;
-        E.Difficulty = 17;
+        E.RewardXP = 414;
+        E.Challenge = 17;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -1 from dex = 15.
         E.SetTerrain(Materials.air, Materials.fire);
@@ -13939,8 +13939,8 @@ namespace Pathos
         E.Glyph = Glyphs.frost_giant;
         E.Sonic = Sonics.grumble;
         E.Level = 17;
-        E.Challenge = 441;
-        E.Difficulty = 20;
+        E.RewardXP = 441;
+        E.Challenge = 20;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // -1 from dex = 17.
         E.SetDiet(Diets.geophagy);
@@ -13986,8 +13986,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_king;
         E.Sonic = Sonics.grumble;
         E.Level = 30;
-        E.Challenge = 1300;
-        E.Difficulty = 32;
+        E.RewardXP = 1300;
+        E.Challenge = 32;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.geophagy);
@@ -14043,8 +14043,8 @@ namespace Pathos
         E.Glyph = Glyphs.hill_giant;
         E.Sonic = Sonics.grumble;
         E.Level = 12;
-        E.Challenge = 229;
-        E.Difficulty = 14;
+        E.RewardXP = 229;
+        E.Challenge = 14;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // -1 from dex = 14.
         E.SetDiet(Diets.geophagy);
@@ -14087,8 +14087,8 @@ namespace Pathos
         E.Glyph = Glyphs.stone_giant;
         E.Sonic = Sonics.grumble;
         E.Level = 10;
-        E.Challenge = 91;
-        E.Difficulty = 11;
+        E.RewardXP = 91;
+        E.Challenge = 11;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +2 from dex = 17.
         E.SetDiet(Diets.geophagy);
@@ -14135,8 +14135,8 @@ namespace Pathos
         E.Glyph = Glyphs.storm_giant;
         E.Sonic = Sonics.grumble;
         E.Level = 21;
-        E.Challenge = 659;
-        E.Difficulty = 24;
+        E.RewardXP = 659;
+        E.Challenge = 24;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +2 from dex = 22.
         E.SetDiet(Diets.geophagy);
@@ -14182,8 +14182,8 @@ namespace Pathos
         E.Glyph = Glyphs.titan;
         E.Sonic = Sonics.grumble;
         E.Level = 26;
-        E.Challenge = 1143;
-        E.Difficulty = 29;
+        E.RewardXP = 1143;
+        E.Challenge = 29;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 28, P: +0, S: +0, B: +0); // +1 from dex = 29.
         E.SetDiet(Diets.geophagy);
@@ -14232,8 +14232,8 @@ namespace Pathos
         E.Glyph = Glyphs.gnoll;
         E.Sonic = Sonics.grunt;
         E.Level = 17;
-        E.Challenge = 385;
-        E.Difficulty = 19;
+        E.RewardXP = 385;
+        E.Challenge = 19;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +1 from dex = 17.
         E.SetDiet(Diets.carnivore);
@@ -14278,8 +14278,8 @@ namespace Pathos
         E.Glyph = Glyphs.gnoll_chieftain;
         E.Sonic = Sonics.grunt;
         E.Level = 28;
-        E.Challenge = 956;
-        E.Difficulty = 31;
+        E.RewardXP = 956;
+        E.Challenge = 31;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 23, P: +0, S: +0, B: +0); // +2 from dex = 25.
         E.SetDiet(Diets.carnivore);
@@ -14330,8 +14330,8 @@ namespace Pathos
         E.Glyph = Glyphs.gnoll_shaman;
         E.Sonic = Sonics.grunt;
         E.Level = 18;
-        E.Challenge = 441;
-        E.Difficulty = 22;
+        E.RewardXP = 441;
+        E.Challenge = 22;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // +1 from dex = 20.
         E.SetDiet(Diets.carnivore);
@@ -14379,8 +14379,8 @@ namespace Pathos
         E.Glyph = Glyphs.gnoll_warrior;
         E.Sonic = Sonics.grunt;
         E.Level = 24;
-        E.Challenge = 647;
-        E.Difficulty = 26;
+        E.RewardXP = 647;
+        E.Challenge = 26;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2 from dex = 20.
         E.SetDiet(Diets.carnivore);
@@ -14427,8 +14427,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.gnome_thief;
         E.Level = 1;
-        E.Challenge = 11;
-        E.Difficulty = 3;
+        E.RewardXP = 11;
+        E.Challenge = 3;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 8, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.omnivore);
@@ -14478,8 +14478,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.gnome_lord;
         E.Level = 3;
-        E.Challenge = 15;
-        E.Difficulty = 4;
+        E.RewardXP = 15;
+        E.Challenge = 4;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -14525,8 +14525,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.gnome_warrior;
         E.Level = 5;
-        E.Challenge = 31;
-        E.Difficulty = 6;
+        E.RewardXP = 31;
+        E.Challenge = 6;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -14571,8 +14571,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.gnome_king;
         E.Level = 17;
-        E.Challenge = 524;
-        E.Difficulty = 20;
+        E.RewardXP = 524;
+        E.Challenge = 20;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // +1 from dex = 13.
         E.SetDiet(Diets.omnivore);
@@ -14627,8 +14627,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.gnomish_wizard;
         E.Level = 3;
-        E.Challenge = 23;
-        E.Difficulty = 5;
+        E.RewardXP = 23;
+        E.Challenge = 5;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +1 from dex.
         E.SetDiet(Diets.omnivore);
@@ -14673,8 +14673,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.deep_gnome;
         E.Level = 10;
-        E.Challenge = 151;
-        E.Difficulty = 12;
+        E.RewardXP = 151;
+        E.Challenge = 12;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // +1 from dex.
         E.SetDiet(Diets.omnivore);
@@ -14722,8 +14722,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.clay_golem;
         E.Level = 17;
-        E.Challenge = 425;
-        E.Difficulty = 18;
+        E.RewardXP = 425;
+        E.Challenge = 18;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // -1 from dex = 17.
         E.SetDiet(Diets.inediate);
@@ -14768,8 +14768,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.crystal_golem;
         E.Level = 32;
-        E.Challenge = 1182;
-        E.Difficulty = 36;
+        E.RewardXP = 1182;
+        E.Challenge = 36;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.inediate);
@@ -14818,8 +14818,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.flesh_golem;
         E.Level = 14;
-        E.Challenge = 184;
-        E.Difficulty = 14;
+        E.RewardXP = 184;
+        E.Challenge = 14;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // -1 from dex = 16.
         E.SetDiet(Diets.inediate);
@@ -14876,8 +14876,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Doctor_Frankenstein;
         E.Level = 18;
-        E.Challenge = 710;
-        E.Difficulty = 30;
+        E.RewardXP = 710;
+        E.Challenge = 30;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0); // +6 from dex.
         E.SetDiet(Diets.omnivore);
@@ -14925,8 +14925,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Frankensteins_Monster;
         E.Level = 18;
-        E.Challenge = 715;
-        E.Difficulty = 30;
+        E.RewardXP = 715;
+        E.Challenge = 30;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 23, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.inediate);
@@ -14977,8 +14977,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.glass_golem;
         E.Level = 19;
-        E.Challenge = 456;
-        E.Difficulty = 20;
+        E.RewardXP = 456;
+        E.Challenge = 20;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.inediate);
@@ -15030,8 +15030,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.gold_golem;
         E.Level = 9;
-        E.Challenge = 84;
-        E.Difficulty = 10;
+        E.RewardXP = 84;
+        E.Challenge = 10;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.inediate);
@@ -15076,8 +15076,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.iron_golem;
         E.Level = 20;
-        E.Challenge = 635;
-        E.Difficulty = 24;
+        E.RewardXP = 635;
+        E.Challenge = 24;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // -1 from dex = 17.
         E.SetDiet(Diets.inediate);
@@ -15130,8 +15130,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.leather_golem;
         E.Level = 11;
-        E.Challenge = 169;
-        E.Difficulty = 12;
+        E.RewardXP = 169;
+        E.Challenge = 12;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.inediate);
@@ -15179,8 +15179,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.paper_golem;
         E.Level = 3;
-        E.Challenge = 10;
-        E.Difficulty = 4;
+        E.RewardXP = 10;
+        E.Challenge = 4;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.inediate);
@@ -15224,8 +15224,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.pearl_golem;
         E.Level = 24;
-        E.Challenge = 695;
-        E.Difficulty = 26;
+        E.RewardXP = 695;
+        E.Challenge = 26;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // -1 from dex = 17.
         E.SetDiet(Diets.inediate);
@@ -15272,8 +15272,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.plastic_golem;
         E.Level = 5;
-        E.Challenge = 23;
-        E.Difficulty = 6;
+        E.RewardXP = 23;
+        E.Challenge = 6;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.inediate);
@@ -15317,8 +15317,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.rope_golem;
         E.Level = 7;
-        E.Challenge = 62;
-        E.Difficulty = 9;
+        E.RewardXP = 62;
+        E.Challenge = 9;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.inediate);
@@ -15365,8 +15365,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.diamond_golem;
         E.Level = 28;
-        E.Challenge = 839;
-        E.Difficulty = 30;
+        E.RewardXP = 839;
+        E.Challenge = 30;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.inediate);
@@ -15414,8 +15414,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.emerald_golem;
         E.Level = 23;
-        E.Challenge = 601;
-        E.Difficulty = 25;
+        E.RewardXP = 601;
+        E.Challenge = 25;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.inediate);
@@ -15463,8 +15463,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.ruby_golem;
         E.Level = 26;
-        E.Challenge = 731;
-        E.Difficulty = 28;
+        E.RewardXP = 731;
+        E.Challenge = 28;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.inediate);
@@ -15512,8 +15512,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.sapphire_golem;
         E.Level = 30;
-        E.Challenge = 1014;
-        E.Difficulty = 32;
+        E.RewardXP = 1014;
+        E.Challenge = 32;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.inediate);
@@ -15561,8 +15561,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.topaz_golem;
         E.Level = 21;
-        E.Challenge = 501;
-        E.Difficulty = 23;
+        E.RewardXP = 501;
+        E.Challenge = 23;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.inediate);
@@ -15610,8 +15610,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.snow_golem;
         E.Level = 12;
-        E.Challenge = 199;
-        E.Difficulty = 13;
+        E.RewardXP = 199;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.inediate);
@@ -15663,8 +15663,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.mithril_golem;
         E.Level = 30;
-        E.Challenge = 1112;
-        E.Difficulty = 34;
+        E.RewardXP = 1112;
+        E.Challenge = 34;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.inediate);
@@ -15718,8 +15718,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.adamantine_golem;
         E.Level = 36;
-        E.Challenge = 1212;
-        E.Difficulty = 38;
+        E.RewardXP = 1212;
+        E.Challenge = 38;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 35, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.inediate);
@@ -15761,8 +15761,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.stone_golem;
         E.Level = 21;
-        E.Challenge = 673;
-        E.Difficulty = 22;
+        E.RewardXP = 673;
+        E.Challenge = 22;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -1 from dex = 15.
         E.SetDiet(Diets.inediate);
@@ -15807,8 +15807,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.straw_golem;
         E.Level = 3;
-        E.Challenge = 10;
-        E.Difficulty = 3;
+        E.RewardXP = 10;
+        E.Challenge = 3;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.inediate);
@@ -15851,8 +15851,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.wax_golem;
         E.Level = 6;
-        E.Challenge = 47;
-        E.Difficulty = 8;
+        E.RewardXP = 47;
+        E.Challenge = 8;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.inediate);
@@ -15897,8 +15897,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.wood_golem;
         E.Level = 14;
-        E.Challenge = 310;
-        E.Difficulty = 16;
+        E.RewardXP = 310;
+        E.Challenge = 16;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.inediate);
@@ -15945,8 +15945,8 @@ namespace Pathos
         E.Glyph = Glyphs.gremlin;
         E.Sonic = Sonics.cackle;
         E.Level = 4;
-        E.Challenge = 29;
-        E.Difficulty = 6;
+        E.RewardXP = 29;
+        E.Challenge = 6;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.omnivore);
@@ -15996,8 +15996,8 @@ namespace Pathos
         E.Glyph = Glyphs.gargoyle;
         E.Sonic = Sonics.cackle;
         E.Level = 16;
-        E.Challenge = 398;
-        E.Difficulty = 18;
+        E.RewardXP = 398;
+        E.Challenge = 18;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -16043,8 +16043,8 @@ namespace Pathos
         E.Glyph = Glyphs.winged_gargoyle;
         E.Sonic = Sonics.cackle;
         E.Level = 23;
-        E.Challenge = 649;
-        E.Difficulty = 25;
+        E.RewardXP = 649;
+        E.Challenge = 25;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 23, P: +0, S: +0, B: +0); // +1 from dex = 24.
         E.SetDiet(Diets.carnivore);
@@ -16091,8 +16091,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.general_merchant;
         E.Level = 24;
-        E.Challenge = 666;
-        E.Difficulty = 28;
+        E.RewardXP = 666;
+        E.Challenge = 28;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.omnivore);
@@ -16146,8 +16146,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.holy_cleric;
         E.Level = 12;
-        E.Challenge = 234;
-        E.Difficulty = 15;
+        E.RewardXP = 234;
+        E.Challenge = 15;
         E.Frequency = Frequency.None; // shrine cleric.
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -16201,8 +16201,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.dark_cleric;
         E.Level = 12;
-        E.Challenge = 234;
-        E.Difficulty = 15;
+        E.RewardXP = 234;
+        E.Challenge = 15;
         E.Frequency = Frequency.None; // shrine cleric.
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -16256,8 +16256,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.artisan;
         E.Level = 14;
-        E.Challenge = 314;
-        E.Difficulty = 18;
+        E.RewardXP = 314;
+        E.Challenge = 18;
         E.Frequency = Frequency.None; // shrine artisan.
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -16312,8 +16312,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.witch;
         E.Level = 15;
-        E.Challenge = 534;
-        E.Difficulty = 20;
+        E.RewardXP = 534;
+        E.Challenge = 20;
         E.Frequency = Frequency.None; // shrine witch.
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -16371,8 +16371,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.dryad;
         E.Level = 14;
-        E.Challenge = 254;
-        E.Difficulty = 16;
+        E.RewardXP = 254;
+        E.Challenge = 16;
         E.Frequency = Frequency.None; // shrine dryad.
         E.Defence = new Defence(D: 26, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -16430,8 +16430,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Archpriest_Avvakrum;
         E.Level = 25;
-        E.Challenge = 1276;
-        E.Difficulty = 30;
+        E.RewardXP = 1276;
+        E.Challenge = 30;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 29, P: +0, S: +0, B: +0); // +4 from dex.
@@ -16482,8 +16482,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Ashikaga_Takauji;
         E.Level = 30;
-        E.Challenge = 993;
-        E.Difficulty = 32;
+        E.RewardXP = 993;
+        E.Challenge = 32;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 26, P: +0, S: +0, B: +0); // +4 from dex.
         E.SetDiet(Diets.omnivore);
@@ -16536,8 +16536,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Charon;
         E.Level = 45;
-        E.Challenge = 4938;
-        E.Difficulty = 38;
+        E.RewardXP = 4938;
+        E.Challenge = 38;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 28, P: +0, S: +0, B: +0); // +7 from dex.
         E.SetDiet(Diets.omnivore);
@@ -16583,8 +16583,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Colonel_Blood;
         E.Level = 15;
-        E.Challenge = 541;
-        E.Difficulty = 20;
+        E.RewardXP = 541;
+        E.Challenge = 20;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.omnivore);
@@ -16627,8 +16627,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Croesus;
         E.Level = 30;
-        E.Challenge = 2626;
-        E.Difficulty = 35;
+        E.RewardXP = 2626;
+        E.Challenge = 35;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 25, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.omnivore);
@@ -16675,8 +16675,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Kaloi_Thrym;
         E.Level = 100;
-        E.Challenge = 20000;
-        E.Difficulty = 50;
+        E.RewardXP = 20000;
+        E.Challenge = 50;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 40, P: +0, S: +0, B: +0); // +4 from dex.
         E.SetDiet(Diets.omnivore);
@@ -16739,8 +16739,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Deliarne;
         E.Level = 8;
-        E.Challenge = 338;
-        E.Difficulty = 12;
+        E.RewardXP = 338;
+        E.Challenge = 12;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +4 from dex.
         E.SetDiet(Diets.omnivore);
@@ -16790,8 +16790,8 @@ namespace Pathos
         E.Glyph = Glyphs.doppelganger;
         E.Sonic = null; // no voice of it's own.
         E.Level = 8;
-        E.Challenge = 129;
-        E.Difficulty = 10;
+        E.RewardXP = 129;
+        E.Challenge = 10;
         E.Frequency = Frequency.Elusive;
         E.Imitation = true; // imitate other monsters when bored.
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +2 from dex.
@@ -16838,8 +16838,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Guru_Quilion;
         E.Level = 25;
-        E.Challenge = 1253;
-        E.Difficulty = 30;
+        E.RewardXP = 1253;
+        E.Challenge = 30;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex.
@@ -16885,8 +16885,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.guard;
         E.Level = 12;
-        E.Challenge = 212;
-        E.Difficulty = 14;
+        E.RewardXP = 212;
+        E.Challenge = 14;
         E.Frequency = Frequency.None; // summoned by merchants and alerted as vault guards.
         E.IsGuardian = false; // will not fight hostiles.
         E.IsMercenary = false; // cannot be hired.
@@ -16933,8 +16933,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Archmage_Flaynn;
         E.Level = 40;
-        E.Challenge = 2498;
-        E.Difficulty = 44;
+        E.RewardXP = 2498;
+        E.Challenge = 44;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 27, P: +0, S: +0, B: +0); // +3 from dex.
@@ -16984,8 +16984,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Archmage_Dirachi;
         E.Level = 40;
-        E.Challenge = 2498;
-        E.Difficulty = 44;
+        E.RewardXP = 2498;
+        E.Challenge = 44;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 27, P: +0, S: +0, B: +0); // +3 from dex.
@@ -17036,8 +17036,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Lycaon;
         E.Level = 20;
-        E.Challenge = 958;
-        E.Difficulty = 22;
+        E.RewardXP = 958;
+        E.Challenge = 22;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +3 dex = 23.
         E.SetDiet(Diets.omnivore);
@@ -17093,8 +17093,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Hippocrates;
         E.Level = 20;
-        E.Challenge = 963;
-        E.Difficulty = 22;
+        E.RewardXP = 963;
+        E.Challenge = 22;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2 from dex.
@@ -17138,8 +17138,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.human_king;
         E.Level = 20;
-        E.Challenge = 763;
-        E.Difficulty = 23;
+        E.RewardXP = 763;
+        E.Challenge = 23;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +2 from dex = 18 (plus plate mail).
         E.SetDiet(Diets.omnivore);
@@ -17192,8 +17192,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Oleyth;
         E.Level = 15;
-        E.Challenge = 516;
-        E.Difficulty = 20;
+        E.RewardXP = 516;
+        E.Challenge = 20;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.omnivore);
@@ -17240,8 +17240,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Lord_Carnarvon;
         E.Level = 25;
-        E.Challenge = 1263;
-        E.Difficulty = 31;
+        E.RewardXP = 1263;
+        E.Challenge = 31;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2 from dex.
@@ -17286,8 +17286,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Lord_Sato;
         E.Level = 25;
-        E.Challenge = 1268;
-        E.Difficulty = 30;
+        E.RewardXP = 1268;
+        E.Challenge = 30;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2 from dex.
@@ -17332,8 +17332,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Assassin_Mortimer;
         E.Level = 30;
-        E.Challenge = 2443;
-        E.Difficulty = 40;
+        E.RewardXP = 2443;
+        E.Challenge = 40;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 32, P: +0, S: +0, B: +0); // +8 from dex.
@@ -17384,8 +17384,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Master_Kaen;
         E.Level = 25;
-        E.Challenge = 1295;
-        E.Difficulty = 31;
+        E.RewardXP = 1295;
+        E.Challenge = 31;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 23, P: +0, S: +0, B: +0); // +7 from dex.
         E.SetDiet(Diets.herbivore);
@@ -17431,8 +17431,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Guildmaster_Vaughn;
         E.Level = 25;
-        E.Challenge = 1288;
-        E.Difficulty = 31;
+        E.RewardXP = 1288;
+        E.Challenge = 31;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex.
@@ -17480,8 +17480,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Metamorphius;
         E.Level = 20;
-        E.Challenge = 968;
-        E.Difficulty = 23;
+        E.RewardXP = 968;
+        E.Challenge = 23;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.omnivore);
@@ -17524,8 +17524,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.medusa;
         E.Level = 32;
-        E.Challenge = 1000;
-        E.Difficulty = 34;
+        E.RewardXP = 1000;
+        E.Challenge = 34;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 28, P: +0, S: +0, B: +0); // +1 from dex.
         E.SetDiet(Diets.carnivore);
@@ -17597,8 +17597,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Neferet;
         E.Level = 20;
-        E.Challenge = 993;
-        E.Difficulty = 23;
+        E.RewardXP = 993;
+        E.Challenge = 23;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex.
@@ -17641,8 +17641,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Norn;
         E.Level = 20;
-        E.Challenge = 968;
-        E.Difficulty = 23;
+        E.RewardXP = 968;
+        E.Challenge = 23;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex.
@@ -17686,8 +17686,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.nurse;
         E.Level = 11;
-        E.Challenge = 190;
-        E.Difficulty = 13;
+        E.RewardXP = 190;
+        E.Challenge = 13;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.omnivore);
@@ -17734,8 +17734,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.genetic_engineer;
         E.Level = 11;
-        E.Challenge = 199;
-        E.Difficulty = 12;
+        E.RewardXP = 199;
+        E.Challenge = 12;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.omnivore);
@@ -17782,8 +17782,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.quantum_mechanic;
         E.Level = 7;
-        E.Challenge = 57;
-        E.Difficulty = 9;
+        E.RewardXP = 57;
+        E.Challenge = 9;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.omnivore);
@@ -17835,8 +17835,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Oracle;
         E.Level = 12;
-        E.Challenge = 226;
-        E.Difficulty = 13;
+        E.RewardXP = 226;
+        E.Challenge = 13;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex.
@@ -17885,8 +17885,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Orion;
         E.Level = 20;
-        E.Challenge = 963;
-        E.Difficulty = 22;
+        E.RewardXP = 963;
+        E.Challenge = 22;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex.
@@ -17929,8 +17929,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Pelias;
         E.Level = 20;
-        E.Challenge = 963;
-        E.Difficulty = 22;
+        E.RewardXP = 963;
+        E.Challenge = 22;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex.
@@ -17973,8 +17973,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Shaman_Karnov;
         E.Level = 25;
-        E.Challenge = 1263;
-        E.Difficulty = 31;
+        E.RewardXP = 1263;
+        E.Challenge = 31;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex.
@@ -18018,8 +18018,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Sir_Lorimar;
         E.Level = 25;
-        E.Challenge = 1223;
-        E.Difficulty = 31;
+        E.RewardXP = 1223;
+        E.Challenge = 31;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 26, P: +0, S: +0, B: +0); // +4 from dex.
@@ -18065,8 +18065,8 @@ namespace Pathos
         E.Glyph = Glyphs.Lord_Surtur;
         E.Sonic = Sonics.grumble;
         E.Level = 15;
-        E.Challenge = 511;
-        E.Difficulty = 20;
+        E.RewardXP = 511;
+        E.Challenge = 20;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.geophagy);
@@ -18112,8 +18112,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Jharothy;
         E.Level = 15;
-        E.Challenge = 499;
-        E.Difficulty = 20;
+        E.RewardXP = 499;
+        E.Challenge = 20;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.omnivore);
@@ -18162,8 +18162,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Farwander;
         E.Level = 30;
-        E.Challenge = 2461;
-        E.Difficulty = 35;
+        E.RewardXP = 2461;
+        E.Challenge = 35;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 29, P: +0, S: +0, B: +0); // 'lucky' protection and +1 from dex.
@@ -18212,8 +18212,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Van_Helsing;
         E.Level = 30;
-        E.Challenge = 2468;
-        E.Difficulty = 33;
+        E.RewardXP = 2468;
+        E.Challenge = 33;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +5 from dex.
@@ -18265,8 +18265,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.warlock;
         E.Level = 30;
-        E.Challenge = 1291;
-        E.Difficulty = 32;
+        E.RewardXP = 1291;
+        E.Challenge = 32;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +5 from dex.
         E.SetDiet(Diets.omnivore);
@@ -18331,8 +18331,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.watch_captain;
         E.Level = 10;
-        E.Challenge = 161;
-        E.Difficulty = 12;
+        E.RewardXP = 161;
+        E.Challenge = 12;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.IsMercenary = false;
@@ -18378,8 +18378,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.watchman;
         E.Level = 6;
-        E.Challenge = 42;
-        E.Difficulty = 8;
+        E.RewardXP = 42;
+        E.Challenge = 8;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.IsMercenary = false;
@@ -18425,8 +18425,8 @@ namespace Pathos
         E.Glyph = Glyphs.werejackal;
         E.Sonic = Sonics.howl;
         E.Level = 6;
-        E.Challenge = 65;
-        E.Difficulty = 7;
+        E.RewardXP = 65;
+        E.Challenge = 7;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // +1 from dex = 15.
         E.SetDiet(Diets.carnivore);
@@ -18475,8 +18475,8 @@ namespace Pathos
         E.Glyph = Glyphs.jackalwere;
         E.Sonic = Sonics.howl;
         E.Level = 6;
-        E.Challenge = 63;
-        E.Difficulty = 7;
+        E.RewardXP = 63;
+        E.Challenge = 7;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -18520,8 +18520,8 @@ namespace Pathos
         E.Glyph = Glyphs.werepanther;
         E.Sonic = Sonics.growl;
         E.Level = 22;
-        E.Challenge = 734;
-        E.Difficulty = 23;
+        E.RewardXP = 734;
+        E.Challenge = 23;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +4 from dex = 20.
         E.SetDiet(Diets.carnivore);
@@ -18571,8 +18571,8 @@ namespace Pathos
         E.Glyph = Glyphs.pantherwere;
         E.Sonic = Sonics.growl;
         E.Level = 20;
-        E.Challenge = 684;
-        E.Difficulty = 22;
+        E.RewardXP = 684;
+        E.Challenge = 22;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +4 from dex = 22.
         E.SetDiet(Diets.carnivore);
@@ -18618,8 +18618,8 @@ namespace Pathos
         E.Glyph = Glyphs.wererat;
         E.Sonic = Sonics.squeak;
         E.Level = 2;
-        E.Challenge = 10;
-        E.Difficulty = 3;
+        E.RewardXP = 10;
+        E.Challenge = 3;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -18668,8 +18668,8 @@ namespace Pathos
         E.Glyph = Glyphs.ratwere;
         E.Sonic = Sonics.squeak;
         E.Level = 2;
-        E.Challenge = 10;
-        E.Difficulty = 3;
+        E.RewardXP = 10;
+        E.Challenge = 3;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -18713,8 +18713,8 @@ namespace Pathos
         E.Glyph = Glyphs.weresnake;
         E.Sonic = Sonics.hiss;
         E.Level = 19;
-        E.Challenge = 537;
-        E.Difficulty = 20;
+        E.RewardXP = 537;
+        E.Challenge = 20;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +2 from dex = 18.
         E.SetDiet(Diets.carnivore);
@@ -18764,8 +18764,8 @@ namespace Pathos
         E.Glyph = Glyphs.snakewere;
         E.Sonic = Sonics.hiss;
         E.Level = 18;
-        E.Challenge = 507;
-        E.Difficulty = 19;
+        E.RewardXP = 507;
+        E.Challenge = 19;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +5 from dex = 23.
         E.SetDiet(Diets.carnivore);
@@ -18810,8 +18810,8 @@ namespace Pathos
         E.Glyph = Glyphs.werespider;
         E.Sonic = Sonics.scuttle;
         E.Level = 16;
-        E.Challenge = 387;
-        E.Difficulty = 17;
+        E.RewardXP = 387;
+        E.Challenge = 17;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +1 from dex = 16.
         E.SetDiet(Diets.carnivore);
@@ -18861,8 +18861,8 @@ namespace Pathos
         E.Glyph = Glyphs.spiderwere;
         E.Sonic = Sonics.scuttle;
         E.Level = 15;
-        E.Challenge = 347;
-        E.Difficulty = 16;
+        E.RewardXP = 347;
+        E.Challenge = 16;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +3 from dex = 21.
         E.SetDiet(Diets.carnivore);
@@ -18907,8 +18907,8 @@ namespace Pathos
         E.Glyph = Glyphs.weretiger;
         E.Sonic = Sonics.growl;
         E.Level = 25;
-        E.Challenge = 955;
-        E.Difficulty = 27;
+        E.RewardXP = 955;
+        E.Challenge = 27;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +4 from dex = 22.
         E.SetDiet(Diets.carnivore);
@@ -18958,8 +18958,8 @@ namespace Pathos
         E.Glyph = Glyphs.tigerwere;
         E.Sonic = Sonics.growl;
         E.Level = 23;
-        E.Challenge = 875;
-        E.Difficulty = 25;
+        E.RewardXP = 875;
+        E.Challenge = 25;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +4 from dex = 21.
         E.SetDiet(Diets.carnivore);
@@ -19005,8 +19005,8 @@ namespace Pathos
         E.Glyph = Glyphs.werewolf;
         E.Sonic = Sonics.howl;
         E.Level = 12;
-        E.Challenge = 211;
-        E.Difficulty = 13;
+        E.RewardXP = 211;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0); // +2 from dex = 12.
         E.SetDiet(Diets.carnivore);
@@ -19055,8 +19055,8 @@ namespace Pathos
         E.Glyph = Glyphs.wolfwere;
         E.Sonic = Sonics.howl;
         E.Level = 12;
-        E.Challenge = 198;
-        E.Difficulty = 13;
+        E.RewardXP = 198;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -19100,8 +19100,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.soldier;
         E.Level = 6;
-        E.Challenge = 50;
-        E.Difficulty = 8;
+        E.RewardXP = 50;
+        E.Challenge = 8;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -19151,8 +19151,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.sergeant;
         E.Level = 8;
-        E.Challenge = 150;
-        E.Difficulty = 10;
+        E.RewardXP = 150;
+        E.Challenge = 10;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -19199,8 +19199,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.lieutenant;
         E.Level = 10;
-        E.Challenge = 200;
-        E.Difficulty = 12;
+        E.RewardXP = 200;
+        E.Challenge = 12;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -19251,8 +19251,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.captain;
         E.Level = 12;
-        E.Challenge = 250;
-        E.Difficulty = 14;
+        E.RewardXP = 250;
+        E.Challenge = 14;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -19303,8 +19303,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.keystone_kop;
         E.Level = 1;
-        E.Challenge = 5;
-        E.Difficulty = 1;
+        E.RewardXP = 5;
+        E.Challenge = 1;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -19348,8 +19348,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.kop_sergeant;
         E.Level = 2;
-        E.Challenge = 15;
-        E.Difficulty = 2;
+        E.RewardXP = 15;
+        E.Challenge = 2;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -19393,8 +19393,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.kop_lieutenant;
         E.Level = 3;
-        E.Challenge = 20;
-        E.Difficulty = 3;
+        E.RewardXP = 20;
+        E.Challenge = 3;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -19439,8 +19439,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.kop_captain;
         E.Level = 4;
-        E.Challenge = 25;
-        E.Difficulty = 4;
+        E.RewardXP = 25;
+        E.Challenge = 4;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -19487,8 +19487,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.master_mind_flayer;
         E.Level = 17;
-        E.Challenge = 478;
-        E.Difficulty = 20;
+        E.RewardXP = 478;
+        E.Challenge = 20;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -19551,8 +19551,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.mind_flayer;
         E.Level = 8;
-        E.Challenge = 200;
-        E.Difficulty = 10;
+        E.RewardXP = 200;
+        E.Challenge = 10;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // +1 from dex.
         E.SetDiet(Diets.carnivore);
@@ -19610,8 +19610,8 @@ namespace Pathos
         E.Glyph = Glyphs.blood_imp;
         E.Sonic = Sonics.cackle;
         E.Level = 14;
-        E.Challenge = 264;
-        E.Difficulty = 16;
+        E.RewardXP = 264;
+        E.Challenge = 16;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // +3 from dex = 22.
         E.SetDiet(Diets.hematophagy);
@@ -19658,8 +19658,8 @@ namespace Pathos
         E.Glyph = Glyphs.dretch;
         E.Sonic = Sonics.cackle;
         E.Level = 2;
-        E.Challenge = 10;
-        E.Difficulty = 3;
+        E.RewardXP = 10;
+        E.Challenge = 3;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -19701,8 +19701,8 @@ namespace Pathos
         E.Glyph = Glyphs.gibberling;
         E.Sonic = Sonics.gibber;
         E.Level = 6;
-        E.Challenge = 42;
-        E.Difficulty = 7;
+        E.RewardXP = 42;
+        E.Challenge = 7;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // -2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -19744,8 +19744,8 @@ namespace Pathos
         E.Glyph = Glyphs.grimlock;
         E.Sonic = Sonics.cackle;
         E.Level = 10;
-        E.Challenge = 87;
-        E.Difficulty = 11;
+        E.RewardXP = 87;
+        E.Challenge = 11;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +1 from dex = 16.
         E.SetDiet(Diets.carnivore);
@@ -19787,8 +19787,8 @@ namespace Pathos
         E.Glyph = Glyphs.homunculus;
         E.Sonic = Sonics.cackle;
         E.Level = 2;
-        E.Challenge = 9;
-        E.Difficulty = 3;
+        E.RewardXP = 9;
+        E.Challenge = 3;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -19840,8 +19840,8 @@ namespace Pathos
         E.Glyph = Glyphs.imp;
         E.Sonic = Sonics.cackle;
         E.Level = 7;
-        E.Challenge = 51;
-        E.Difficulty = 8;
+        E.RewardXP = 51;
+        E.Challenge = 8;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +3 from dex = 18.
         E.SetDiet(Diets.carnivore);
@@ -19884,8 +19884,8 @@ namespace Pathos
         E.Glyph = Glyphs.lemure;
         E.Sonic = Sonics.cackle;
         E.Level = 3;
-        E.Challenge = 10;
-        E.Difficulty = 5;
+        E.RewardXP = 10;
+        E.Challenge = 5;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -3 from dex = 13.
         E.SetDiet(Diets.carnivore);
@@ -19930,8 +19930,8 @@ namespace Pathos
         E.Glyph = Glyphs.manes;
         E.Sonic = Sonics.cackle;
         E.Level = 1;
+        E.RewardXP = 2;
         E.Challenge = 2;
-        E.Difficulty = 2;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // -1 from dex = 13.
         E.SetDiet(Diets.carnivore);
@@ -19977,8 +19977,8 @@ namespace Pathos
         E.Glyph = Glyphs.nupperibo;
         E.Sonic = Sonics.cackle;
         E.Level = 7;
-        E.Challenge = 71;
-        E.Difficulty = 9;
+        E.RewardXP = 71;
+        E.Challenge = 9;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.carnivore);
@@ -20023,8 +20023,8 @@ namespace Pathos
         E.Glyph = Glyphs.quasit;
         E.Sonic = Sonics.cackle;
         E.Level = 8;
-        E.Challenge = 90;
-        E.Difficulty = 10;
+        E.RewardXP = 90;
+        E.Challenge = 10;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +3 from dex = 18.
         E.SetDiet(Diets.carnivore);
@@ -20076,8 +20076,8 @@ namespace Pathos
         E.Glyph = Glyphs.rutterkin;
         E.Sonic = Sonics.cackle;
         E.Level = 7;
-        E.Challenge = 60;
-        E.Difficulty = 9;
+        E.RewardXP = 60;
+        E.Challenge = 9;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -20122,8 +20122,8 @@ namespace Pathos
         E.Glyph = Glyphs.tengu;
         E.Sonic = Sonics.cackle;
         E.Level = 26;
-        E.Challenge = 875;
-        E.Difficulty = 27;
+        E.RewardXP = 875;
+        E.Challenge = 27;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 23, P: +0, S: +0, B: +0); // +4 from dex.
         E.SetDiet(Diets.omnivore);
@@ -20178,8 +20178,8 @@ namespace Pathos
         E.Glyph = Glyphs.blue_jelly;
         E.Sonic = Sonics.burble;
         E.Level = 4;
-        E.Challenge = 25;
-        E.Difficulty = 5;
+        E.RewardXP = 25;
+        E.Challenge = 5;
         E.Frequency = Frequency.Scarce;
         E.Defence = NewJellyDefence(15); // -3 from dex = 12.
         E.SetDiet(Diets.omnivore);
@@ -20235,8 +20235,8 @@ namespace Pathos
         E.Glyph = Glyphs.clear_jelly;
         E.Sonic = Sonics.burble;
         E.Level = 16;
-        E.Challenge = 352;
-        E.Difficulty = 17;
+        E.RewardXP = 352;
+        E.Challenge = 17;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewJellyDefence(20); // -3 from dex.
         E.SetDiet(Diets.carnivore);
@@ -20285,8 +20285,8 @@ namespace Pathos
         E.Glyph = Glyphs.ochre_jelly;
         E.Sonic = Sonics.burble;
         E.Level = 10;
-        E.Challenge = 149;
-        E.Difficulty = 12;
+        E.RewardXP = 149;
+        E.Challenge = 12;
         E.Frequency = Frequency.Scarce;
         E.Defence = NewJellyDefence(18); // -3 from dex = 15.
         E.SetDiet(Diets.herbivore);
@@ -20338,8 +20338,8 @@ namespace Pathos
         E.Glyph = Glyphs.orange_jelly;
         E.Sonic = Sonics.burble;
         E.Level = 8;
-        E.Challenge = 100;
-        E.Difficulty = 10;
+        E.RewardXP = 100;
+        E.Challenge = 10;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewJellyDefence(15); // -3 from dex.
         E.SetDiet(Diets.carnivore);
@@ -20391,8 +20391,8 @@ namespace Pathos
         E.Glyph = Glyphs.rancid_jelly;
         E.Sonic = Sonics.burble;
         E.Level = 17;
-        E.Challenge = 338;
-        E.Difficulty = 19;
+        E.RewardXP = 338;
+        E.Challenge = 19;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewJellyDefence(19); // -3 from dex = 16.
         E.SetDiet(Diets.carnivore);
@@ -20444,8 +20444,8 @@ namespace Pathos
         E.Glyph = Glyphs.spotted_jelly;
         E.Sonic = Sonics.burble;
         E.Level = 6;
-        E.Challenge = 42;
-        E.Difficulty = 7;
+        E.RewardXP = 42;
+        E.Challenge = 7;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewJellyDefence(15); // -3 from dex.
         E.SetDiet(Diets.carnivore);
@@ -20492,8 +20492,8 @@ namespace Pathos
         E.Glyph = Glyphs.yellow_jelly;
         E.Sonic = Sonics.burble;
         E.Level = 19;
-        E.Challenge = 510;
-        E.Difficulty = 21;
+        E.RewardXP = 510;
+        E.Challenge = 21;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewJellyDefence(20); // -3 from dex = 17.
         E.SetDiet(Diets.carnivore);
@@ -20548,8 +20548,8 @@ namespace Pathos
         E.Glyph = Glyphs.kobold_scout;
         E.Sonic = Sonics.cackle;
         E.Level = 0;
-        E.Challenge = 2;
-        E.Difficulty = 1;
+        E.RewardXP = 2;
+        E.Challenge = 1;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.omnivore);
@@ -20595,8 +20595,8 @@ namespace Pathos
         E.Glyph = Glyphs.kobold_king;
         E.Sonic = Sonics.cackle;
         E.Level = 16;
-        E.Challenge = 394;
-        E.Difficulty = 17;
+        E.RewardXP = 394;
+        E.Challenge = 17;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +3
         E.SetDiet(Diets.omnivore);
@@ -20647,8 +20647,8 @@ namespace Pathos
         E.Glyph = Glyphs.kobold_lord;
         E.Sonic = Sonics.cackle;
         E.Level = 12;
-        E.Challenge = 190;
-        E.Difficulty = 13;
+        E.RewardXP = 190;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // +2 from DEX
         E.SetDiet(Diets.omnivore);
@@ -20694,8 +20694,8 @@ namespace Pathos
         E.Glyph = Glyphs.kobold_shaman;
         E.Sonic = Sonics.cackle;
         E.Level = 2;
-        E.Challenge = 17;
-        E.Difficulty = 4;
+        E.RewardXP = 17;
+        E.Challenge = 4;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +1 from DEX
         E.SetDiet(Diets.omnivore);
@@ -20745,8 +20745,8 @@ namespace Pathos
         E.Glyph = Glyphs.kobold_warrior;
         E.Sonic = Sonics.cackle;
         E.Level = 13;
-        E.Challenge = 205;
-        E.Difficulty = 14;
+        E.RewardXP = 205;
+        E.Challenge = 14;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +3
         E.SetDiet(Diets.omnivore);
@@ -20791,8 +20791,8 @@ namespace Pathos
         E.Glyph = Glyphs.large_kobold;
         E.Sonic = Sonics.cackle;
         E.Level = 1;
-        E.Challenge = 7;
-        E.Difficulty = 2;
+        E.RewardXP = 7;
+        E.Challenge = 2;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0); // +2 from DEX
         E.SetDiet(Diets.omnivore);
@@ -20837,8 +20837,8 @@ namespace Pathos
         E.Glyph = Glyphs.rock_kobold;
         E.Sonic = Sonics.cackle;
         E.Level = 10;
-        E.Challenge = 87;
-        E.Difficulty = 11;
+        E.RewardXP = 87;
+        E.Challenge = 11;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0); // +1 from DEX
         E.SetDiet(Diets.omnivore);
@@ -20884,8 +20884,8 @@ namespace Pathos
         E.Glyph = Glyphs.swamp_kobold;
         E.Sonic = Sonics.cackle;
         E.Level = 8;
-        E.Challenge = 65;
-        E.Difficulty = 9;
+        E.RewardXP = 65;
+        E.Challenge = 9;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0); // +2 from DEX
         E.SetDiet(Diets.omnivore);
@@ -20932,8 +20932,8 @@ namespace Pathos
         E.Glyph = Glyphs.leprechaun;
         E.Sonic = Sonics.giggle;
         E.Level = 5;
-        E.Challenge = 34;
-        E.Difficulty = 4;
+        E.RewardXP = 34;
+        E.Challenge = 4;
         E.Frequency = Frequency.Typical;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +1 from dex.
         E.SetDiet(Diets.omnivore);
@@ -20980,8 +20980,8 @@ namespace Pathos
         E.Glyph = Glyphs.leprechaun_wizard;
         E.Sonic = Sonics.giggle;
         E.Level = 13;
-        E.Challenge = 218;
-        E.Difficulty = 15;
+        E.RewardXP = 218;
+        E.Challenge = 15;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -21038,8 +21038,8 @@ namespace Pathos
         E.Glyph = Glyphs.archlich;
         E.Sonic = Sonics.moan;
         E.Level = 25;
-        E.Challenge = 815;
-        E.Difficulty = 29;
+        E.RewardXP = 815;
+        E.Challenge = 29;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewBoneDefence(24); // +2 from dex.
         E.SetDiet(Diets.inediate);
@@ -21088,8 +21088,8 @@ namespace Pathos
         E.Glyph = Glyphs.demilich;
         E.Sonic = Sonics.moan;
         E.Level = 14;
-        E.Challenge = 320;
-        E.Difficulty = 18;
+        E.RewardXP = 320;
+        E.Challenge = 18;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewBoneDefence(21); // +1 from dex.
         E.SetDiet(Diets.inediate);
@@ -21138,8 +21138,8 @@ namespace Pathos
         E.Glyph = Glyphs.lich;
         E.Sonic = Sonics.moan;
         E.Level = 11;
-        E.Challenge = 225;
-        E.Difficulty = 14;
+        E.RewardXP = 225;
+        E.Challenge = 14;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewBoneDefence(19); // +1 from dex.
         E.SetDiet(Diets.inediate);
@@ -21188,8 +21188,8 @@ namespace Pathos
         E.Glyph = Glyphs.master_lich;
         E.Sonic = Sonics.moan;
         E.Level = 17;
-        E.Challenge = 426;
-        E.Difficulty = 21;
+        E.RewardXP = 426;
+        E.Challenge = 21;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewBoneDefence(23); // +1 from dex.
         E.SetDiet(Diets.inediate);
@@ -21238,8 +21238,8 @@ namespace Pathos
         E.Glyph = Glyphs.dracolich;
         E.Sonic = Sonics.roar;
         E.Level = 30;
-        E.Challenge = 1598;
-        E.Difficulty = 35;
+        E.RewardXP = 1598;
+        E.Challenge = 35;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewBoneDefence(28); // +2 from dex = 30.
         E.SetDiet(Diets.inediate);
@@ -21304,8 +21304,8 @@ namespace Pathos
         E.Glyph = Glyphs.Vercrux;
         E.Sonic = Sonics.moan;
         E.Level = 35;
-        E.Challenge = 2534;
-        E.Difficulty = 40;
+        E.RewardXP = 2534;
+        E.Challenge = 40;
         E.Frequency = Frequency.None;
         E.Defence = NewBoneDefence(25); // +3 from dex.
         E.SetDiet(Diets.inediate);
@@ -21353,8 +21353,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.black_light;
         E.Level = 5;
-        E.Challenge = 49;
-        E.Difficulty = 7;
+        E.RewardXP = 49;
+        E.Challenge = 7;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +4 from dex.
         E.SetDiet(Diets.inediate);
@@ -21405,8 +21405,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.yellow_light;
         E.Level = 3;
-        E.Challenge = 29;
-        E.Difficulty = 3;
+        E.RewardXP = 29;
+        E.Challenge = 3;
         E.Frequency = Frequency.Typical;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // +4 from dex.
         E.SetDiet(Diets.inediate);
@@ -21457,8 +21457,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.blue_light;
         E.Level = 5;
-        E.Challenge = 49;
-        E.Difficulty = 5;
+        E.RewardXP = 49;
+        E.Challenge = 5;
         E.Frequency = Frequency.Typical;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +4 from dex.
         E.SetDiet(Diets.inediate);
@@ -21510,8 +21510,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.red_light;
         E.Level = 7;
-        E.Challenge = 79;
-        E.Difficulty = 7;
+        E.RewardXP = 79;
+        E.Challenge = 7;
         E.Frequency = Frequency.Typical;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +4 from dex.
         E.SetDiet(Diets.inediate);
@@ -21564,8 +21564,8 @@ namespace Pathos
         E.Glyph = Glyphs.baby_crocodile;
         E.Sonic = Sonics.squall;
         E.Level = 3;
-        E.Challenge = 10;
-        E.Difficulty = 4;
+        E.RewardXP = 10;
+        E.Challenge = 4;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0);
         E.SetTerrain(Materials.water, Materials.air);
@@ -21608,8 +21608,8 @@ namespace Pathos
         E.Glyph = Glyphs.basilisk;
         E.Sonic = Sonics.squall;
         E.Level = 18;
-        E.Challenge = 416;
-        E.Difficulty = 19;
+        E.RewardXP = 416;
+        E.Challenge = 19;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -1 from dex = 15.
         E.SetDiet(Diets.carnivore);
@@ -21668,8 +21668,8 @@ namespace Pathos
         E.Glyph = Glyphs.chameleon;
         E.Sonic = Sonics.squall;
         E.Level = 9;
-        E.Challenge = 74;
-        E.Difficulty = 10;
+        E.RewardXP = 74;
+        E.Challenge = 10;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +3 from dex.
         E.SetDiet(Diets.carnivore);
@@ -21714,8 +21714,8 @@ namespace Pathos
         E.Glyph = Glyphs.crocodile;
         E.Sonic = Sonics.growl;
         E.Level = 12;
-        E.Challenge = 184;
-        E.Difficulty = 13;
+        E.RewardXP = 184;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -21760,8 +21760,8 @@ namespace Pathos
         E.Glyph = Glyphs.gecko;
         E.Sonic = Sonics.chirp;
         E.Level = 1;
+        E.RewardXP = 2;
         E.Challenge = 2;
-        E.Difficulty = 2;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -21802,8 +21802,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.gila_monster;
         E.Level = 6;
-        E.Challenge = 49;
-        E.Difficulty = 8;
+        E.RewardXP = 49;
+        E.Challenge = 8;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +1 from dex.
         E.SetDiet(Diets.carnivore);
@@ -21847,8 +21847,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.iguana;
         E.Level = 2;
-        E.Challenge = 5;
-        E.Difficulty = 3;
+        E.RewardXP = 5;
+        E.Challenge = 3;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -21889,8 +21889,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.komodo_dragon;
         E.Level = 21;
-        E.Challenge = 652;
-        E.Difficulty = 23;
+        E.RewardXP = 652;
+        E.Challenge = 23;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -21936,8 +21936,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.lizard;
         E.Level = 5;
-        E.Challenge = 26;
-        E.Difficulty = 6;
+        E.RewardXP = 26;
+        E.Challenge = 6;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -21980,8 +21980,8 @@ namespace Pathos
         E.Description = "A tiny salamander, frequently found scampering around or swimming in ponds and streams. According to folk legends, the eye of the newt contains a touch of magical essence.";
         E.Glyph = Glyphs.newt;
         E.Level = 0;
+        E.RewardXP = 1;
         E.Challenge = 1;
-        E.Difficulty = 1;
         E.Frequency = Frequency.Abundant;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -22026,8 +22026,8 @@ namespace Pathos
         E.Glyph = Glyphs.rhaumbusun;
         E.Sonic = Sonics.squall;
         E.Level = 2;
-        E.Challenge = 24;
-        E.Difficulty = 4;
+        E.RewardXP = 24;
+        E.Challenge = 4;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -22076,8 +22076,8 @@ namespace Pathos
         E.Glyph = Glyphs.salamander;
         E.Sonic = Sonics.squall;
         E.Level = 24;
-        E.Challenge = 954;
-        E.Difficulty = 28;
+        E.RewardXP = 954;
+        E.Challenge = 28;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 23, P: +0, S: +0, B: +0); // +2 from dex = 25.
         E.SetDiet(Diets.carnivore);
@@ -22130,8 +22130,8 @@ namespace Pathos
         E.Glyph = Glyphs.lizardman_berserker;
         E.Sonic = Sonics.grunt;
         E.Level = 20;
-        E.Challenge = 600;
-        E.Difficulty = 22;
+        E.RewardXP = 600;
+        E.Challenge = 22;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -22176,8 +22176,8 @@ namespace Pathos
         E.Glyph = Glyphs.lizardman_chieftain;
         E.Sonic = Sonics.grunt;
         E.Level = 23;
-        E.Challenge = 744;
-        E.Difficulty = 25;
+        E.RewardXP = 744;
+        E.Challenge = 25;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 23, P: +0, S: +0, B: +0); // +2 from dex = 25.
         E.SetDiet(Diets.carnivore);
@@ -22229,8 +22229,8 @@ namespace Pathos
         E.Glyph = Glyphs.lizardman_mage;
         E.Sonic = Sonics.grunt;
         E.Level = 21;
-        E.Challenge = 641;
-        E.Difficulty = 23;
+        E.RewardXP = 641;
+        E.Challenge = 23;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +1 from dex = 21.
         E.SetDiet(Diets.carnivore);
@@ -22278,8 +22278,8 @@ namespace Pathos
         E.Glyph = Glyphs.lizardman_shaman;
         E.Sonic = Sonics.grunt;
         E.Level = 18;
-        E.Challenge = 481;
-        E.Difficulty = 20;
+        E.RewardXP = 481;
+        E.Challenge = 20;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // +1 from dex = 20.
         E.SetDiet(Diets.carnivore);
@@ -22327,8 +22327,8 @@ namespace Pathos
         E.Glyph = Glyphs.lizardman_warrior;
         E.Sonic = Sonics.grunt;
         E.Level = 17;
-        E.Challenge = 421;
-        E.Difficulty = 19;
+        E.RewardXP = 421;
+        E.Challenge = 19;
         E.Frequency = Frequency.Typical;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +2 from dex = 18.
         E.SetDiet(Diets.carnivore);
@@ -22374,8 +22374,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.earth_seeker;
         E.Level = 10;
-        E.Challenge = 198;
-        E.Difficulty = 5;
+        E.RewardXP = 198;
+        E.Challenge = 5;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -22423,8 +22423,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.earth_binder;
         E.Level = 20;
-        E.Challenge = 598;
-        E.Difficulty = 15;
+        E.RewardXP = 598;
+        E.Challenge = 15;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -22475,8 +22475,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.earth_maker;
         E.Level = 30;
-        E.Challenge = 1498;
-        E.Difficulty = 25;
+        E.RewardXP = 1498;
+        E.Challenge = 25;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -22530,8 +22530,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.frost_seeker;
         E.Level = 10;
-        E.Challenge = 196;
-        E.Difficulty = 5;
+        E.RewardXP = 196;
+        E.Challenge = 5;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -22578,8 +22578,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.frost_binder;
         E.Level = 20;
-        E.Challenge = 596;
-        E.Difficulty = 15;
+        E.RewardXP = 596;
+        E.Challenge = 15;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -22630,8 +22630,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.frost_maker;
         E.Level = 30;
-        E.Challenge = 1431;
-        E.Difficulty = 25;
+        E.RewardXP = 1431;
+        E.Challenge = 25;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -22685,8 +22685,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.flame_seeker;
         E.Level = 10;
-        E.Challenge = 173;
-        E.Difficulty = 5;
+        E.RewardXP = 173;
+        E.Challenge = 5;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -22733,8 +22733,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.flame_binder;
         E.Level = 20;
-        E.Challenge = 603;
-        E.Difficulty = 15;
+        E.RewardXP = 603;
+        E.Challenge = 15;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -22786,8 +22786,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.flame_maker;
         E.Level = 30;
-        E.Challenge = 1427;
-        E.Difficulty = 25;
+        E.RewardXP = 1427;
+        E.Challenge = 25;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -22840,8 +22840,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.shock_seeker;
         E.Level = 10;
-        E.Challenge = 173;
-        E.Difficulty = 5;
+        E.RewardXP = 173;
+        E.Challenge = 5;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -22889,8 +22889,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.shock_binder;
         E.Level = 20;
-        E.Challenge = 498;
-        E.Difficulty = 15;
+        E.RewardXP = 498;
+        E.Challenge = 15;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -22942,8 +22942,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.shock_maker;
         E.Level = 30;
-        E.Challenge = 1513;
-        E.Difficulty = 25;
+        E.RewardXP = 1513;
+        E.Challenge = 25;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -22997,8 +22997,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.water_seeker;
         E.Level = 10;
-        E.Challenge = 164;
-        E.Difficulty = 5;
+        E.RewardXP = 164;
+        E.Challenge = 5;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23046,8 +23046,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.water_binder;
         E.Level = 20;
-        E.Challenge = 518;
-        E.Difficulty = 15;
+        E.RewardXP = 518;
+        E.Challenge = 15;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23099,8 +23099,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.water_maker;
         E.Level = 30;
-        E.Challenge = 1459;
-        E.Difficulty = 25;
+        E.RewardXP = 1459;
+        E.Challenge = 25;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23155,8 +23155,8 @@ namespace Pathos
         E.Description = "The head of a monastic operation, wise in all manners except for his meditative decision to delve into the dungeon.";
         E.Glyph = Glyphs.abbot;
         E.Level = 23;
-        E.Challenge = 812;
-        E.Difficulty = 18;
+        E.RewardXP = 812;
+        E.Challenge = 18;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23210,8 +23210,8 @@ namespace Pathos
         E.Description = "A lowly-ranked religious assistant, devoted to the faith and its teachings.";
         E.Glyph = Glyphs.acolyte;
         E.Level = 4;
-        E.Challenge = 46;
-        E.Difficulty = 2;
+        E.RewardXP = 46;
+        E.Challenge = 2;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23256,8 +23256,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.apprentice;
         E.Level = 7;
-        E.Challenge = 96;
-        E.Difficulty = 4;
+        E.RewardXP = 96;
+        E.Challenge = 4;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23304,8 +23304,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.attendant;
         E.Level = 8;
-        E.Challenge = 110;
-        E.Difficulty = 5;
+        E.RewardXP = 110;
+        E.Challenge = 5;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23353,8 +23353,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.gypsy;
         E.Level = 19;
-        E.Challenge = 519;
-        E.Difficulty = 14;
+        E.RewardXP = 519;
+        E.Challenge = 14;
         E.Frequency = Frequency.Scarce;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23406,8 +23406,8 @@ namespace Pathos
         E.Description = "A trader of ill-repute, carrying criminally acquired stocks. Not a problem for you, unless they attempt a hostile acquisition of your holdings.";
         E.Glyph = Glyphs.black_marketeer;
         E.Level = 25;
-        E.Challenge = 741;
-        E.Difficulty = 21;
+        E.RewardXP = 741;
+        E.Challenge = 21;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23463,8 +23463,8 @@ namespace Pathos
         E.Description = "The bane of ghouls and ghasts, vampire hunter extraordinaire - or so he would call himself. Always comes prepared with the standard assortment of silver and stakes to fulfil his lifelong purpose.";
         E.Glyph = Glyphs.undead_slayer;
         E.Level = 30;
-        E.Challenge = 1368;
-        E.Difficulty = 29;
+        E.RewardXP = 1368;
+        E.Challenge = 29;
         E.Frequency = Frequency.Elusive;
         E.IsMercenary = true;
         E.IsGuardian = true;
@@ -23516,8 +23516,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.yeoman;
         E.Level = 9;
-        E.Challenge = 156;
-        E.Difficulty = 5;
+        E.RewardXP = 156;
+        E.Challenge = 5;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23563,8 +23563,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.yeoman_warder;
         E.Level = 16;
-        E.Challenge = 151;
-        E.Difficulty = 11;
+        E.RewardXP = 151;
+        E.Challenge = 11;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23611,8 +23611,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.chief_yeoman_warder;
         E.Level = 28;
-        E.Challenge = 1168;
-        E.Difficulty = 23;
+        E.RewardXP = 1168;
+        E.Challenge = 23;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23659,8 +23659,8 @@ namespace Pathos
         E.Description = "The leader of a warrior clan somewhere out on the surface, carrying out the vengeful will of their ancestors. Their mountainous physique makes short work of anyone foolish enough to cross them.";
         E.Glyph = Glyphs.chieftain;
         E.Level = 29;
-        E.Challenge = 1031;
-        E.Difficulty = 24;
+        E.RewardXP = 1031;
+        E.Challenge = 24;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23708,8 +23708,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.embalmer;
         E.Level = 15;
-        E.Challenge = 296;
-        E.Difficulty = 10;
+        E.RewardXP = 296;
+        E.Challenge = 10;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23757,8 +23757,8 @@ namespace Pathos
         E.Description = "A stoic specialist, dedicated to the thankless task of keeping the insect population in check. Armed with a fly swatter, he takes his duties very seriously.";
         E.Glyph = Glyphs.exterminator;
         E.Level = 18;
-        E.Challenge = 550;
-        E.Difficulty = 13;
+        E.RewardXP = 550;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23807,8 +23807,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.fiend;
         E.Level = 25;
-        E.Challenge = 871;
-        E.Difficulty = 20;
+        E.RewardXP = 871;
+        E.Challenge = 20;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23856,8 +23856,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.guide;
         E.Level = 3;
-        E.Challenge = 35;
-        E.Difficulty = 1;
+        E.RewardXP = 35;
+        E.Challenge = 1;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23903,8 +23903,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.high_priest;
         E.Level = 30;
-        E.Challenge = 1274;
-        E.Difficulty = 25;
+        E.RewardXP = 1274;
+        E.Challenge = 25;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -23959,8 +23959,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.tracker;
         E.Level = 24;
-        E.Challenge = 746;
-        E.Difficulty = 19;
+        E.RewardXP = 746;
+        E.Challenge = 19;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -24011,8 +24011,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.intern;
         E.Level = 12;
-        E.Challenge = 201;
-        E.Difficulty = 7;
+        E.RewardXP = 201;
+        E.Challenge = 7;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -24059,8 +24059,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.mugger;
         E.Level = 13;
-        E.Challenge = 230;
-        E.Difficulty = 8;
+        E.RewardXP = 230;
+        E.Challenge = 8;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -24108,8 +24108,8 @@ namespace Pathos
         E.Description = "An ugly, dimwitted, bestial sort of hominid, possessing remarkable strength.";
         E.Glyph = Glyphs.neanderthal;
         E.Level = 17;
-        E.Challenge = 421;
-        E.Difficulty = 12;
+        E.RewardXP = 421;
+        E.Challenge = 12;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -24156,8 +24156,8 @@ namespace Pathos
         E.Description = "A sorcerer who has sworn an oath of darkness to master death, and in doing so has cursed their soul.";
         E.Glyph = Glyphs.occultist;
         E.Level = 30;
-        E.Challenge = 1376;
-        E.Difficulty = 28;
+        E.RewardXP = 1376;
+        E.Challenge = 28;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -24211,8 +24211,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.shinobi;
         E.Level = 30;
-        E.Challenge = 1236;
-        E.Difficulty = 27;
+        E.RewardXP = 1236;
+        E.Challenge = 27;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -24262,8 +24262,8 @@ namespace Pathos
         E.Description = "A young knight-in-training, squire to some dead fool deep down in the dungeons, no doubt.";
         E.Glyph = Glyphs.page;
         E.Level = 6;
-        E.Challenge = 76;
-        E.Difficulty = 3;
+        E.RewardXP = 76;
+        E.Challenge = 3;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -24313,8 +24313,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.roshi;
         E.Level = 21;
-        E.Challenge = 586;
-        E.Difficulty = 16;
+        E.RewardXP = 586;
+        E.Challenge = 16;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -24362,8 +24362,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.shifter;
         E.Level = 21;
-        E.Challenge = 583;
-        E.Difficulty = 16;
+        E.RewardXP = 583;
+        E.Challenge = 16;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -24410,8 +24410,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.student;
         E.Level = 10;
-        E.Challenge = 191;
-        E.Difficulty = 6;
+        E.RewardXP = 191;
+        E.Challenge = 6;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -24461,8 +24461,8 @@ namespace Pathos
         E.Description = "A violent outlaw, only motivated by the contents of your coin purse.";
         E.Glyph = Glyphs.thug;
         E.Level = 22;
-        E.Challenge = 676;
-        E.Difficulty = 17;
+        E.RewardXP = 676;
+        E.Challenge = 17;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -24510,8 +24510,8 @@ namespace Pathos
         E.Description = "An expert sorcerer whose focus is the manipulation of physical reality.";
         E.Glyph = Glyphs.transmuter;
         E.Level = 30;
-        E.Challenge = 1475;
-        E.Difficulty = 26;
+        E.RewardXP = 1475;
+        E.Challenge = 26;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -24576,8 +24576,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.warrior;
         E.Level = 27;
-        E.Challenge = 976;
-        E.Difficulty = 22;
+        E.RewardXP = 976;
+        E.Challenge = 22;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -24626,8 +24626,8 @@ namespace Pathos
         E.Description = "An especially squat, bold and swaggering halfling.";
         E.Glyph = Glyphs.proudfoot;
         E.Level = 14;
-        E.Challenge = 237;
-        E.Difficulty = 9;
+        E.RewardXP = 237;
+        E.Challenge = 9;
         E.Frequency = Frequency.Elusive;
         E.IsGuardian = true;
         E.IsMercenary = true;
@@ -24679,8 +24679,8 @@ namespace Pathos
         E.Glyph = Glyphs.bad_egg;
         E.Sonic = Sonics.slime;
         E.Level = 4;
-        E.Challenge = 17;
-        E.Difficulty = 5;
+        E.RewardXP = 17;
+        E.Challenge = 5;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -24723,8 +24723,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_mimic;
         E.Sonic = Sonics.slime;
         E.Level = 13;
-        E.Challenge = 207;
-        E.Difficulty = 15;
+        E.RewardXP = 207;
+        E.Challenge = 15;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.carnivore);
@@ -24774,8 +24774,8 @@ namespace Pathos
         E.Glyph = Glyphs.killer_food_ration;
         E.Sonic = Sonics.slime;
         E.Level = 25;
-        E.Challenge = 720;
-        E.Difficulty = 25;
+        E.RewardXP = 720;
+        E.Challenge = 25;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -24818,8 +24818,8 @@ namespace Pathos
         E.Glyph = Glyphs.killer_iron_ration;
         E.Sonic = Sonics.slime;
         E.Level = 20;
-        E.Challenge = 542;
-        E.Difficulty = 20;
+        E.RewardXP = 542;
+        E.Challenge = 20;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // +1 from dex.
         E.SetDiet(Diets.carnivore);
@@ -24862,8 +24862,8 @@ namespace Pathos
         E.Glyph = Glyphs.killer_tripe_ration;
         E.Sonic = Sonics.slime;
         E.Level = 15;
-        E.Challenge = 312;
-        E.Difficulty = 15;
+        E.RewardXP = 312;
+        E.Challenge = 15;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +0 from dex.
         E.SetDiet(Diets.carnivore);
@@ -24906,8 +24906,8 @@ namespace Pathos
         E.Glyph = Glyphs.large_mimic;
         E.Sonic = Sonics.slime;
         E.Level = 10;
-        E.Challenge = 94;
-        E.Difficulty = 11;
+        E.RewardXP = 94;
+        E.Challenge = 11;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -24953,8 +24953,8 @@ namespace Pathos
         E.Glyph = Glyphs.pile_of_killer_coins;
         E.Sonic = Sonics.coins;
         E.Level = 6;
-        E.Challenge = 37;
-        E.Difficulty = 7;
+        E.RewardXP = 37;
+        E.Challenge = 7;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +2 from dex=13.
         E.SetDiet(Diets.carnivore);
@@ -24997,8 +24997,8 @@ namespace Pathos
         E.Glyph = Glyphs.large_pile_of_killer_coins;
         E.Sonic = Sonics.coins;
         E.Level = 15;
-        E.Challenge = 232;
-        E.Difficulty = 16;
+        E.RewardXP = 232;
+        E.Challenge = 16;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +3 from dex=21.
         E.SetDiet(Diets.carnivore);
@@ -25041,8 +25041,8 @@ namespace Pathos
         E.Glyph = Glyphs.huge_pile_of_killer_coins;
         E.Sonic = Sonics.coins;
         E.Level = 28;
-        E.Challenge = 883;
-        E.Difficulty = 32;
+        E.RewardXP = 883;
+        E.Challenge = 32;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 26, P: +0, S: +0, B: +0); // +2 from dex=28.
         E.SetDiet(Diets.carnivore);
@@ -25085,8 +25085,8 @@ namespace Pathos
         E.Glyph = Glyphs.small_mimic;
         E.Sonic = Sonics.slime;
         E.Level = 6;
-        E.Challenge = 46;
-        E.Difficulty = 7;
+        E.RewardXP = 46;
+        E.Challenge = 7;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -25134,8 +25134,8 @@ namespace Pathos
         E.Glyph = Glyphs.dwarf_mummy;
         E.Sonic = Sonics.moan;
         E.Level = 13;
-        E.Challenge = 326;
-        E.Difficulty = 14;
+        E.RewardXP = 326;
+        E.Challenge = 14;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.inediate);
@@ -25182,8 +25182,8 @@ namespace Pathos
         E.Glyph = Glyphs.elf_mummy;
         E.Sonic = Sonics.moan;
         E.Level = 19;
-        E.Challenge = 437;
-        E.Difficulty = 20;
+        E.RewardXP = 437;
+        E.Challenge = 20;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.inediate);
@@ -25230,8 +25230,8 @@ namespace Pathos
         E.Glyph = Glyphs.ettin_mummy;
         E.Sonic = Sonics.moan;
         E.Level = 26;
-        E.Challenge = 953;
-        E.Difficulty = 28;
+        E.RewardXP = 953;
+        E.Challenge = 28;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 22, P: +0, S: +0, B: +0); // -1 from dex = 21.
         E.SetDiet(Diets.inediate);
@@ -25282,8 +25282,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_mummy;
         E.Sonic = Sonics.moan;
         E.Level = 26;
-        E.Challenge = 968;
-        E.Difficulty = 28;
+        E.RewardXP = 968;
+        E.Challenge = 28;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0); // -2 from dex = 22.
         E.SetDiet(Diets.inediate);
@@ -25334,8 +25334,8 @@ namespace Pathos
         E.Glyph = Glyphs.gnome_mummy;
         E.Sonic = Sonics.moan;
         E.Level = 4;
-        E.Challenge = 21;
-        E.Difficulty = 6;
+        E.RewardXP = 21;
+        E.Challenge = 6;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.inediate);
@@ -25382,8 +25382,8 @@ namespace Pathos
         E.Glyph = Glyphs.human_mummy;
         E.Sonic = Sonics.moan;
         E.Level = 21;
-        E.Challenge = 637;
-        E.Difficulty = 22;
+        E.RewardXP = 637;
+        E.Challenge = 22;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.inediate);
@@ -25434,8 +25434,8 @@ namespace Pathos
         E.Glyph = Glyphs.kobold_mummy;
         E.Sonic = Sonics.moan;
         E.Level = 3;
-        E.Challenge = 10;
-        E.Difficulty = 4;
+        E.RewardXP = 10;
+        E.Challenge = 4;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.inediate);
@@ -25482,8 +25482,8 @@ namespace Pathos
         E.Glyph = Glyphs.orc_mummy;
         E.Sonic = Sonics.moan;
         E.Level = 16;
-        E.Challenge = 386;
-        E.Difficulty = 18;
+        E.RewardXP = 386;
+        E.Challenge = 18;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // -1 from dex = 19.
         E.SetDiet(Diets.inediate);
@@ -25531,8 +25531,8 @@ namespace Pathos
         E.Glyph = Glyphs.troll_mummy;
         E.Sonic = Sonics.moan;
         E.Level = 29;
-        E.Challenge = 1135;
-        E.Difficulty = 31;
+        E.RewardXP = 1135;
+        E.Challenge = 31;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 25, P: +0, S: +0, B: +0); // -2 from dex = 23.
         E.SetDiet(Diets.inediate);
@@ -25585,8 +25585,8 @@ namespace Pathos
         E.Glyph = Glyphs.mellified_man;
         E.Sonic = Sonics.moan;
         E.Level = 27;
-        E.Challenge = 637;
-        E.Difficulty = 30;
+        E.RewardXP = 637;
+        E.Challenge = 30;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 30, P: +2, S: -2, B: +2);
         E.SetDiet(Diets.inediate);
@@ -25651,8 +25651,8 @@ namespace Pathos
         E.Glyph = Glyphs.black_naga;
         E.Sonic = Sonics.hiss;
         E.Level = 16;
-        E.Challenge = 452;
-        E.Difficulty = 18;
+        E.RewardXP = 452;
+        E.Challenge = 18;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex = 20.
         E.SetDiet(Diets.carnivore);
@@ -25702,8 +25702,8 @@ namespace Pathos
         E.Glyph = Glyphs.black_naga_hatchling;
         E.Sonic = Sonics.hiss;
         E.Level = 6;
-        E.Challenge = 72;
-        E.Difficulty = 8;
+        E.RewardXP = 72;
+        E.Challenge = 8;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // +1 from dex = 15.
         E.SetDiet(Diets.carnivore);
@@ -25747,8 +25747,8 @@ namespace Pathos
         E.Glyph = Glyphs.golden_naga;
         E.Sonic = Sonics.hiss;
         E.Level = 18;
-        E.Challenge = 572;
-        E.Difficulty = 20;
+        E.RewardXP = 572;
+        E.Challenge = 20;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +3 from dex = 20.
         E.SetDiet(Diets.carnivore);
@@ -25792,8 +25792,8 @@ namespace Pathos
         E.Glyph = Glyphs.golden_naga_hatchling;
         E.Sonic = Sonics.hiss;
         E.Level = 7;
-        E.Challenge = 75;
-        E.Difficulty = 9;
+        E.RewardXP = 75;
+        E.Challenge = 9;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // +1 from dex = 15.
         E.SetDiet(Diets.carnivore);
@@ -25836,8 +25836,8 @@ namespace Pathos
         E.Glyph = Glyphs.guardian_naga;
         E.Sonic = Sonics.hiss;
         E.Level = 22;
-        E.Challenge = 747;
-        E.Difficulty = 24;
+        E.RewardXP = 747;
+        E.Challenge = 24;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +4 from dex = 25.
         E.SetDiet(Diets.carnivore);
@@ -25894,8 +25894,8 @@ namespace Pathos
         E.Glyph = Glyphs.guardian_naga_hatchling;
         E.Sonic = Sonics.hiss;
         E.Level = 8;
-        E.Challenge = 82;
-        E.Difficulty = 10;
+        E.RewardXP = 82;
+        E.Challenge = 10;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +2 from dex = 15.
         E.SetDiet(Diets.carnivore);
@@ -25938,8 +25938,8 @@ namespace Pathos
         E.Glyph = Glyphs.red_naga;
         E.Sonic = Sonics.hiss;
         E.Level = 14;
-        E.Challenge = 272;
-        E.Difficulty = 15;
+        E.RewardXP = 272;
+        E.Challenge = 15;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +3 from dex = 18.
         E.SetDiet(Diets.carnivore);
@@ -25991,8 +25991,8 @@ namespace Pathos
         E.Glyph = Glyphs.red_naga_hatchling;
         E.Sonic = Sonics.hiss;
         E.Level = 5;
-        E.Challenge = 45;
-        E.Difficulty = 6;
+        E.RewardXP = 45;
+        E.Challenge = 6;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // +1 from dex = 13.
         E.SetDiet(Diets.carnivore);
@@ -26041,8 +26041,8 @@ namespace Pathos
         E.Glyph = Glyphs.Aphrodite;
         E.Sonic = Sonics.sigh;
         E.Level = 20;
-        E.Challenge = 968;
-        E.Difficulty = 23;
+        E.RewardXP = 968;
+        E.Challenge = 23;
         E.Frequency = Frequency.None;
         E.IsGuardian = true;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +4 from dex.
@@ -26090,8 +26090,8 @@ namespace Pathos
         E.Glyph = Glyphs.brownie;
         E.Sonic = Sonics.giggle;
         E.Level = 8;
-        E.Challenge = 94;
-        E.Difficulty = 11;
+        E.RewardXP = 94;
+        E.Challenge = 11;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.herbivore);
@@ -26141,8 +26141,8 @@ namespace Pathos
         E.Glyph = Glyphs.pixie;
         E.Sonic = Sonics.giggle;
         E.Level = 3;
-        E.Challenge = 76;
-        E.Difficulty = 11;
+        E.RewardXP = 76;
+        E.Challenge = 11;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.herbivore);
@@ -26189,8 +26189,8 @@ namespace Pathos
         E.Glyph = Glyphs.quickling;
         E.Sonic = Sonics.giggle;
         E.Level = 5;
-        E.Challenge = 48;
-        E.Difficulty = 7;
+        E.RewardXP = 48;
+        E.Challenge = 7;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 6, P: +0, S: +0, B: +0); // +4 from dex.
         E.SetDiet(Diets.herbivore);
@@ -26238,8 +26238,8 @@ namespace Pathos
         E.Glyph = Glyphs.mountain_nymph;
         E.Sonic = Sonics.sigh;
         E.Level = 13;
-        E.Challenge = 220;
-        E.Difficulty = 15;
+        E.RewardXP = 220;
+        E.Challenge = 15;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +4 from dex.
         E.SetDiet(Diets.herbivore);
@@ -26291,8 +26291,8 @@ namespace Pathos
         E.Glyph = Glyphs.fire_nymph;
         E.Sonic = Sonics.sigh;
         E.Level = 18;
-        E.Challenge = 420;
-        E.Difficulty = 20;
+        E.RewardXP = 420;
+        E.Challenge = 20;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +5 from dex.
         E.SetDiet(Diets.herbivore);
@@ -26346,8 +26346,8 @@ namespace Pathos
         E.Glyph = Glyphs.water_nymph;
         E.Sonic = Sonics.sigh;
         E.Level = 3;
-        E.Challenge = 16;
-        E.Difficulty = 5;
+        E.RewardXP = 16;
+        E.Challenge = 5;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0); // +1 from dex.
         E.SetTerrain(Materials.water, Materials.air);
@@ -26396,8 +26396,8 @@ namespace Pathos
         E.Glyph = Glyphs.wood_nymph;
         E.Sonic = Sonics.sigh;
         E.Level = 8;
-        E.Challenge = 79;
-        E.Difficulty = 10;
+        E.RewardXP = 79;
+        E.Challenge = 10;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +1 from dex.
         E.SetDiet(Diets.herbivore);
@@ -26447,8 +26447,8 @@ namespace Pathos
         E.Glyph = Glyphs.ogre;
         E.Sonic = Sonics.grunt;
         E.Level = 13;
-        E.Challenge = 284;
-        E.Difficulty = 16;
+        E.RewardXP = 284;
+        E.Challenge = 16;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // -1 from dex = 17.
         E.SetDiet(Diets.carnivore);
@@ -26492,8 +26492,8 @@ namespace Pathos
         E.Glyph = Glyphs.ogre_king;
         E.Sonic = Sonics.grunt;
         E.Level = 26;
-        E.Challenge = 914;
-        E.Difficulty = 28;
+        E.RewardXP = 914;
+        E.Challenge = 28;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 26, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.carnivore);
@@ -26543,8 +26543,8 @@ namespace Pathos
         E.Glyph = Glyphs.ogre_lord;
         E.Sonic = Sonics.grunt;
         E.Level = 20;
-        E.Challenge = 614;
-        E.Difficulty = 22;
+        E.RewardXP = 614;
+        E.Challenge = 22;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.carnivore);
@@ -26588,8 +26588,8 @@ namespace Pathos
         E.Glyph = Glyphs.ogre_mage;
         E.Sonic = Sonics.grunt;
         E.Level = 16;
-        E.Challenge = 437;
-        E.Difficulty = 19;
+        E.RewardXP = 437;
+        E.Challenge = 19;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // -2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -26636,8 +26636,8 @@ namespace Pathos
         E.Glyph = Glyphs.shadow_ogre;
         E.Sonic = Sonics.grunt;
         E.Level = 19;
-        E.Challenge = 610;
-        E.Difficulty = 21;
+        E.RewardXP = 610;
+        E.Challenge = 21;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 23, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.carnivore);
@@ -26689,8 +26689,8 @@ namespace Pathos
         E.Glyph = Glyphs.goblin;
         E.Sonic = Sonics.cackle;
         E.Level = 0;
-        E.Challenge = 4;
-        E.Difficulty = 1;
+        E.RewardXP = 4;
+        E.Challenge = 1;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.omnivore);
@@ -26734,8 +26734,8 @@ namespace Pathos
         E.Glyph = Glyphs.goblin_king;
         E.Sonic = Sonics.cackle;
         E.Level = 14;
-        E.Challenge = 389;
-        E.Difficulty = 16;
+        E.RewardXP = 389;
+        E.Challenge = 16;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -26787,8 +26787,8 @@ namespace Pathos
         E.Glyph = Glyphs.great_orc;
         E.Sonic = Sonics.grunt;
         E.Level = 15;
-        E.Challenge = 678;
-        E.Difficulty = 17;
+        E.RewardXP = 678;
+        E.Challenge = 17;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.omnivore);
@@ -26831,8 +26831,8 @@ namespace Pathos
         E.Glyph = Glyphs.hobgoblin;
         E.Sonic = Sonics.grunt;
         E.Level = 1;
-        E.Challenge = 7;
-        E.Difficulty = 3;
+        E.RewardXP = 7;
+        E.Challenge = 3;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0); // +1 from dex = 11.
         E.SetDiet(Diets.omnivore);
@@ -26875,8 +26875,8 @@ namespace Pathos
         E.Glyph = Glyphs.hill_orc;
         E.Sonic = Sonics.grunt;
         E.Level = 5;
-        E.Challenge = 97;
-        E.Difficulty = 7;
+        E.RewardXP = 97;
+        E.Challenge = 7;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -26919,8 +26919,8 @@ namespace Pathos
         E.Glyph = Glyphs.orc_berserker;
         E.Sonic = Sonics.grunt;
         E.Level = 17;
-        E.Challenge = 734;
-        E.Difficulty = 18;
+        E.RewardXP = 734;
+        E.Challenge = 18;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.omnivore);
@@ -26967,8 +26967,8 @@ namespace Pathos
         E.Glyph = Glyphs.orc_captain;
         E.Sonic = Sonics.grunt;
         E.Level = 15;
-        E.Challenge = 819;
-        E.Difficulty = 20;
+        E.RewardXP = 819;
+        E.Challenge = 20;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 9, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.omnivore);
@@ -27018,8 +27018,8 @@ namespace Pathos
         E.Glyph = Glyphs.orc_grunt;
         E.Sonic = Sonics.grunt;
         E.Level = 3;
-        E.Challenge = 15;
-        E.Difficulty = 5;
+        E.RewardXP = 15;
+        E.Challenge = 5;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 9, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.omnivore);
@@ -27066,8 +27066,8 @@ namespace Pathos
         E.Glyph = Glyphs.orc_king;
         E.Sonic = Sonics.grunt;
         E.Level = 21;
-        E.Challenge = 626;
-        E.Difficulty = 22;
+        E.RewardXP = 626;
+        E.Challenge = 22;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.omnivore);
@@ -27123,8 +27123,8 @@ namespace Pathos
         E.Glyph = Glyphs.orc_shaman;
         E.Sonic = Sonics.grunt;
         E.Level = 3;
-        E.Challenge = 23;
-        E.Difficulty = 5;
+        E.RewardXP = 23;
+        E.Challenge = 5;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.omnivore);
@@ -27172,8 +27172,8 @@ namespace Pathos
         E.Glyph = Glyphs.orc_warrior;
         E.Sonic = Sonics.grunt;
         E.Level = 12;
-        E.Challenge = 214;
-        E.Difficulty = 14;
+        E.RewardXP = 214;
+        E.Challenge = 14;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.omnivore);
@@ -27225,8 +27225,8 @@ namespace Pathos
         E.Glyph = Glyphs.snow_orc;
         E.Sonic = Sonics.grunt;
         E.Level = 11;
-        E.Challenge = 183;
-        E.Difficulty = 13;
+        E.RewardXP = 183;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.omnivore);
@@ -27273,8 +27273,8 @@ namespace Pathos
         E.Glyph = Glyphs.war_orc;
         E.Sonic = Sonics.grunt;
         E.Level = 16;
-        E.Challenge = 626;
-        E.Difficulty = 18;
+        E.RewardXP = 626;
+        E.Challenge = 18;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.omnivore);
@@ -27327,8 +27327,8 @@ namespace Pathos
         E.Glyph = Glyphs.black_pudding;
         E.Sonic = Sonics.burble;
         E.Level = 20;
-        E.Challenge = 674;
-        E.Difficulty = 23;
+        E.RewardXP = 674;
+        E.Challenge = 23;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewPuddingDefence(22); // -3 from dex = 19.
         E.SetDiet(Diets.omnivore);
@@ -27391,8 +27391,8 @@ namespace Pathos
         E.Glyph = Glyphs.brown_pudding;
         E.Sonic = Sonics.burble;
         E.Level = 6;
-        E.Challenge = 45;
-        E.Difficulty = 7;
+        E.RewardXP = 45;
+        E.Challenge = 7;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewPuddingDefence(15); // -3 from dex = 12.
         E.SetDiet(Diets.fabrivore);
@@ -27449,8 +27449,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_shoggoth;
         E.Sonic = Sonics.burble;
         E.Level = 36;
-        E.Challenge = 1935;
-        E.Difficulty = 38;
+        E.RewardXP = 1935;
+        E.Challenge = 38;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewPuddingDefence(33); // -3
         E.SetDiet(Diets.metalivore);
@@ -27522,8 +27522,8 @@ namespace Pathos
         E.Glyph = Glyphs.grey_ooze;
         E.Sonic = Sonics.burble;
         E.Level = 3;
-        E.Challenge = 13;
-        E.Difficulty = 4;
+        E.RewardXP = 13;
+        E.Challenge = 4;
         E.Frequency = Frequency.Occasional;
         E.Defence = NewPuddingDefence(15); // -3 from dex = 12.
         E.SetDiet(Diets.metalivore);
@@ -27575,8 +27575,8 @@ namespace Pathos
         E.Glyph = Glyphs.green_slime;
         E.Sonic = Sonics.burble;
         E.Level = 7;
-        E.Challenge = 160;
-        E.Difficulty = 9;
+        E.RewardXP = 160;
+        E.Challenge = 9;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewPuddingDefence(17); // -3
         E.SetDiet(Diets.omnivore);
@@ -27632,8 +27632,8 @@ namespace Pathos
         E.Glyph = Glyphs.mouldy_pudding;
         E.Sonic = Sonics.burble;
         E.Level = 12;
-        E.Challenge = 176;
-        E.Difficulty = 13;
+        E.RewardXP = 176;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewPuddingDefence(17); // -3 from dex = 14.
         E.SetDiet(Diets.fabrivore);
@@ -27687,8 +27687,8 @@ namespace Pathos
         E.Glyph = Glyphs.shoggoth;
         E.Sonic = Sonics.burble;
         E.Level = 26;
-        E.Challenge = 1242;
-        E.Difficulty = 31;
+        E.RewardXP = 1242;
+        E.Challenge = 31;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewPuddingDefence(28); // -3 from dex.
         E.SetDiet(Diets.metalivore);
@@ -27755,8 +27755,8 @@ namespace Pathos
         E.Glyph = Glyphs.baluchitherium;
         E.Sonic = Sonics.snarl;
         E.Level = 28;
-        E.Challenge = 977;
-        E.Difficulty = 29;
+        E.RewardXP = 977;
+        E.Challenge = 29;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +1 from dex = 21.
         E.SetDiet(Diets.herbivore);
@@ -27799,8 +27799,8 @@ namespace Pathos
         E.Glyph = Glyphs.catoblepas;
         E.Sonic = Sonics.snarl;
         E.Level = 10;
-        E.Challenge = 198;
-        E.Difficulty = 12;
+        E.RewardXP = 198;
+        E.Challenge = 12;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.herbivore);
@@ -27850,8 +27850,8 @@ namespace Pathos
         E.Glyph = Glyphs.cave_bear;
         E.Sonic = Sonics.growl;
         E.Level = 9;
-        E.Challenge = 134;
-        E.Difficulty = 11;
+        E.RewardXP = 134;
+        E.Challenge = 11;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -27896,8 +27896,8 @@ namespace Pathos
         E.Glyph = Glyphs.bull;
         E.Sonic = Sonics.moo;
         E.Level = 23;
-        E.Challenge = 754;
-        E.Difficulty = 24;
+        E.RewardXP = 754;
+        E.Challenge = 24;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.herbivore);
@@ -27945,8 +27945,8 @@ namespace Pathos
         E.Glyph = Glyphs.cow;
         E.Sonic = Sonics.moo;
         E.Level = 7;
-        E.Challenge = 50;
-        E.Difficulty = 8;
+        E.RewardXP = 50;
+        E.Challenge = 8;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.herbivore);
@@ -27989,8 +27989,8 @@ namespace Pathos
         E.Glyph = Glyphs.elephant;
         E.Sonic = Sonics.trumpet;
         E.Level = 35;
-        E.Challenge = 1245;
-        E.Difficulty = 37;
+        E.RewardXP = 1245;
+        E.Challenge = 37;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // -1 from dex = 17.
         E.SetDiet(Diets.herbivore);
@@ -28040,8 +28040,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.giant_badger;
         E.Level = 2;
-        E.Challenge = 5;
-        E.Difficulty = 4;
+        E.RewardXP = 5;
+        E.Challenge = 4;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.omnivore);
@@ -28085,8 +28085,8 @@ namespace Pathos
         E.Glyph = Glyphs.goat;
         E.Sonic = Sonics.bleat;
         E.Level = 4;
-        E.Challenge = 17;
-        E.Difficulty = 6;
+        E.RewardXP = 17;
+        E.Challenge = 6;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.herbivore);
@@ -28132,8 +28132,8 @@ namespace Pathos
         E.Glyph = Glyphs.juggernaut;
         E.Sonic = Sonics.snarl;
         E.Level = 33;
-        E.Challenge = 1181;
-        E.Difficulty = 34;
+        E.RewardXP = 1181;
+        E.Challenge = 34;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.herbivore);
@@ -28179,8 +28179,8 @@ namespace Pathos
         E.Glyph = Glyphs.lamb;
         E.Sonic = Sonics.bleat;
         E.Level = 1;
+        E.RewardXP = 2;
         E.Challenge = 2;
-        E.Difficulty = 2;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.herbivore);
@@ -28223,8 +28223,8 @@ namespace Pathos
         E.Glyph = Glyphs.leocrotta;
         E.Sonic = Sonics.snarl;
         E.Level = 13;
-        E.Challenge = 205;
-        E.Difficulty = 15;
+        E.RewardXP = 205;
+        E.Challenge = 15;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +2 from dex = 19.
         E.SetDiet(Diets.carnivore);
@@ -28268,8 +28268,8 @@ namespace Pathos
         E.Glyph = Glyphs.mangler;
         E.Sonic = Sonics.snarl;
         E.Level = 18;
-        E.Challenge = 423;
-        E.Difficulty = 20;
+        E.RewardXP = 423;
+        E.Challenge = 20;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.carnivore);
@@ -28313,8 +28313,8 @@ namespace Pathos
         E.Glyph = Glyphs.mastodon;
         E.Sonic = Sonics.trumpet;
         E.Level = 29;
-        E.Challenge = 991;
-        E.Difficulty = 31;
+        E.RewardXP = 991;
+        E.Challenge = 31;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -1
         E.SetDiet(Diets.herbivore);
@@ -28365,8 +28365,8 @@ namespace Pathos
         E.Glyph = Glyphs.mumak;
         E.Sonic = Sonics.snarl;
         E.Level = 7;
-        E.Challenge = 138;
-        E.Difficulty = 10;
+        E.RewardXP = 138;
+        E.Challenge = 10;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // -1 from dex = 20.
         E.SetDiet(Diets.herbivore);
@@ -28413,8 +28413,8 @@ namespace Pathos
         E.Glyph = Glyphs.rothe;
         E.Sonic = Sonics.snarl;
         E.Level = 2;
-        E.Challenge = 5;
-        E.Difficulty = 4;
+        E.RewardXP = 5;
+        E.Challenge = 4;
         E.Frequency = Frequency.Typical;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -28458,8 +28458,8 @@ namespace Pathos
         E.Glyph = Glyphs.scramper;
         E.Sonic = Sonics.squeal;
         E.Level = 3;
-        E.Challenge = 16;
-        E.Difficulty = 6;
+        E.RewardXP = 16;
+        E.Challenge = 6;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.carnivore);
@@ -28508,8 +28508,8 @@ namespace Pathos
         E.Glyph = Glyphs.pig;
         E.Sonic = Sonics.oink;
         E.Level = 5;
-        E.Challenge = 10;
-        E.Difficulty = 6;
+        E.RewardXP = 10;
+        E.Challenge = 6;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.omnivore);
@@ -28551,8 +28551,8 @@ namespace Pathos
         E.Glyph = Glyphs.sheep;
         E.Sonic = Sonics.baa;
         E.Level = 3;
-        E.Challenge = 10;
-        E.Difficulty = 5;
+        E.RewardXP = 10;
+        E.Challenge = 5;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.herbivore);
@@ -28595,8 +28595,8 @@ namespace Pathos
         E.Glyph = Glyphs.squealer;
         E.Sonic = Sonics.squeal;
         E.Level = 6;
-        E.Challenge = 74;
-        E.Difficulty = 9;
+        E.RewardXP = 74;
+        E.Challenge = 9;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.carnivore);
@@ -28652,8 +28652,8 @@ namespace Pathos
         E.Glyph = Glyphs.titanothere;
         E.Sonic = Sonics.snarl;
         E.Level = 26;
-        E.Challenge = 935;
-        E.Difficulty = 27;
+        E.RewardXP = 935;
+        E.Challenge = 27;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // -1
         E.SetDiet(Diets.herbivore);
@@ -28696,8 +28696,8 @@ namespace Pathos
         E.Glyph = Glyphs.wumpus;
         E.Sonic = Sonics.snarl;
         E.Level = 16;
-        E.Challenge = 370;
-        E.Difficulty = 18;
+        E.RewardXP = 370;
+        E.Challenge = 18;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -28741,8 +28741,8 @@ namespace Pathos
         E.Glyph = Glyphs.black_rat;
         E.Sonic = Sonics.squeak;
         E.Level = 2;
-        E.Challenge = 8;
-        E.Difficulty = 3;
+        E.RewardXP = 8;
+        E.Challenge = 3;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.omnivore);
@@ -28785,8 +28785,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_rat;
         E.Sonic = Sonics.squeak;
         E.Level = 1;
+        E.RewardXP = 2;
         E.Challenge = 2;
-        E.Difficulty = 2;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.omnivore);
@@ -28828,8 +28828,8 @@ namespace Pathos
         E.Glyph = Glyphs.hellrat;
         E.Sonic = Sonics.squeak;
         E.Level = 5;
-        E.Challenge = 39;
-        E.Difficulty = 7;
+        E.RewardXP = 39;
+        E.Challenge = 7;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.carnivore);
@@ -28872,8 +28872,8 @@ namespace Pathos
         E.Glyph = Glyphs.pack_rat;
         E.Sonic = Sonics.squeak;
         E.Level = 4;
-        E.Challenge = 20;
-        E.Difficulty = 3;
+        E.RewardXP = 20;
+        E.Challenge = 3;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.omnivore);
@@ -28920,8 +28920,8 @@ namespace Pathos
         E.Glyph = Glyphs.rabbit;
         E.Sonic = Sonics.squeak;
         E.Level = 0;
-        E.Challenge = 4;
-        E.Difficulty = 1;
+        E.RewardXP = 4;
+        E.Challenge = 1;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.herbivore);
@@ -28963,8 +28963,8 @@ namespace Pathos
         E.Glyph = Glyphs.rabid_rabbit;
         E.Sonic = Sonics.squeak;
         E.Level = 2;
-        E.Challenge = 7;
-        E.Difficulty = 2;
+        E.RewardXP = 7;
+        E.Challenge = 2;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -29010,8 +29010,8 @@ namespace Pathos
         E.Glyph = Glyphs.rabid_rat;
         E.Sonic = Sonics.squeak;
         E.Level = 3;
-        E.Challenge = 12;
-        E.Difficulty = 3;
+        E.RewardXP = 12;
+        E.Challenge = 3;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -29058,8 +29058,8 @@ namespace Pathos
         E.Glyph = Glyphs.rat_king;
         E.Sonic = Sonics.squeak;
         E.Level = 6;
-        E.Challenge = 287;
-        E.Difficulty = 8;
+        E.RewardXP = 287;
+        E.Challenge = 8;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.omnivore);
@@ -29111,8 +29111,8 @@ namespace Pathos
         E.Glyph = Glyphs.rock_mole;
         E.Sonic = Sonics.squeak;
         E.Level = 3;
-        E.Challenge = 17;
-        E.Difficulty = 4;
+        E.RewardXP = 17;
+        E.Challenge = 4;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.lithivore);
@@ -29155,8 +29155,8 @@ namespace Pathos
         E.Glyph = Glyphs.sewer_rat;
         E.Sonic = Sonics.squeak;
         E.Level = 0;
+        E.RewardXP = 1;
         E.Challenge = 1;
-        E.Difficulty = 1;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.omnivore);
@@ -29198,8 +29198,8 @@ namespace Pathos
         E.Glyph = Glyphs.woodchuck;
         E.Sonic = Sonics.squeak;
         E.Level = 3;
-        E.Challenge = 17;
-        E.Difficulty = 4;
+        E.RewardXP = 17;
+        E.Challenge = 4;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.herbivore);
@@ -29243,8 +29243,8 @@ namespace Pathos
         E.Glyph = Glyphs.asphynx;
         E.Sonic = Sonics.hiss;
         E.Level = 28;
-        E.Challenge = 768;
-        E.Difficulty = 26;
+        E.RewardXP = 768;
+        E.Challenge = 26;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 23, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.carnivore);
@@ -29299,8 +29299,8 @@ namespace Pathos
         E.Glyph = Glyphs.cobra;
         E.Sonic = Sonics.hiss;
         E.Level = 13;
-        E.Challenge = 253;
-        E.Difficulty = 15;
+        E.RewardXP = 253;
+        E.Challenge = 15;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.carnivore);
@@ -29353,8 +29353,8 @@ namespace Pathos
         E.Glyph = Glyphs.garter_snake;
         E.Sonic = Sonics.hiss;
         E.Level = 1;
-        E.Challenge = 2;
-        E.Difficulty = 3;
+        E.RewardXP = 2;
+        E.Challenge = 3;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.carnivore);
@@ -29396,8 +29396,8 @@ namespace Pathos
         E.Glyph = Glyphs.king_cobra;
         E.Sonic = Sonics.hiss;
         E.Level = 29;
-        E.Challenge = 1010;
-        E.Difficulty = 31;
+        E.RewardXP = 1010;
+        E.Challenge = 31;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.carnivore);
@@ -29451,8 +29451,8 @@ namespace Pathos
         E.Glyph = Glyphs.pit_viper;
         E.Sonic = Sonics.hiss;
         E.Level = 11;
-        E.Challenge = 180;
-        E.Difficulty = 13;
+        E.RewardXP = 180;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.carnivore);
@@ -29500,8 +29500,8 @@ namespace Pathos
         E.Glyph = Glyphs.python;
         E.Sonic = Sonics.hiss;
         E.Level = 6;
-        E.Challenge = 52;
-        E.Difficulty = 8;
+        E.RewardXP = 52;
+        E.Challenge = 8;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.carnivore);
@@ -29553,8 +29553,8 @@ namespace Pathos
         E.Glyph = Glyphs.snake;
         E.Sonic = Sonics.hiss;
         E.Level = 3;
-        E.Challenge = 19;
-        E.Difficulty = 4;
+        E.RewardXP = 19;
+        E.Challenge = 4;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.carnivore);
@@ -29602,8 +29602,8 @@ namespace Pathos
         E.Glyph = Glyphs.water_moccasin;
         E.Sonic = Sonics.hiss;
         E.Level = 4;
-        E.Challenge = 28;
-        E.Difficulty = 7;
+        E.RewardXP = 28;
+        E.Challenge = 7;
         E.Frequency = Frequency.Elusive; // water fountain.
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +2
         E.SetTerrain(Materials.water, Materials.air);
@@ -29654,8 +29654,8 @@ namespace Pathos
         E.Glyph = Glyphs.barking_spider;
         E.Sonic = Sonics.scuttle;
         E.Level = 3;
-        E.Challenge = 17;
-        E.Difficulty = 5;
+        E.RewardXP = 17;
+        E.Challenge = 5;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // +1 from dex = 15.
         E.SetDiet(Diets.carnivore);
@@ -29702,8 +29702,8 @@ namespace Pathos
         E.Glyph = Glyphs.carrion_crawler;
         E.Sonic = Sonics.scuttle;
         E.Level = 3;
-        E.Challenge = 67;
-        E.Difficulty = 6;
+        E.RewardXP = 67;
+        E.Challenge = 6;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -29756,8 +29756,8 @@ namespace Pathos
         E.Glyph = Glyphs.cave_spider;
         E.Sonic = Sonics.scuttle;
         E.Level = 1;
-        E.Challenge = 2;
-        E.Difficulty = 3;
+        E.RewardXP = 2;
+        E.Challenge = 3;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.carnivore);
@@ -29801,8 +29801,8 @@ namespace Pathos
         E.Glyph = Glyphs.centipede;
         E.Sonic = Sonics.scuttle;
         E.Level = 2;
-        E.Challenge = 9;
-        E.Difficulty = 4;
+        E.RewardXP = 9;
+        E.Challenge = 4;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -29848,8 +29848,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_spider;
         E.Sonic = Sonics.scuttle;
         E.Level = 5;
-        E.Challenge = 39;
-        E.Difficulty = 7;
+        E.RewardXP = 39;
+        E.Challenge = 7;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -29897,8 +29897,8 @@ namespace Pathos
         E.Glyph = Glyphs.Girtab;
         E.Sonic = Sonics.scuttle;
         E.Level = 22;
-        E.Challenge = 761;
-        E.Difficulty = 25;
+        E.RewardXP = 761;
+        E.Challenge = 25;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.carnivore);
@@ -29948,8 +29948,8 @@ namespace Pathos
         E.Glyph = Glyphs.Orvalth;
         E.Sonic = Sonics.scuttle;
         E.Level = 22;
-        E.Challenge = 521;
-        E.Difficulty = 25;
+        E.RewardXP = 521;
+        E.Challenge = 25;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.carnivore);
@@ -30008,8 +30008,8 @@ namespace Pathos
         E.Glyph = Glyphs.Scorpius;
         E.Sonic = Sonics.scuttle;
         E.Level = 22;
-        E.Challenge = 414;
-        E.Difficulty = 25;
+        E.RewardXP = 414;
+        E.Challenge = 25;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -30060,8 +30060,8 @@ namespace Pathos
         E.Glyph = Glyphs.nickelpede;
         E.Sonic = Sonics.scuttle;
         E.Level = 13;
-        E.Challenge = 201;
-        E.Difficulty = 15;
+        E.RewardXP = 201;
+        E.Challenge = 15;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // -1 from dex = 19.
         E.SetDiet(Diets.carnivore);
@@ -30107,8 +30107,8 @@ namespace Pathos
         E.Glyph = Glyphs.phase_spider;
         E.Sonic = Sonics.scuttle;
         E.Level = 15;
-        E.Challenge = 366;
-        E.Difficulty = 17;
+        E.RewardXP = 366;
+        E.Challenge = 17;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.carnivore);
@@ -30160,8 +30160,8 @@ namespace Pathos
         E.Glyph = Glyphs.recluse_spider;
         E.Sonic = Sonics.scuttle;
         E.Level = 21;
-        E.Challenge = 676;
-        E.Difficulty = 23;
+        E.RewardXP = 676;
+        E.Challenge = 23;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.carnivore);
@@ -30210,8 +30210,8 @@ namespace Pathos
         E.Glyph = Glyphs.scorpion;
         E.Sonic = Sonics.scuttle;
         E.Level = 5;
-        E.Challenge = 42;
-        E.Difficulty = 8;
+        E.RewardXP = 42;
+        E.Challenge = 8;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -30260,8 +30260,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_scorpion;
         E.Sonic = Sonics.scuttle;
         E.Level = 19;
-        E.Challenge = 914;
-        E.Difficulty = 22;
+        E.RewardXP = 914;
+        E.Challenge = 22;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 24, P: +0, S: +0, B: +0); // -1
         E.SetDiet(Diets.carnivore);
@@ -30310,8 +30310,8 @@ namespace Pathos
         E.Glyph = Glyphs.spider_queen;
         E.Sonic = Sonics.scuttle;
         E.Level = 26;
-        E.Challenge = 990;
-        E.Difficulty = 29;
+        E.RewardXP = 990;
+        E.Challenge = 29;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.carnivore);
@@ -30369,8 +30369,8 @@ namespace Pathos
         E.Glyph = Glyphs.lurker_above;
         E.Sonic = Sonics.slime;
         E.Level = 22;
-        E.Challenge = 649;
-        E.Difficulty = 24;
+        E.RewardXP = 649;
+        E.Challenge = 24;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 23, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.carnivore);
@@ -30417,8 +30417,8 @@ namespace Pathos
         E.Glyph = Glyphs.glass_piercer;
         E.Sonic = Sonics.scrape;
         E.Level = 8;
-        E.Challenge = 64;
-        E.Difficulty = 9;
+        E.RewardXP = 64;
+        E.Challenge = 9;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +3
         E.SetDiet(Diets.carnivore);
@@ -30462,8 +30462,8 @@ namespace Pathos
         E.Glyph = Glyphs.iron_piercer;
         E.Sonic = Sonics.scrape;
         E.Level = 17;
-        E.Challenge = 395;
-        E.Difficulty = 17;
+        E.RewardXP = 395;
+        E.Challenge = 17;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // +3
         E.SetDiet(Diets.carnivore);
@@ -30506,8 +30506,8 @@ namespace Pathos
         E.Glyph = Glyphs.rock_piercer;
         E.Sonic = Sonics.scrape;
         E.Level = 3;
-        E.Challenge = 10;
-        E.Difficulty = 4;
+        E.RewardXP = 10;
+        E.Challenge = 4;
         E.Frequency = Frequency.Typical;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.carnivore);
@@ -30550,8 +30550,8 @@ namespace Pathos
         E.Glyph = Glyphs.trapper;
         E.Sonic = Sonics.slime;
         E.Level = 35;
-        E.Challenge = 1210;
-        E.Difficulty = 36;
+        E.RewardXP = 1210;
+        E.Challenge = 36;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 27, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.carnivore);
@@ -30602,8 +30602,8 @@ namespace Pathos
         E.Glyph = Glyphs.black_troll;
         E.Sonic = Sonics.grunt;
         E.Level = 27;
-        E.Challenge = 1184;
-        E.Difficulty = 29;
+        E.RewardXP = 1184;
+        E.Challenge = 29;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 22, P: +0, S: +0, B: +0); // +3 from dex = 25.
         E.SetDiet(Diets.geophagy);
@@ -30651,8 +30651,8 @@ namespace Pathos
         E.Glyph = Glyphs.ice_troll;
         E.Sonic = Sonics.grunt;
         E.Level = 20;
-        E.Challenge = 560;
-        E.Difficulty = 21;
+        E.RewardXP = 560;
+        E.Challenge = 21;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +1 from dex = 21.
         E.SetDiet(Diets.geophagy);
@@ -30701,8 +30701,8 @@ namespace Pathos
         E.Glyph = Glyphs.ologhai;
         E.Sonic = Sonics.grunt;
         E.Level = 31;
-        E.Challenge = 1247;
-        E.Difficulty = 34;
+        E.RewardXP = 1247;
+        E.Challenge = 34;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 28, P: +0, S: +0, B: +0); // +3 from dex = 31.
         E.SetDiet(Diets.geophagy);
@@ -30749,8 +30749,8 @@ namespace Pathos
         E.Glyph = Glyphs.rock_troll;
         E.Sonic = Sonics.grunt;
         E.Level = 14;
-        E.Challenge = 354;
-        E.Difficulty = 16;
+        E.RewardXP = 354;
+        E.Challenge = 16;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +1 from dex = 21.
         E.SetDiet(Diets.geophagy);
@@ -30798,8 +30798,8 @@ namespace Pathos
         E.Glyph = Glyphs.cave_troll;
         E.Sonic = Sonics.grunt;
         E.Level = 7;
-        E.Challenge = 55;
-        E.Difficulty = 9;
+        E.RewardXP = 55;
+        E.Challenge = 9;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.geophagy);
@@ -30846,8 +30846,8 @@ namespace Pathos
         E.Glyph = Glyphs.twoheaded_troll;
         E.Sonic = Sonics.grunt;
         E.Level = 23;
-        E.Challenge = 781;
-        E.Difficulty = 25;
+        E.RewardXP = 781;
+        E.Challenge = 25;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 22, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.geophagy);
@@ -30895,8 +30895,8 @@ namespace Pathos
         E.Glyph = Glyphs.water_troll;
         E.Sonic = Sonics.grunt;
         E.Level = 11;
-        E.Challenge = 180;
-        E.Difficulty = 13;
+        E.RewardXP = 180;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +1
         E.SetTerrain(Materials.water, Materials.air);
@@ -30946,8 +30946,8 @@ namespace Pathos
         E.Glyph = Glyphs.umber_hulk;
         E.Sonic = Sonics.growl;
         E.Level = 9;
-        E.Challenge = 149;
-        E.Difficulty = 12;
+        E.RewardXP = 149;
+        E.Challenge = 12;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.lithivore);
@@ -30998,8 +30998,8 @@ namespace Pathos
         E.Glyph = Glyphs.water_hulk;
         E.Sonic = Sonics.growl;
         E.Level = 24;
-        E.Challenge = 930;
-        E.Difficulty = 27;
+        E.RewardXP = 930;
+        E.Challenge = 27;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +2
         E.SetTerrain(Materials.water, Materials.air);
@@ -31053,8 +31053,8 @@ namespace Pathos
         E.Glyph = Glyphs.black_unicorn;
         E.Sonic = Sonics.neigh;
         E.Level = 4;
-        E.Challenge = 27;
-        E.Difficulty = 6;
+        E.RewardXP = 27;
+        E.Challenge = 6;
         E.Frequency = Frequency.Typical;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +2 from dex = 18.
         E.SetDiet(Diets.herbivore);
@@ -31100,8 +31100,8 @@ namespace Pathos
         E.Glyph = Glyphs.grey_unicorn;
         E.Sonic = Sonics.neigh;
         E.Level = 8;
-        E.Challenge = 165;
-        E.Difficulty = 10;
+        E.RewardXP = 165;
+        E.Challenge = 10;
         E.Frequency = Frequency.Typical;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // +2 from dex = 19.
         E.SetDiet(Diets.herbivore);
@@ -31147,8 +31147,8 @@ namespace Pathos
         E.Glyph = Glyphs.white_unicorn;
         E.Sonic = Sonics.neigh;
         E.Level = 12;
-        E.Challenge = 204;
-        E.Difficulty = 14;
+        E.RewardXP = 204;
+        E.Challenge = 14;
         E.Frequency = Frequency.Typical;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2 from dex = 20.
         E.SetDiet(Diets.herbivore);
@@ -31194,8 +31194,8 @@ namespace Pathos
         E.Glyph = Glyphs.horse;
         E.Sonic = Sonics.neigh;
         E.Level = 5;
-        E.Challenge = 31;
-        E.Difficulty = 7;
+        E.RewardXP = 31;
+        E.Challenge = 7;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.herbivore);
@@ -31238,8 +31238,8 @@ namespace Pathos
         E.Glyph = Glyphs.nightmare;
         E.Sonic = Sonics.neigh;
         E.Level = 30;
-        E.Challenge = 1365;
-        E.Difficulty = 32;
+        E.RewardXP = 1365;
+        E.Challenge = 32;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // +3 from dex = 22.
         E.SetDiet(Diets.herbivore);
@@ -31290,8 +31290,8 @@ namespace Pathos
         E.Glyph = Glyphs.pegasus;
         E.Sonic = Sonics.neigh;
         E.Level = 24;
-        E.Challenge = 961;
-        E.Difficulty = 27;
+        E.RewardXP = 961;
+        E.Challenge = 27;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // +3 from dex = 22.
         E.SetDiet(Diets.herbivore);
@@ -31335,8 +31335,8 @@ namespace Pathos
         E.Glyph = Glyphs.pony;
         E.Sonic = Sonics.neigh;
         E.Level = 3;
-        E.Challenge = 13;
-        E.Difficulty = 4;
+        E.RewardXP = 13;
+        E.Challenge = 4;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.herbivore);
@@ -31379,8 +31379,8 @@ namespace Pathos
         E.Glyph = Glyphs.warhorse;
         E.Sonic = Sonics.neigh;
         E.Level = 7;
-        E.Challenge = 55;
-        E.Difficulty = 9;
+        E.RewardXP = 55;
+        E.Challenge = 9;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +1 from dex = 16.
         E.SetDiet(Diets.herbivore);
@@ -31424,8 +31424,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.Count_Dracula;
         E.Level = 15;
-        E.Challenge = 544;
-        E.Difficulty = 20;
+        E.RewardXP = 544;
+        E.Challenge = 20;
         E.Frequency = Frequency.None;
         E.Defence = new Defence(D: 23, P: +0, S: +0, B: +0); // +5
         E.SetDiet(Diets.hematophagy);
@@ -31473,8 +31473,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.vampire;
         E.Level = 15;
-        E.Challenge = 477;
-        E.Difficulty = 17;
+        E.RewardXP = 477;
+        E.Challenge = 17;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2 from DEX = 20.
         E.SetDiet(Diets.hematophagy);
@@ -31527,8 +31527,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.vampire_king;
         E.Level = 32;
-        E.Challenge = 1094;
-        E.Difficulty = 36;
+        E.RewardXP = 1094;
+        E.Challenge = 36;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 27, P: +0, S: +0, B: +0); // +3 from dex=30
         E.SetDiet(Diets.hematophagy);
@@ -31589,8 +31589,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.vampire_lord;
         E.Level = 22;
-        E.Challenge = 703;
-        E.Difficulty = 24;
+        E.RewardXP = 703;
+        E.Challenge = 24;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +3 from DEX = 23.
         E.SetDiet(Diets.hematophagy);
@@ -31638,8 +31638,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.vampire_mage;
         E.Level = 20;
-        E.Challenge = 746;
-        E.Difficulty = 26;
+        E.RewardXP = 746;
+        E.Challenge = 26;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +3
         E.SetDiet(Diets.hematophagy);
@@ -31696,8 +31696,8 @@ namespace Pathos
         //E.Description = " A fire vampire is a powerful type of vampire that is not undead like other members of the monster class - it is instead an extraterrestrial being that is humanoid and infravisible, though it still shares the vampire's regeneration abilities and resistances, along with their weakness to silver.";
         E.Glyph = Glyphs.fire_vampire;
         E.Level = 24;
-        E.Challenge = 1185;
-        E.Difficulty = 30;
+        E.RewardXP = 1185;
+        E.Challenge = 30;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +5
         E.SetTerrain(Materials.air, Materials.fire);
@@ -31754,8 +31754,8 @@ namespace Pathos
         //E.Description = "Star vampire are extraterrestrials that lack a specific shape and have a myriad of sucker tentacles. Though they also feed on blood, they are not to be confused with the usual undead vampires.";
         E.Glyph = Glyphs.star_vampire;
         E.Level = 28;
-        E.Challenge = 1020;
-        E.Difficulty = 33;
+        E.RewardXP = 1020;
+        E.Challenge = 33;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +4
         E.SetDiet(Diets.hematophagy);
@@ -31817,8 +31817,8 @@ namespace Pathos
         E.Glyph = Glyphs.dust_vortex;
         E.Sonic = Sonics.gas;
         E.Level = 6;
-        E.Challenge = 47;
-        E.Difficulty = 8;
+        E.RewardXP = 47;
+        E.Challenge = 8;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +3
         E.SetDiet(Diets.inediate);
@@ -31866,8 +31866,8 @@ namespace Pathos
         E.Glyph = Glyphs.energy_vortex;
         E.Sonic = Sonics.electricity;
         E.Level = 25;
-        E.Challenge = 973;
-        E.Difficulty = 27;
+        E.RewardXP = 973;
+        E.Challenge = 27;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 23, P: +0, S: +0, B: +0); // +3 from dex = 26.
         E.SetDiet(Diets.inediate);
@@ -31924,8 +31924,8 @@ namespace Pathos
         E.Glyph = Glyphs.fire_vortex;
         E.Sonic = Sonics.burn;
         E.Level = 21;
-        E.Challenge = 695;
-        E.Difficulty = 23;
+        E.RewardXP = 695;
+        E.Challenge = 23;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 22, P: +0, S: +0, B: +0); // +3 from dex = 25.
         E.SetTerrain(Materials.air, Materials.fire, Materials.lava);
@@ -31978,8 +31978,8 @@ namespace Pathos
         E.Glyph = Glyphs.fog_cloud;
         E.Sonic = Sonics.gas;
         E.Level = 3;
-        E.Challenge = 20;
-        E.Difficulty = 4;
+        E.RewardXP = 20;
+        E.Challenge = 4;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +2
         E.SetDiet(Diets.inediate);
@@ -32026,8 +32026,8 @@ namespace Pathos
         E.Glyph = Glyphs.ice_vortex;
         E.Sonic = Sonics.freeze;
         E.Level = 10;
-        E.Challenge = 89;
-        E.Difficulty = 11;
+        E.RewardXP = 89;
+        E.Challenge = 11;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // +3
         E.SetDiet(Diets.inediate);
@@ -32083,8 +32083,8 @@ namespace Pathos
         E.Glyph = Glyphs.steam_vortex;
         E.Sonic = Sonics.gas;
         E.Level = 15;
-        E.Challenge = 374;
-        E.Difficulty = 17;
+        E.RewardXP = 374;
+        E.Challenge = 17;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +3 from dex = 23.
         E.SetDiet(Diets.inediate);
@@ -32138,8 +32138,8 @@ namespace Pathos
         E.Glyph = Glyphs.acid_worm;
         E.Sonic = Sonics.slime;
         E.Level = 22;
-        E.Challenge = 664;
-        E.Difficulty = 24;
+        E.RewardXP = 664;
+        E.Challenge = 24;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -1
         E.SetDiet(Diets.carnivore);
@@ -32192,8 +32192,8 @@ namespace Pathos
         E.Glyph = Glyphs.baby_long_worm;
         E.Sonic = Sonics.slime;
         E.Level = 12;
-        E.Challenge = 184;
-        E.Difficulty = 13;
+        E.RewardXP = 184;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -1
         E.SetDiet(Diets.carnivore);
@@ -32235,8 +32235,8 @@ namespace Pathos
         E.Glyph = Glyphs.baby_purple_worm;
         E.Sonic = Sonics.slime;
         E.Level = 12;
-        E.Challenge = 184;
-        E.Difficulty = 13;
+        E.RewardXP = 184;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -1
         E.SetDiet(Diets.carnivore);
@@ -32278,8 +32278,8 @@ namespace Pathos
         E.Glyph = Glyphs.bloodworm;
         E.Sonic = Sonics.slime;
         E.Level = 15;
-        E.Challenge = 341;
-        E.Difficulty = 17;
+        E.RewardXP = 341;
+        E.Challenge = 17;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -32330,8 +32330,8 @@ namespace Pathos
         E.Glyph = Glyphs.dung_worm;
         E.Sonic = Sonics.slime;
         E.Level = 3;
-        E.Challenge = 6;
-        E.Difficulty = 3;
+        E.RewardXP = 6;
+        E.Challenge = 3;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -1
         E.SetDiet(Diets.carnivore);
@@ -32373,8 +32373,8 @@ namespace Pathos
         E.Glyph = Glyphs.long_worm;
         E.Sonic = Sonics.slime;
         E.Level = 20;
-        E.Challenge = 580;
-        E.Difficulty = 21;
+        E.RewardXP = 580;
+        E.Challenge = 21;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -1
         E.SetDiet(Diets.carnivore);
@@ -32418,8 +32418,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.long_worm_tail;
         E.Level = 20;
-        E.Challenge = 8;
-        E.Difficulty = 1;
+        E.RewardXP = 8;
+        E.Challenge = 1;
         E.Frequency = Frequency.None;
         E.IsTail = true;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // -1
@@ -32461,8 +32461,8 @@ namespace Pathos
         E.Glyph = Glyphs.larva;
         E.Sonic = Sonics.slime;
         E.Level = 1;
-        E.Challenge = 2;
-        E.Difficulty = 1;
+        E.RewardXP = 2;
+        E.Challenge = 1;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // -2
         E.SetDiet(Diets.carnivore);
@@ -32507,8 +32507,8 @@ namespace Pathos
         E.Glyph = Glyphs.maggot;
         E.Sonic = Sonics.slime;
         E.Level = 2;
-        E.Challenge = 4;
-        E.Difficulty = 2;
+        E.RewardXP = 4;
+        E.Challenge = 2;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -1
         E.SetDiet(Diets.carnivore);
@@ -32550,8 +32550,8 @@ namespace Pathos
         E.Glyph = Glyphs.bile_worm;
         E.Sonic = Sonics.slime;
         E.Level = 3;
-        E.Challenge = 21;
-        E.Difficulty = 3;
+        E.RewardXP = 21;
+        E.Challenge = 3;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0); // -1
         E.SetDiet(Diets.carnivore);
@@ -32600,8 +32600,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.bile_worm_tail;
         E.Level = 3;
+        E.RewardXP = 3;
         E.Challenge = 3;
-        E.Difficulty = 3;
         E.Frequency = Frequency.None;
         E.IsTail = true;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // -1
@@ -32643,8 +32643,8 @@ namespace Pathos
         E.Glyph = Glyphs.phase_worm;
         E.Sonic = Sonics.slime;
         E.Level = 35;
-        E.Challenge = 1166;
-        E.Difficulty = 37;
+        E.RewardXP = 1166;
+        E.Challenge = 37;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 21, P: +0, S: +0, B: +0); // +4
         E.SetDiet(Diets.carnivore);
@@ -32705,8 +32705,8 @@ namespace Pathos
         E.Glyph = Glyphs.purple_worm;
         E.Sonic = Sonics.slime;
         E.Level = 24;
-        E.Challenge = 833;
-        E.Difficulty = 26;
+        E.RewardXP = 833;
+        E.Challenge = 26;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 22, P: +0, S: +0, B: +0); // -1 from dex = 21.
         E.SetDiet(Diets.carnivore);
@@ -32753,8 +32753,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.purple_worm_tail;
         E.Level = 24;
-        E.Challenge = 38;
-        E.Difficulty = 1;
+        E.RewardXP = 38;
+        E.Challenge = 1;
         E.Frequency = Frequency.None;
         E.IsTail = true;
         E.Defence = new Defence(D: 23, P: +0, S: +0, B: +0); // -1
@@ -32796,8 +32796,8 @@ namespace Pathos
         E.Glyph = Glyphs.rot_worm;
         E.Sonic = Sonics.slime;
         E.Level = 1;
-        E.Challenge = 10;
-        E.Difficulty = 2;
+        E.RewardXP = 10;
+        E.Challenge = 2;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // -1
         E.SetDiet(Diets.carnivore);
@@ -32839,8 +32839,8 @@ namespace Pathos
         E.Glyph = Glyphs.tunnel_worm;
         E.Sonic = Sonics.slime;
         E.Level = 13;
-        E.Challenge = 207;
-        E.Difficulty = 14;
+        E.RewardXP = 207;
+        E.Challenge = 14;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -32883,8 +32883,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_slug;
         E.Sonic = Sonics.slime;
         E.Level = 0;
-        E.Challenge = 3;
-        E.Difficulty = 1;
+        E.RewardXP = 3;
+        E.Challenge = 1;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 10, P: +0, S: +0, B: +0); // -1
         E.SetDiet(Diets.omnivore);
@@ -32935,8 +32935,8 @@ namespace Pathos
         E.Glyph = Glyphs.barrow_wight;
         E.Sonic = Sonics.moan;
         E.Level = 10;
-        E.Challenge = 208;
-        E.Difficulty = 13;
+        E.RewardXP = 208;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.inediate);
@@ -32985,8 +32985,8 @@ namespace Pathos
         E.Glyph = Glyphs.dread_wraith;
         E.Sonic = Sonics.moan;
         E.Level = 22;
-        E.Challenge = 664;
-        E.Difficulty = 24;
+        E.RewardXP = 664;
+        E.Challenge = 24;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 22, P: +0, S: +0, B: +0); // +4 from dex = 26.
         E.SetDiet(Diets.inediate);
@@ -33046,8 +33046,8 @@ namespace Pathos
         E.Glyph = Glyphs.wight;
         E.Sonic = Sonics.moan;
         E.Level = 14;
-        E.Challenge = 326;
-        E.Difficulty = 17;
+        E.RewardXP = 326;
+        E.Challenge = 17;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 19, P: +0, S: +0, B: +0); // +2 from dex = 21.
         E.SetDiet(Diets.inediate);
@@ -33100,8 +33100,8 @@ namespace Pathos
         E.Glyph = Glyphs.wraith;
         E.Sonic = Sonics.moan;
         E.Level = 5;
-        E.Challenge = 84;
-        E.Difficulty = 7;
+        E.RewardXP = 84;
+        E.Challenge = 7;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +3
         E.SetDiet(Diets.inediate);
@@ -33166,8 +33166,8 @@ namespace Pathos
         E.Glyph = Glyphs.spark_bug;
         E.Sonic = Sonics.electricity;
         E.Level = 11;
-        E.Challenge = 199;
-        E.Difficulty = 13;
+        E.RewardXP = 199;
+        E.Challenge = 13;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.herbivore);
@@ -33214,8 +33214,8 @@ namespace Pathos
         E.Glyph = Glyphs.arc_bug;
         E.Sonic = Sonics.scuttle;
         E.Level = 16;
-        E.Challenge = 525;
-        E.Difficulty = 18;
+        E.RewardXP = 525;
+        E.Challenge = 18;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.herbivore);
@@ -33265,8 +33265,8 @@ namespace Pathos
         E.Glyph = Glyphs.lightning_bug;
         E.Sonic = Sonics.electricity;
         E.Level = 21;
-        E.Challenge = 749;
-        E.Difficulty = 23;
+        E.RewardXP = 749;
+        E.Challenge = 23;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.herbivore);
@@ -33312,8 +33312,8 @@ namespace Pathos
         E.Glyph = Glyphs.xan;
         E.Sonic = Sonics.scuttle;
         E.Level = 10;
-        E.Challenge = 167;
-        E.Difficulty = 12;
+        E.RewardXP = 167;
+        E.Challenge = 12;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 22, P: +0, S: +0, B: +0); // +3
         E.SetDiet(Diets.carnivore);
@@ -33367,8 +33367,8 @@ namespace Pathos
         E.Glyph = Glyphs.monkey;
         E.Sonic = Sonics.gibber;
         E.Level = 2;
-        E.Challenge = 7;
-        E.Difficulty = 4;
+        E.RewardXP = 7;
+        E.Challenge = 4;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.omnivore);
@@ -33414,8 +33414,8 @@ namespace Pathos
         E.Glyph = Glyphs.ape;
         E.Sonic = Sonics.gibber;
         E.Level = 4;
-        E.Challenge = 17;
-        E.Difficulty = 6;
+        E.RewardXP = 17;
+        E.Challenge = 6;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +1 from DEX.
         E.SetDiet(Diets.omnivore);
@@ -33459,8 +33459,8 @@ namespace Pathos
         E.Glyph = Glyphs.carnivorous_ape;
         E.Sonic = Sonics.gibber;
         E.Level = 6;
-        E.Challenge = 40;
-        E.Difficulty = 8;
+        E.RewardXP = 40;
+        E.Challenge = 8;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +1 from DEX.
         E.SetDiet(Diets.carnivore);
@@ -33507,8 +33507,8 @@ namespace Pathos
         E.Glyph = Glyphs.minotaur_lord;
         E.Sonic = Sonics.growl;
         E.Level = 15;
-        E.Challenge = 414;
-        E.Difficulty = 17;
+        E.RewardXP = 414;
+        E.Challenge = 17;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -33556,8 +33556,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.jabberwock;
         E.Level = 25;
-        E.Challenge = 938;
-        E.Difficulty = 28;
+        E.RewardXP = 938;
+        E.Challenge = 28;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -33601,8 +33601,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.vorpal_jabberwock;
         E.Level = 35;
-        E.Challenge = 1335;
-        E.Difficulty = 36;
+        E.RewardXP = 1335;
+        E.Challenge = 36;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 26, P: +0, S: +0, B: +0); // +2 from dex.
         E.SetDiet(Diets.carnivore);
@@ -33649,8 +33649,8 @@ namespace Pathos
         E.Glyph = Glyphs.owlbear;
         E.Sonic = Sonics.growl;
         E.Level = 7;
-        E.Challenge = 72;
-        E.Difficulty = 9;
+        E.RewardXP = 72;
+        E.Challenge = 9;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0); // +1 from dex = 17.
         E.SetDiet(Diets.carnivore);
@@ -33697,8 +33697,8 @@ namespace Pathos
         E.Glyph = Glyphs.sasquatch;
         E.Sonic = Sonics.growl;
         E.Level = 15;
-        E.Challenge = 395;
-        E.Difficulty = 17;
+        E.RewardXP = 395;
+        E.Challenge = 17;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // +1 from dex = 14.
         E.SetDiet(Diets.carnivore);
@@ -33742,8 +33742,8 @@ namespace Pathos
         E.Glyph = Glyphs.yeti;
         E.Sonic = Sonics.growl;
         E.Level = 8;
-        E.Challenge = 76;
-        E.Difficulty = 10;
+        E.RewardXP = 76;
+        E.Challenge = 10;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 20, P: +0, S: +0, B: +0); // +1 from dex = 21.
         E.SetDiet(Diets.carnivore);
@@ -33788,8 +33788,8 @@ namespace Pathos
         E.Glyph = Glyphs.zruty;
         E.Sonic = Sonics.growl;
         E.Level = 12;
-        E.Challenge = 241;
-        E.Difficulty = 15;
+        E.RewardXP = 241;
+        E.Challenge = 15;
         E.Frequency = Frequency.Scarce;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0); // -1 from dex.
         E.SetDiet(Diets.carnivore);
@@ -33833,8 +33833,8 @@ namespace Pathos
         E.Glyph = Glyphs.bugbear;
         E.Sonic = Sonics.growl;
         E.Level = 17;
-        E.Challenge = 466;
-        E.Difficulty = 19;
+        E.RewardXP = 466;
+        E.Challenge = 19;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 18, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -33880,8 +33880,8 @@ namespace Pathos
         E.Glyph = Glyphs.treant;
         E.Sonic = Sonics.creak;
         E.Level = 27;
-        E.Challenge = 754;
-        E.Difficulty = 26;
+        E.RewardXP = 754;
+        E.Challenge = 26;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +4, S: +0, B: +4);
         E.SetDiet(Diets.inediate);
@@ -33932,8 +33932,8 @@ namespace Pathos
         E.Glyph = Glyphs.xorn;
         E.Sonic = Sonics.snarl;
         E.Level = 8;
-        E.Challenge = 91;
-        E.Difficulty = 11;
+        E.RewardXP = 91;
+        E.Challenge = 11;
         E.Frequency = Frequency.Occasional;
         E.Defence = new Defence(D: 22, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.lithivore);
@@ -33986,8 +33986,8 @@ namespace Pathos
         E.Glyph = Glyphs.dwarf_zombie;
         E.Sonic = Sonics.groan;
         E.Level = 7;
-        E.Challenge = 53;
-        E.Difficulty = 8;
+        E.RewardXP = 53;
+        E.Challenge = 8;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // -2
         E.SetDiet(Diets.inediate);
@@ -34031,8 +34031,8 @@ namespace Pathos
         E.Glyph = Glyphs.elf_zombie;
         E.Sonic = Sonics.groan;
         E.Level = 11;
-        E.Challenge = 134;
-        E.Difficulty = 12;
+        E.RewardXP = 134;
+        E.Challenge = 12;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // -1
         E.SetDiet(Diets.inediate);
@@ -34076,8 +34076,8 @@ namespace Pathos
         E.Glyph = Glyphs.ettin_zombie;
         E.Sonic = Sonics.groan;
         E.Level = 12;
-        E.Challenge = 188;
-        E.Difficulty = 14;
+        E.RewardXP = 188;
+        E.Challenge = 14;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // -2
         E.SetDiet(Diets.inediate);
@@ -34121,8 +34121,8 @@ namespace Pathos
         E.Glyph = Glyphs.ghast;
         E.Sonic = Sonics.groan;
         E.Level = 4;
-        E.Challenge = 21;
-        E.Difficulty = 6;
+        E.RewardXP = 21;
+        E.Challenge = 6;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // -1
         E.SetDiet(Diets.carnivore);
@@ -34171,8 +34171,8 @@ namespace Pathos
         E.Glyph = Glyphs.ghoul;
         E.Sonic = Sonics.groan;
         E.Level = 12;
-        E.Challenge = 221;
-        E.Difficulty = 14;
+        E.RewardXP = 221;
+        E.Challenge = 14;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 17, P: +0, S: +0, B: +0); // -1
         E.SetDiet(Diets.carnivore);
@@ -34221,8 +34221,8 @@ namespace Pathos
         E.Glyph = Glyphs.ghoul_mage;
         E.Sonic = Sonics.groan;
         E.Level = 17;
-        E.Challenge = 436;
-        E.Difficulty = 20;
+        E.RewardXP = 436;
+        E.Challenge = 20;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 16, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -34277,8 +34277,8 @@ namespace Pathos
         E.Glyph = Glyphs.ghoul_queen;
         E.Sonic = Sonics.groan;
         E.Level = 23;
-        E.Challenge = 820;
-        E.Difficulty = 23;
+        E.RewardXP = 820;
+        E.Challenge = 23;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 25, P: +0, S: +0, B: +0); // +1
         E.SetDiet(Diets.carnivore);
@@ -34332,8 +34332,8 @@ namespace Pathos
         E.Glyph = Glyphs.giant_zombie;
         E.Sonic = Sonics.groan;
         E.Level = 13;
-        E.Challenge = 203;
-        E.Difficulty = 15;
+        E.RewardXP = 203;
+        E.Challenge = 15;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 14, P: +0, S: +0, B: +0); // -2
         E.SetDiet(Diets.inediate);
@@ -34377,8 +34377,8 @@ namespace Pathos
         E.Glyph = Glyphs.gnome_zombie;
         E.Sonic = Sonics.groan;
         E.Level = 2;
-        E.Challenge = 6;
-        E.Difficulty = 4;
+        E.RewardXP = 6;
+        E.Challenge = 4;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // -1
         E.SetDiet(Diets.inediate);
@@ -34423,8 +34423,8 @@ namespace Pathos
         E.Glyph = Glyphs.gug;
         E.Sonic = Sonics.groan;
         E.Level = 21;
-        E.Challenge = 667;
-        E.Difficulty = 24;
+        E.RewardXP = 667;
+        E.Challenge = 24;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 15, P: +0, S: +0, B: +0);
         E.SetDiet(Diets.carnivore);
@@ -34473,8 +34473,8 @@ namespace Pathos
         E.Glyph = Glyphs.human_zombie;
         E.Sonic = Sonics.groan;
         E.Level = 9;
-        E.Challenge = 87;
-        E.Difficulty = 10;
+        E.RewardXP = 87;
+        E.Challenge = 10;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 11, P: +0, S: +0, B: +0); // -1
         E.SetDiet(Diets.inediate);
@@ -34518,8 +34518,8 @@ namespace Pathos
         E.Glyph = Glyphs.kobold_zombie;
         E.Sonic = Sonics.groan;
         E.Level = 0;
+        E.RewardXP = 1;
         E.Challenge = 1;
-        E.Difficulty = 1;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 12, P: +0, S: +0, B: +0); // -2
         E.SetDiet(Diets.inediate);
@@ -34563,8 +34563,8 @@ namespace Pathos
         E.Glyph = Glyphs.orc_zombie;
         E.Sonic = Sonics.groan;
         E.Level = 9;
-        E.Challenge = 78;
-        E.Difficulty = 10;
+        E.RewardXP = 78;
+        E.Challenge = 10;
         E.Frequency = Frequency.Elusive;
         E.Defence = new Defence(D: 13, P: +0, S: +0, B: +0); // -2
         E.SetDiet(Diets.inediate);
@@ -34607,8 +34607,8 @@ namespace Pathos
       {
         E.Glyph = Glyphs.skeleton;
         E.Level = 24;
-        E.Challenge = 772;
-        E.Difficulty = 26;
+        E.RewardXP = 772;
+        E.Challenge = 26;
         E.Frequency = Frequency.Elusive;
         E.Defence = NewBoneDefence(20);
         E.SetDiet(Diets.inediate);

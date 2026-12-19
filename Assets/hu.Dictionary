@@ -2045,6 +2045,7 @@ FormatText,{MotionPresentName} {AssetName} with which item?,{AssetName} {MotionP
 FormatText,{MotionPresentName} {FeatureName} which direction?,Melyik irányba történjen {MotionPresentName} a(z) {FeatureName} tereptárgyon?
 FormatText,{MotionPresentName} which item on {FeatureName}?,Melyik eszközzel történjen {MotionPresentName} a(z) {FeatureName} tereptárgyon?
 FormatText,{Mount:CharacterName} mounted {Steed:CharacterName},
+FormatText,{Points} XP,
 FormatText,{Prisoner:CharacterName} {BlockName},{Prisoner:CharacterName} {BlockName}
 FormatText,{QualificationName} cast,{QualificationName} esetén
 FormatText,{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges},{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges}
@@ -3133,7 +3134,7 @@ LiteralText,actions,cselekvések
 LiteralText,ADD LEVEL,SZINT HOZZÁADÁSA
 LiteralText,Add new adventurer,Új kalandor hozzáadása
 LiteralText,ADJUST,BEÁLLÍT
-LiteralText,adjust difficulty,
+LiteralText,adjust challenge,
 LiteralText,adventurer,
 LiteralText,afflict,lesújtás
 LiteralText,AFFLICTED,SZENVEDŐ
@@ -3226,6 +3227,7 @@ LiteralText,CAST SPELLS,varázslás
 LiteralText,challenge,kihívás
 LiteralText,CHAMPION,BAJNOK
 LiteralText,Change,
+LiteralText,Change note,
 LiteralText,Character,Karakter
 LiteralText,charged items,feltöltött tárgyak
 LiteralText,check for updates?,frissítések keresése?
@@ -3315,6 +3317,7 @@ LiteralText,DEMOTE,LEFOKOZÁS
 LiteralText,depth,mélység
 LiteralText,Descend,
 LiteralText,DESCEND TO NEXT LEVEL,LEERESZKEDÉS A KÖVETKEZŐ SZINTRE
+LiteralText,Description,
 LiteralText,destination,úti cél
 LiteralText,destroy,elpusztítás
 LiteralText,detect,észlelés
@@ -3327,7 +3330,6 @@ LiteralText,DIALOGUE,
 LiteralText,dialogue?,
 LiteralText,DID NOT RANK,NEM ÉRT EL HELYEZÉST ITT:
 LiteralText,diet,étrend
-LiteralText,difficulty,nehézség
 LiteralText,digging,ásás
 LiteralText,Disable ambient sounds,Háttérhangok kikapcsolása
 LiteralText,Disable auto save on transition,Automatikus mentés kikapcsolása átvezetők közben
@@ -3612,6 +3614,7 @@ LiteralText,no allies,nincsenek szövetségesek
 LiteralText,no ambient sounds,nincsenek környezeti hangok
 LiteralText,No appropriate items available,Nem érhető el megfelelő tárgy
 LiteralText,No key,
+LiteralText,no link selected,
 LiteralText,no records found,
 LiteralText,no resistances,nincsenek ellenállások
 LiteralText,no talents,nincsenek készségek
@@ -3684,6 +3687,8 @@ LiteralText,Pray,Ima
 LiteralText,preservation,konzerválás
 LiteralText,Press a button to assign it to this command.,
 LiteralText,Prevent revenant levels,kísértetszintek meggátolása
+LiteralText,Preview image,
+LiteralText,Preview image must be less than 1MB.,
 LiteralText,Previous character,
 LiteralText,prisoner,fogoly
 LiteralText,probability,valószínűség
@@ -3816,6 +3821,7 @@ LiteralText,SELECT ITEM,TÁRGY KIVÁLASZTÁSA
 LiteralText,SELECT MAP,TÉRKÉP KIVÁLASZTÁSA
 LiteralText,SELECT RESIDENT,OTT TARTÓZKODÓ KIVÁLASZTÁSA
 LiteralText,SELECT SQUARE,NÉGYZET KIVÁLASZTÁSA
+LiteralText,Select Workshop Preview Image,
 LiteralText,self,önmaga
 LiteralText,Self menu,
 LiteralText,SELL,ELAD
@@ -3823,7 +3829,7 @@ LiteralText,SELL ALL,ÖSSZES ELADÁSA
 LiteralText,SEND,ELKÜLD
 LiteralText,Send me an email,Küldj e-mailt
 LiteralText,Services,Szolgáltatások
-LiteralText,SET DIFFICULTY,NEHÉZSÉG BEÁLLÍTÁSA
+LiteralText,SET CHALLENGE,NEHÉZSÉG BEÁLLÍTÁSA
 LiteralText,set starting location,kezdőpont beállítása
 LiteralText,Settings,Beállítások
 LiteralText,sfx volume,sfx hangerő
@@ -3998,6 +4004,8 @@ LiteralText,when untrapped,hatástalanítva
 LiteralText,with demolition,pusztítás
 LiteralText,WON'T EAT,NEM FOG ENNI
 LiteralText,WORKBENCH MATERIALS,ALAPANYAGOK MUNKAPADHOZ
+LiteralText,Workshop ID,
+LiteralText,Workshop ID must be blank or a valid number.,
 LiteralText,World,Világ
 LiteralText,WRONG WAY,ROSSZ IRÁNY
 LiteralText,"You are playing as anonymous, please register!","Jelenleg név nélkül játszol, regisztrálj, kérlek!"

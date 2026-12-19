@@ -2045,6 +2045,7 @@ FormatText,{MotionPresentName} {AssetName} with which item?,{MotionPresentName} 
 FormatText,{MotionPresentName} {FeatureName} which direction?,{MotionPresentName} {FeatureName} в який бік?
 FormatText,{MotionPresentName} which item on {FeatureName}?,{MotionPresentName} яку річ на {FeatureName}?
 FormatText,{Mount:CharacterName} mounted {Steed:CharacterName},{Mount:CharacterName} сідає верхи на {Steed:CharacterName}
+FormatText,{Points} XP,
 FormatText,{Prisoner:CharacterName} {BlockName},{Prisoner:CharacterName} {BlockName}
 FormatText,{QualificationName} cast,{QualificationName} застосовує
 FormatText,{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges},{Quantity} {SanctityName} {CharacterName} {ContainerQualifier} {ItemName} {Enchantment} {Charges}
@@ -3133,7 +3134,7 @@ LiteralText,actions,дії
 LiteralText,ADD LEVEL,ДОДАТИ РІВЕНЬ
 LiteralText,Add new adventurer,Додати ще гравця
 LiteralText,ADJUST,НАЛАШТУВАННЯ
-LiteralText,adjust difficulty,налаштувати складність
+LiteralText,adjust challenge,налаштувати складність
 LiteralText,adventurer,шукач пригод
 LiteralText,afflict,пороблено
 LiteralText,AFFLICTED,СТРАЖДЕННИЙ
@@ -3226,6 +3227,7 @@ LiteralText,CAST SPELLS,ТВОРИТИ ЗАКЛИНАННЯ
 LiteralText,challenge,виклик
 LiteralText,CHAMPION,ЧЕМПІОН
 LiteralText,Change,
+LiteralText,Change note,
 LiteralText,Character,Персонаж
 LiteralText,charged items,заряджає предмети
 LiteralText,check for updates?,Перевірити наявність оновлень?
@@ -3315,6 +3317,7 @@ LiteralText,DEMOTE,ПОНИЗИТИ
 LiteralText,depth,глибина
 LiteralText,Descend,
 LiteralText,DESCEND TO NEXT LEVEL,ВНИЗ НА НАСТУПНИЙ РІВЕНЬ
+LiteralText,Description,
 LiteralText,destination,пункт призначення
 LiteralText,destroy,знищити
 LiteralText,detect,визначає:
@@ -3327,7 +3330,6 @@ LiteralText,DIALOGUE,ДІАЛОГ
 LiteralText,dialogue?,діалог?
 LiteralText,DID NOT RANK,БЕЗРАНГОВИЙ
 LiteralText,diet,дієта
-LiteralText,difficulty,складність
 LiteralText,digging,копає
 LiteralText,Disable ambient sounds,Вимкнути звуки довкілля
 LiteralText,Disable auto save on transition,Вимкнути автосейв при переході
@@ -3612,6 +3614,7 @@ LiteralText,no allies,нема отряду
 LiteralText,no ambient sounds,без навколишніх звуків
 LiteralText,No appropriate items available,Немає відповідних доступних речей
 LiteralText,No key,
+LiteralText,no link selected,
 LiteralText,no records found,немає записів
 LiteralText,no resistances,нема стійкості
 LiteralText,no talents,немає талантів
@@ -3684,6 +3687,8 @@ LiteralText,Pray,Молитися
 LiteralText,preservation,збереження
 LiteralText,Press a button to assign it to this command.,
 LiteralText,Prevent revenant levels,Заборонити набір рівнів привидам
+LiteralText,Preview image,
+LiteralText,Preview image must be less than 1MB.,
 LiteralText,Previous character,
 LiteralText,prisoner,в'язень
 LiteralText,probability,ймовірність:
@@ -3816,6 +3821,7 @@ LiteralText,SELECT ITEM,ВИБЕРІТЬ ПРЕДМЕТ
 LiteralText,SELECT MAP,ВИБЕРІТЬ МАПУ
 LiteralText,SELECT RESIDENT,ВИБЕРІТЬ ОБИВАТЕЛЯ
 LiteralText,SELECT SQUARE,ВИБЕРІТЬ ПЛОЩУ
+LiteralText,Select Workshop Preview Image,
 LiteralText,self,себе
 LiteralText,Self menu,
 LiteralText,SELL,ПРОДАТИ
@@ -3823,7 +3829,7 @@ LiteralText,SELL ALL,ПРОДАЮ ВСЕ
 LiteralText,SEND,НАДІСЛАТИ
 LiteralText,Send me an email,Надішліть мені електронного листа
 LiteralText,Services,Послуги
-LiteralText,SET DIFFICULTY,УСТАНОВИТИ СКЛАДКІСТЬ
+LiteralText,SET CHALLENGE,УСТАНОВИТИ СКЛАДКІСТЬ
 LiteralText,set starting location,встановити стартову локацію
 LiteralText,Settings,Налаштування
 LiteralText,sfx volume,гучн. звук. ефектів
@@ -3998,6 +4004,8 @@ LiteralText,when untrapped,при знешкодженні
 LiteralText,with demolition,знищення
 LiteralText,WON'T EAT,НЕ ЇСТИМЕ
 LiteralText,WORKBENCH MATERIALS,РОБОЧІ МАТЕРІАЛИ
+LiteralText,Workshop ID,
+LiteralText,Workshop ID must be blank or a valid number.,
 LiteralText,World,Світ
 LiteralText,WRONG WAY,НЕ В ТОЙ БІК
 LiteralText,"You are playing as anonymous, please register!","Ви граєте анонімно, будь ласка, зареєструйтеся"

@@ -2045,6 +2045,7 @@ FormatText,{MotionPresentName} {AssetName} with which item?,{MotionPresentName} 
 FormatText,{MotionPresentName} {FeatureName} which direction?,{MotionPresentName} {FeatureName} 哪个方向？
 FormatText,{MotionPresentName} which item on {FeatureName}?,以 {FeatureName} {MotionPresentName} 哪个物品?
 FormatText,{Mount:CharacterName} mounted {Steed:CharacterName},{Mount:CharacterName} 骑上了 {Steed:CharacterName}
+FormatText,{Points} XP,
 FormatText,{Prisoner:CharacterName} {BlockName},{Prisoner:CharacterName} {BlockName}
 FormatText,{QualificationName} cast,{QualificationName} 施咒
 FormatText,{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges},{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges}
@@ -3133,7 +3134,7 @@ LiteralText,actions,行动
 LiteralText,ADD LEVEL,添加楼层
 LiteralText,Add new adventurer,添加新冒险者
 LiteralText,ADJUST,调整
-LiteralText,adjust difficulty,调整难度
+LiteralText,adjust challenge,调整难度
 LiteralText,adventurer,冒险者
 LiteralText,afflict,感染
 LiteralText,AFFLICTED,被感染
@@ -3226,6 +3227,7 @@ LiteralText,CAST SPELLS,施咒
 LiteralText,challenge,挑战性
 LiteralText,CHAMPION,冠军
 LiteralText,Change,更改
+LiteralText,Change note,
 LiteralText,Character,角色
 LiteralText,charged items,已充能物品
 LiteralText,check for updates?,检查更新吗？
@@ -3315,6 +3317,7 @@ LiteralText,DEMOTE,上移
 LiteralText,depth,深度
 LiteralText,Descend,下楼
 LiteralText,DESCEND TO NEXT LEVEL,去往之后的楼层
+LiteralText,Description,
 LiteralText,destination,通往
 LiteralText,destroy,摧毁
 LiteralText,detect,侦测
@@ -3327,7 +3330,6 @@ LiteralText,DIALOGUE,对话
 LiteralText,dialogue?,聊聊天？
 LiteralText,DID NOT RANK,未录入
 LiteralText,diet,食性
-LiteralText,difficulty,难度
 LiteralText,digging,挖掘
 LiteralText,Disable ambient sounds,关闭环境音效
 LiteralText,Disable auto save on transition,关闭楼层转换时自动保存
@@ -3612,6 +3614,7 @@ LiteralText,no allies,没有盟友
 LiteralText,no ambient sounds,无背景音乐
 LiteralText,No appropriate items available,没有合适的物品
 LiteralText,No key,没有钥匙
+LiteralText,no link selected,
 LiteralText,no records found,未找到记录
 LiteralText,no resistances,无抗性
 LiteralText,no talents,无天赋
@@ -3684,6 +3687,8 @@ LiteralText,Pray,祈祷
 LiteralText,preservation,维护
 LiteralText,Press a button to assign it to this command.,在这个快捷键上登录一个命令
 LiteralText,Prevent revenant levels,禁止复仇者楼层
+LiteralText,Preview image,
+LiteralText,Preview image must be less than 1MB.,
 LiteralText,Previous character,上个角色
 LiteralText,prisoner,雕像
 LiteralText,probability,可能性
@@ -3816,6 +3821,7 @@ LiteralText,SELECT ITEM,选择物品
 LiteralText,SELECT MAP,选择地图
 LiteralText,SELECT RESIDENT,选择NPC
 LiteralText,SELECT SQUARE,选择格子
+LiteralText,Select Workshop Preview Image,
 LiteralText,self,自身
 LiteralText,Self menu,角色菜单
 LiteralText,SELL,出售
@@ -3823,7 +3829,7 @@ LiteralText,SELL ALL,出售全部
 LiteralText,SEND,发送
 LiteralText,Send me an email,电邮给开发者
 LiteralText,Services,服务
-LiteralText,SET DIFFICULTY,设置难度
+LiteralText,SET CHALLENGE,设置难度
 LiteralText,set starting location,设置出生点
 LiteralText,Settings,设置
 LiteralText,sfx volume,音效音量
@@ -3998,6 +4004,8 @@ LiteralText,when untrapped,当拆除时
 LiteralText,with demolition,破坏墙壁
 LiteralText,WON'T EAT,不会吃
 LiteralText,WORKBENCH MATERIALS,工作台素材
+LiteralText,Workshop ID,
+LiteralText,Workshop ID must be blank or a valid number.,
 LiteralText,World,世界
 LiteralText,WRONG WAY,错误路线
 LiteralText,"You are playing as anonymous, please register!",你正以匿名进行游戏！请登记！

@@ -167,14 +167,14 @@ namespace Pathos
         A.AnimateObject(ObjectEntity: Entities.animate_object, CorruptProperty: Properties.rage, CorruptDice: 6.d10());
       });
 
-      increase_difficulty = AddTrick("increase difficulty", A =>
+      increase_challenge = AddTrick("increase challenge", A =>
       {
-        A.AdjustDifficulty(+1, Sonics.foreboding);
+        A.AdjustChallenge(+1, Sonics.foreboding);
       });
 
-      overwhelm_difficulty = AddTrick("overwhelm difficulty", A =>
+      overwhelm_challenge = AddTrick("overwhelm challenge", A =>
       {
-        A.AdjustDifficulty(+5, Sonics.foreboding);
+        A.AdjustChallenge(+5, Sonics.foreboding);
       });
 
       sudden_hellscape = AddTrick("sudden hellscape", A =>
@@ -236,6 +236,8 @@ namespace Pathos
         VisitShrineArray[Shrine.Index] = AddTrick("visited " + Shrine.Name, A => A.VisitShrine(Shrine));
 
       Register.Alias(awaken_slumber, "awake character");
+      Register.Alias(increase_challenge, "increase difficulty");
+      Register.Alias(overwhelm_challenge, "overwhelm difficulty");
     }
 #endif
 
@@ -246,8 +248,8 @@ namespace Pathos
     public readonly Trick connecting_portal;
     public readonly Trick connecting_rift;
     public readonly Trick dismissed_illusion;
-    public readonly Trick increase_difficulty;
-    public readonly Trick overwhelm_difficulty;
+    public readonly Trick increase_challenge;
+    public readonly Trick overwhelm_challenge;
     public readonly Trick animated_objects;
     public readonly Trick arriving_bats;
     public readonly Trick calling_guard;

@@ -2045,6 +2045,7 @@ FormatText,{MotionPresentName} {AssetName} with which item?,{AssetName}을(를) 
 FormatText,{MotionPresentName} {FeatureName} which direction?,어느 방향의 {FeatureName}에 {MotionPresentName}할까요?
 FormatText,{MotionPresentName} which item on {FeatureName}?,무엇으로 {FeatureName}에 {MotionPresentName}을(를) 합니까?
 FormatText,{Mount:CharacterName} mounted {Steed:CharacterName},{Mount:CharacterName}이(가) {Steed:CharacterName}위에 탔다.
+FormatText,{Points} XP,
 FormatText,{Prisoner:CharacterName} {BlockName},{Prisoner:CharacterName}(으)로 된 {BlockName}
 FormatText,{QualificationName} cast,{QualificationName} 시전
 FormatText,{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges},{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges}
@@ -3133,7 +3134,7 @@ LiteralText,actions,행동
 LiteralText,ADD LEVEL,레벨 추가
 LiteralText,Add new adventurer,새로운 모험가 추가
 LiteralText,ADJUST,조절
-LiteralText,adjust difficulty,난이도 조절
+LiteralText,adjust challenge,난이도 조절
 LiteralText,adventurer,모험가
 LiteralText,afflict,감염
 LiteralText,AFFLICTED,감염됨
@@ -3226,6 +3227,7 @@ LiteralText,CAST SPELLS,마법 시전
 LiteralText,challenge,도전지수
 LiteralText,CHAMPION,챔피언
 LiteralText,Change,
+LiteralText,Change note,
 LiteralText,Character,캐릭터
 LiteralText,charged items,충전된 아이템
 LiteralText,check for updates?,업데이트를 확인할까요?
@@ -3315,6 +3317,7 @@ LiteralText,DEMOTE,강등
 LiteralText,depth,층
 LiteralText,Descend,
 LiteralText,DESCEND TO NEXT LEVEL,다음 층으로 내려감
+LiteralText,Description,
 LiteralText,destination,목적지
 LiteralText,destroy,파괴
 LiteralText,detect,감지
@@ -3327,7 +3330,6 @@ LiteralText,DIALOGUE,다이얼로그
 LiteralText,dialogue?,다이얼로그?
 LiteralText,DID NOT RANK,순위 안에 들지 못함
 LiteralText,diet,식성
-LiteralText,difficulty,난이도
 LiteralText,digging,굴착
 LiteralText,Disable ambient sounds,앰비언트 사운드 비활성화
 LiteralText,Disable auto save on transition,층 이동시 자동 저장 비활성화
@@ -3612,6 +3614,7 @@ LiteralText,no allies,동료 없음
 LiteralText,no ambient sounds,앰비언트 사운드 없음
 LiteralText,No appropriate items available,적합한 아이템이 없음
 LiteralText,No key,
+LiteralText,no link selected,
 LiteralText,no records found,기록이 없음
 LiteralText,no resistances,저항 없음
 LiteralText,no talents,재능 없음
@@ -3684,6 +3687,8 @@ LiteralText,Pray,기도
 LiteralText,preservation,보존
 LiteralText,Press a button to assign it to this command.,
 LiteralText,Prevent revenant levels,망령 레벨 방지
+LiteralText,Preview image,
+LiteralText,Preview image must be less than 1MB.,
 LiteralText,Previous character,
 LiteralText,prisoner,죄수
 LiteralText,probability,확률
@@ -3816,6 +3821,7 @@ LiteralText,SELECT ITEM,아이템 선택
 LiteralText,SELECT MAP,지도 선택
 LiteralText,SELECT RESIDENT,주민 선택
 LiteralText,SELECT SQUARE,칸 선택
+LiteralText,Select Workshop Preview Image,
 LiteralText,self,스스로
 LiteralText,Self menu,
 LiteralText,SELL,판매
@@ -3823,7 +3829,7 @@ LiteralText,SELL ALL,전부 판매
 LiteralText,SEND,보내기
 LiteralText,Send me an email,이메일을 보내주세요.
 LiteralText,Services,서비스
-LiteralText,SET DIFFICULTY,난이도 설정
+LiteralText,SET CHALLENGE,난이도 설정
 LiteralText,set starting location,시작 지점 설정
 LiteralText,Settings,설정
 LiteralText,sfx volume,효과음
@@ -3998,6 +4004,8 @@ LiteralText,when untrapped,무장해제 시
 LiteralText,with demolition,파괴
 LiteralText,WON'T EAT,먹지 않음
 LiteralText,WORKBENCH MATERIALS,제작 재료
+LiteralText,Workshop ID,
+LiteralText,Workshop ID must be blank or a valid number.,
 LiteralText,World,월드
 LiteralText,WRONG WAY,옳지 않은 길
 LiteralText,"You are playing as anonymous, please register!",익명으로 플레이중입니다. 등록해주세요!

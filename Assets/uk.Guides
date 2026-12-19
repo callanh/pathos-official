@@ -286,9 +286,9 @@
 . There are other magical items and spells that can be used to unlock.; Також є й інші магічні предмети та заклинання, які можна використовувати для відкриття.
 
 # Traps; Пастки
-. Traps have a difficulty rating that reflects the lethality of the device.; Пастки мають рейтинг складності, який відображає летальність пристрою.
-. This difficulty rating is also the minimum dungeon level the trap can be generated.; Ця оцінка складності - це також мінімальний рівень підземелля, який можна створити.
-. The chance to untrap is calculated from the difficulty of the device against your skill and dexterity modifier.; Шанс знешкодити пастку розраховується на основі складності пристрою та вашого модифікатора майстерності й спритності.
+. Traps have a challenge rating that reflects the lethality of the device.; Пастки мають рейтинг складності, який відображає летальність пристрою.
+. This challenge rating is also the minimum dungeon level the trap can be generated.; Ця оцінка складності - це також мінімальний рівень підземелля, який можна створити.
+. The chance to untrap is calculated from the challenge of the device against your skill and dexterity modifier.; Шанс знешкодити пастку розраховується на основі складності пристрою та вашого модифікатора майстерності й спритності.
 . If you have any transients such as fumbling, blindness, stunned, confusion or hallucination, you will find it harder to untrap.; Якщо на вас накладено тимчасовий еффект, такий як незручність, сліпота, приголомшення, сум'яття або галюцинації.
 . Untrapping requires you to move into the square.; Щоб знешкодити пастку потрібно переміститись на клітину з нею.
 . A failure to untrap will cause it to be triggered.; Невдача при спробі знешкодити пастку призведе до її спрацювання.
@@ -375,6 +375,12 @@
 . They will be as tough as you were at full health and may be quite challenging at times.; Вони будуть настільки ж міцними, як ви, коли були при повному стані здоров’я, і часом можуть бути викликом.
 . It is possible to die on a revenant level and your next character may have two revenants to deal with.; Якщо ви помрете на рівні з привидом, то на наступному рівні вам потрібно впоратися з двома привидами.
 . Level 1 will never create a revenant.; На першому рівні привид ніколи не з'явиться.
+
+# Achievements;
+. Achievements are tracked per run and contribute to your fame score.;
+. This following list explains the requirements for unlocking each achievement.;
+/
+` {AchievementName}: {AchievementDescription};
 
 # Fame; Слава
 . Fame is calculated by the following formula.; Слава вираховується за наступною формулою.

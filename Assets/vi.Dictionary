@@ -2045,6 +2045,7 @@ FormatText,{MotionPresentName} {AssetName} with which item?,{MotionPresentName} 
 FormatText,{MotionPresentName} {FeatureName} which direction?,{MotionPresentName} {FeatureName} ở hướng nào?
 FormatText,{MotionPresentName} which item on {FeatureName}?,{MotionPresentName} vật phẩm nào lên {FeatureName}?
 FormatText,{Mount:CharacterName} mounted {Steed:CharacterName},{Mount:CharacterName} đã cưỡi {Steed:CharacterName}}
+FormatText,{Points} XP,
 FormatText,{Prisoner:CharacterName} {BlockName},{Prisoner:CharacterName} {BlockName}
 FormatText,{QualificationName} cast,{QualificationName} niệm phép
 FormatText,{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges},{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges}
@@ -3133,7 +3134,7 @@ LiteralText,actions,các hành động
 LiteralText,ADD LEVEL,THÊM CẤP ĐỘ
 LiteralText,Add new adventurer,Thêm nhà thám hiểm mới
 LiteralText,ADJUST,CHỈNH SỬA
-LiteralText,adjust difficulty,chỉnh độ khó
+LiteralText,adjust challenge,chỉnh độ khó
 LiteralText,adventurer,mạo hiểm giả
 LiteralText,afflict,ảnh hưởng
 LiteralText,AFFLICTED,BỊNHIỄM BỆNH
@@ -3226,6 +3227,7 @@ LiteralText,CAST SPELLS,NIỆM PHÉP
 LiteralText,challenge,thử thách
 LiteralText,CHAMPION,NHÀ VÔ ĐỊCH
 LiteralText,Change,
+LiteralText,Change note,
 LiteralText,Character,Nhân vật
 LiteralText,charged items,vật phẩm nạp đầy
 LiteralText,check for updates?,tìm các cập nhật?
@@ -3315,6 +3317,7 @@ LiteralText,DEMOTE,GIÁNG CẤP
 LiteralText,depth,tầng
 LiteralText,Descend,
 LiteralText,DESCEND TO NEXT LEVEL,ĐI XUỐNG TẦNG TIẾP THEO
+LiteralText,Description,
 LiteralText,destination,đích đến
 LiteralText,destroy,phá hủy
 LiteralText,detect,phát hiện
@@ -3327,7 +3330,6 @@ LiteralText,DIALOGUE,LỜI THOẠI
 LiteralText,dialogue?,Lời thoại?
 LiteralText,DID NOT RANK,KHÔNG XẾP HẠNG
 LiteralText,diet,chế độ ăn
-LiteralText,difficulty,độ khó
 LiteralText,digging,đào
 LiteralText,Disable ambient sounds,tắt âm thanh từ môi trường
 LiteralText,Disable auto save on transition,tắt tự động lưu khi chuyển màn
@@ -3612,6 +3614,7 @@ LiteralText,no allies,không đồng minh
 LiteralText,no ambient sounds,không âm thanh môi trường
 LiteralText,No appropriate items available,không có vật phẩm nào phù hợp
 LiteralText,No key,
+LiteralText,no link selected,
 LiteralText,no records found,không tìm thấy kết quả
 LiteralText,no resistances,không đề kháng
 LiteralText,no talents,không tài năng
@@ -3684,6 +3687,8 @@ LiteralText,Pray,Cầu nguyện
 LiteralText,preservation,quan sát
 LiteralText,Press a button to assign it to this command.,
 LiteralText,Prevent revenant levels,loại bỏ những tầng có bóng ma cũ
+LiteralText,Preview image,
+LiteralText,Preview image must be less than 1MB.,
 LiteralText,Previous character,
 LiteralText,prisoner,tù nhân
 LiteralText,probability,khả năng
@@ -3816,6 +3821,7 @@ LiteralText,SELECT ITEM,CHỌN VẬT PHẨM
 LiteralText,SELECT MAP,CHỌN BẢN ĐỒ
 LiteralText,SELECT RESIDENT,CHỌN DÂN CƯ
 LiteralText,SELECT SQUARE,CHỌN Ô
+LiteralText,Select Workshop Preview Image,
 LiteralText,self,bản thân
 LiteralText,Self menu,
 LiteralText,SELL,BÁN
@@ -3823,7 +3829,7 @@ LiteralText,SELL ALL,BÁN TẤT CẢ
 LiteralText,SEND,GỬI
 LiteralText,Send me an email,Gửi cho tôi email
 LiteralText,Services,Dịch vụ
-LiteralText,SET DIFFICULTY,CHỌN ĐỘ KHÓ
+LiteralText,SET CHALLENGE,CHỌN ĐỘ KHÓ
 LiteralText,set starting location,CHỌN NƠI BẮT ĐẦU
 LiteralText,Settings,Cài đặt
 LiteralText,sfx volume,âm thanh hiệu ứng
@@ -3998,6 +4004,8 @@ LiteralText,when untrapped,khi tháo bẫy
 LiteralText,with demolition,sự phá hủy
 LiteralText,WON'T EAT,KHÔNG ĂN
 LiteralText,WORKBENCH MATERIALS,VẬT LIỆU CHẾ TẠO
+LiteralText,Workshop ID,
+LiteralText,Workshop ID must be blank or a valid number.,
 LiteralText,World,Thế giới
 LiteralText,WRONG WAY,NHẦM HƯỚNG
 LiteralText,"You are playing as anonymous, please register!","Bạn đang chơi với tư cách là ẩn danh, xin vui lòng đăng ký!"

@@ -2045,6 +2045,7 @@ FormatText,{MotionPresentName} {AssetName} with which item?,{MotionPresentName} 
 FormatText,{MotionPresentName} {FeatureName} which direction?,{MotionPresentName} {FeatureName} dans quelle direction ?
 FormatText,{MotionPresentName} which item on {FeatureName}?,{MotionPresentName} quel objet sur {FeatureName} ?
 FormatText,{Mount:CharacterName} mounted {Steed:CharacterName},{Mount:CharacterName} monté {Steed:CharacterName}
+FormatText,{Points} XP,
 FormatText,{Prisoner:CharacterName} {BlockName},{Prisoner:CharacterName} {BlockName}
 FormatText,{QualificationName} cast,{QualificationName} lancer
 FormatText,{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges},{Quantity} {CharacterName} {Enchantment} {ItemName} {ContainerQualifier} {SanctityName} {Charges}
@@ -3133,7 +3134,7 @@ LiteralText,actions,actions
 LiteralText,ADD LEVEL,AJOUTER UN NIVEAU
 LiteralText,Add new adventurer,Ajouter un nouvel aventurier
 LiteralText,ADJUST,RÉGLER
-LiteralText,adjust difficulty,ajuster la difficulté
+LiteralText,adjust challenge,ajuster la difficulté
 LiteralText,adventurer,aventurier
 LiteralText,afflict,afflige
 LiteralText,AFFLICTED,MALADE
@@ -3226,6 +3227,7 @@ LiteralText,CAST SPELLS,LANCER SORTILÈGES
 LiteralText,challenge,défi
 LiteralText,CHAMPION,CHAMPION
 LiteralText,Change,
+LiteralText,Change note,
 LiteralText,Character,Personnage
 LiteralText,charged items,objets chargés
 LiteralText,check for updates?,vérifier les mises à jour ?
@@ -3315,6 +3317,7 @@ LiteralText,DEMOTE,RÉTROGRADER
 LiteralText,depth,profondeur
 LiteralText,Descend,
 LiteralText,DESCEND TO NEXT LEVEL,DESCENDRE AU NIVEAU SUIVANT
+LiteralText,Description,
 LiteralText,destination,destination
 LiteralText,destroy,détruire
 LiteralText,detect,détection
@@ -3327,7 +3330,6 @@ LiteralText,DIALOGUE,DIALOGUE
 LiteralText,dialogue?,dialogue?
 LiteralText,DID NOT RANK,NON CLASSÉ
 LiteralText,diet,régime alimentaire
-LiteralText,difficulty,difficulté
 LiteralText,digging,forage
 LiteralText,Disable ambient sounds,désactiver les sons ambiants
 LiteralText,Disable auto save on transition,Désactiver l'enregistrement automatique lors de la transition
@@ -3612,6 +3614,7 @@ LiteralText,no allies,pas d'alliés
 LiteralText,no ambient sounds,pas de son d'ambiance
 LiteralText,No appropriate items available,Pas d'objet approprié disponible
 LiteralText,No key,
+LiteralText,no link selected,
 LiteralText,no records found,aucun enregistrement trouvé
 LiteralText,no resistances,pas de résistances
 LiteralText,no talents,pas de talent
@@ -3684,6 +3687,8 @@ LiteralText,Pray,Prier
 LiteralText,preservation,préservation
 LiteralText,Press a button to assign it to this command.,
 LiteralText,Prevent revenant levels,retirer les revenants des niveaux
+LiteralText,Preview image,
+LiteralText,Preview image must be less than 1MB.,
 LiteralText,Previous character,
 LiteralText,prisoner,prisonnier
 LiteralText,probability,probabilité
@@ -3816,6 +3821,7 @@ LiteralText,SELECT ITEM,SÉLECTIONNER L'OBJET
 LiteralText,SELECT MAP,SÉLECTIONNER LA CARTE
 LiteralText,SELECT RESIDENT,SÉLECTIONNER RÉSIDENT
 LiteralText,SELECT SQUARE,SÉLECTIONNER CASE
+LiteralText,Select Workshop Preview Image,
 LiteralText,self,soi-même
 LiteralText,Self menu,
 LiteralText,SELL,VENDRE
@@ -3823,7 +3829,7 @@ LiteralText,SELL ALL,VENDRE TOUT
 LiteralText,SEND,ENVOYER
 LiteralText,Send me an email,Envoyez-moi un email
 LiteralText,Services,Services
-LiteralText,SET DIFFICULTY,CHOISIR LA DIFFICULTÉ
+LiteralText,SET CHALLENGE,CHOISIR LA DIFFICULTÉ
 LiteralText,set starting location,choisir le point de départ
 LiteralText,Settings,Paramètres
 LiteralText,sfx volume,volume des sfx
@@ -3998,6 +4004,8 @@ LiteralText,when untrapped,quand désarmé
 LiteralText,with demolition,destruction
 LiteralText,WON'T EAT,NE MANGERA PAS
 LiteralText,WORKBENCH MATERIALS,MATÉRIAUX DE TABLE DE TRAVAIL
+LiteralText,Workshop ID,
+LiteralText,Workshop ID must be blank or a valid number.,
 LiteralText,World,Monde
 LiteralText,WRONG WAY,MAUVAISE ROUTE
 LiteralText,"You are playing as anonymous, please register!","Vous jouez en anonyme, veuillez vous enregistrer !"

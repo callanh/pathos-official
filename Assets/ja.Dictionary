@@ -2045,6 +2045,7 @@ FormatText,{MotionPresentName} {AssetName} with which item?,どのアイテム�
 FormatText,{MotionPresentName} {FeatureName} which direction?,どの方向に{FeatureName}を{MotionPresentName}？
 FormatText,{MotionPresentName} which item on {FeatureName}?,どのアイテムを{FeatureName}で{MotionPresentName}？
 FormatText,{Mount:CharacterName} mounted {Steed:CharacterName},{Mount:CharacterName}は{Steed:CharacterName}に騎乗した
+FormatText,{Points} XP,
 FormatText,{Prisoner:CharacterName} {BlockName},{Prisoner:CharacterName}の{BlockName}
 FormatText,{QualificationName} cast,{QualificationName}による使用
 FormatText,{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges},{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges}
@@ -3133,7 +3134,7 @@ LiteralText,actions,行動回数
 LiteralText,ADD LEVEL,階層追加
 LiteralText,Add new adventurer,新たに冒険者を追加する
 LiteralText,ADJUST,調整
-LiteralText,adjust difficulty,難易度が変動
+LiteralText,adjust challenge,難易度が変動
 LiteralText,adventurer,冒険者
 LiteralText,afflict,災難
 LiteralText,AFFLICTED,災難に苛まれている
@@ -3226,6 +3227,7 @@ LiteralText,CAST SPELLS,呪文
 LiteralText,challenge,チャレンジ
 LiteralText,CHAMPION,チャンピオン
 LiteralText,Change,変更
+LiteralText,Change note,
 LiteralText,Character,キャラクター
 LiteralText,charged items,使用回数があるアイテム
 LiteralText,check for updates?,アップデートを確認しますか？
@@ -3315,6 +3317,7 @@ LiteralText,DEMOTE,降格
 LiteralText,depth,到達階数
 LiteralText,Descend,階段を下りる
 LiteralText,DESCEND TO NEXT LEVEL,1つ下の階に降りる
+LiteralText,Description,
 LiteralText,destination,目的地
 LiteralText,destroy,破壊する
 LiteralText,detect,探知
@@ -3327,7 +3330,6 @@ LiteralText,DIALOGUE,会話
 LiteralText,dialogue?,会話?
 LiteralText,DID NOT RANK,ランク入りしていません
 LiteralText,diet,食性
-LiteralText,difficulty,困難
 LiteralText,digging,掘削
 LiteralText,Disable ambient sounds,環境音を無効化
 LiteralText,Disable auto save on transition,階層移動時のオートセーブを無効化
@@ -3612,6 +3614,7 @@ LiteralText,no allies,仲間がいない
 LiteralText,no ambient sounds,環境音無し
 LiteralText,No appropriate items available,適したアイテムが無い
 LiteralText,No key,設定なし
+LiteralText,no link selected,
 LiteralText,no records found,記録がありません
 LiteralText,no resistances,耐性がない
 LiteralText,no talents,性質がない
@@ -3684,6 +3687,8 @@ LiteralText,Pray,祈る
 LiteralText,preservation,保存
 LiteralText,Press a button to assign it to this command.,この操作に割り当てるボタンを押してください。
 LiteralText,Prevent revenant levels,黄泉帰りのプレイヤーを出さない
+LiteralText,Preview image,
+LiteralText,Preview image must be less than 1MB.,
 LiteralText,Previous character,前のキャラクター
 LiteralText,prisoner,囚人
 LiteralText,probability,確率
@@ -3816,6 +3821,7 @@ LiteralText,SELECT ITEM,アイテムを選択
 LiteralText,SELECT MAP,マップを選択
 LiteralText,SELECT RESIDENT,住人を選択
 LiteralText,SELECT SQUARE,マスを選択
+LiteralText,Select Workshop Preview Image,
 LiteralText,self,自らの行い
 LiteralText,Self menu,キャラメニュー
 LiteralText,SELL,売る
@@ -3823,7 +3829,7 @@ LiteralText,SELL ALL,全て売る
 LiteralText,SEND,送信する
 LiteralText,Send me an email,Eメールを送る
 LiteralText,Services,サービス
-LiteralText,SET DIFFICULTY,難易度を設定
+LiteralText,SET CHALLENGE,難易度を設定
 LiteralText,set starting location,開始地点を選択
 LiteralText,Settings,設定
 LiteralText,sfx volume,効果音のボリューム
@@ -3998,6 +4004,8 @@ LiteralText,when untrapped,解除された時
 LiteralText,with demolition,破壊された場合
 LiteralText,WON'T EAT,食べないで
 LiteralText,WORKBENCH MATERIALS,この作業台にある材料
+LiteralText,Workshop ID,
+LiteralText,Workshop ID must be blank or a valid number.,
 LiteralText,World,世界
 LiteralText,WRONG WAY,逆方向
 LiteralText,"You are playing as anonymous, please register!",あなたの名前を登録し、名誉の殿堂にその名を刻みましょう！

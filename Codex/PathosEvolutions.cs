@@ -70,15 +70,15 @@ namespace Pathos
           Debug.Assert(Adult.Level > Young.Level, Adult.Name);
           Debug.Assert(Ancient.Level > Adult.Level, Ancient.Name);
 
-          // difficulty.
-          Debug.Assert(Young.Difficulty > Baby.Difficulty, Young.Name);
-          Debug.Assert(Adult.Difficulty > Young.Difficulty, Adult.Name);
-          Debug.Assert(Ancient.Difficulty > Adult.Difficulty, Ancient.Name);
-
-          // Challenge.
+          // challenge.
           Debug.Assert(Young.Challenge > Baby.Challenge, Young.Name);
           Debug.Assert(Adult.Challenge > Young.Challenge, Adult.Name);
           Debug.Assert(Ancient.Challenge > Adult.Challenge, Ancient.Name);
+
+          // Challenge.
+          Debug.Assert(Young.RewardXP > Baby.RewardXP, Young.Name);
+          Debug.Assert(Adult.RewardXP > Young.RewardXP, Adult.Name);
+          Debug.Assert(Ancient.RewardXP > Adult.RewardXP, Ancient.Name);
 
           // young needs a breath attack.
           Debug.Assert(Young.Attacks.Any(A => A.Type == Codex.AttackTypes.breath), Young.Name);

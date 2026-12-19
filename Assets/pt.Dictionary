@@ -2045,6 +2045,7 @@ FormatText,{MotionPresentName} {AssetName} with which item?,{MotionPresentName} 
 FormatText,{MotionPresentName} {FeatureName} which direction?,{MotionPresentName} {FeatureName} em que direção?
 FormatText,{MotionPresentName} which item on {FeatureName}?,{MotionPresentName} que item no {FeatureName}?
 FormatText,{Mount:CharacterName} mounted {Steed:CharacterName},{Mount:CharacterName} montou em {Steed:CharacterName}
+FormatText,{Points} XP,
 FormatText,{Prisoner:CharacterName} {BlockName},{Prisoner:CharacterName} {BlockName}
 FormatText,{QualificationName} cast,{QualificationName} lançar
 FormatText,{Quantity} {SanctityName} {CharacterName} {Enchantment} {ContainerQualifier} {ItemName} {Charges},{Quantity} {Enchantment} <{ItemName}|{CharacterName} {SanctityName} {ContainerQualifier}> {Charges}
@@ -3133,7 +3134,7 @@ LiteralText,actions,ações
 LiteralText,ADD LEVEL,ADICIONAR NÍVEL
 LiteralText,Add new adventurer,Adicionar aventureiro
 LiteralText,ADJUST,AJUSTES
-LiteralText,adjust difficulty,ajustar dificuldade
+LiteralText,adjust challenge,ajustar dificuldade
 LiteralText,adventurer,aventureiro
 LiteralText,afflict,afligir
 LiteralText,AFFLICTED,AFLIGIDO
@@ -3226,6 +3227,7 @@ LiteralText,CAST SPELLS,LANÇAR FEITIÇOS
 LiteralText,challenge,desafio
 LiteralText,CHAMPION,CAMPEÃO
 LiteralText,Change,
+LiteralText,Change note,
 LiteralText,Character,Personagem
 LiteralText,charged items,itens com cargas
 LiteralText,check for updates?,checar atualizações?
@@ -3315,6 +3317,7 @@ LiteralText,DEMOTE,DEMOVER
 LiteralText,depth,profundeza
 LiteralText,Descend,
 LiteralText,DESCEND TO NEXT LEVEL,DESCER PARA O PRÓXIMO ANDAR
+LiteralText,Description,
 LiteralText,destination,destino
 LiteralText,destroy,destruir
 LiteralText,detect,detectar
@@ -3327,7 +3330,6 @@ LiteralText,DIALOGUE,DIÁLOGO
 LiteralText,dialogue?,diálogo?
 LiteralText,DID NOT RANK,VOCÊ NÃO RANQUEOU NO
 LiteralText,diet,dieta
-LiteralText,difficulty,dificuldade
 LiteralText,digging,cavar
 LiteralText,Disable ambient sounds,desabilitar som ambiente
 LiteralText,Disable auto save on transition,Desabilitar salvamento nas transições
@@ -3612,6 +3614,7 @@ LiteralText,no allies,sem aliados
 LiteralText,no ambient sounds,sem sons ambientes
 LiteralText,No appropriate items available,Sem itens apropriados disponíveis
 LiteralText,No key,
+LiteralText,no link selected,
 LiteralText,no records found,nenhum registro encontrado
 LiteralText,no resistances,sem resistências
 LiteralText,no talents,sem talentos
@@ -3684,6 +3687,8 @@ LiteralText,Pray,Orar
 LiteralText,preservation,preservação
 LiteralText,Press a button to assign it to this command.,
 LiteralText,Prevent revenant levels,desabilitar fantasmas de personagem
+LiteralText,Preview image,
+LiteralText,Preview image must be less than 1MB.,
 LiteralText,Previous character,
 LiteralText,prisoner,prisioneiro
 LiteralText,probability,probabilidade
@@ -3816,6 +3821,7 @@ LiteralText,SELECT ITEM,SELECIONAR ITEM
 LiteralText,SELECT MAP,SELECIONAR MAPA
 LiteralText,SELECT RESIDENT,SELECIONAR RESIDENTE
 LiteralText,SELECT SQUARE,SELECIONAR QUADRADO
+LiteralText,Select Workshop Preview Image,
 LiteralText,self,si
 LiteralText,Self menu,
 LiteralText,SELL,VENDER
@@ -3823,7 +3829,7 @@ LiteralText,SELL ALL,VENDER TUDO
 LiteralText,SEND,ENVIAR
 LiteralText,Send me an email,Envie-me um email
 LiteralText,Services,Serviços
-LiteralText,SET DIFFICULTY,DEFINIR DIFICULDADE
+LiteralText,SET CHALLENGE,DEFINIR DIFICULDADE
 LiteralText,set starting location,definir localização inicial
 LiteralText,Settings,Configurações
 LiteralText,sfx volume,volume dos efeitos
@@ -3998,6 +4004,8 @@ LiteralText,when untrapped,quando desarmado
 LiteralText,with demolition,destruição
 LiteralText,WON'T EAT,NÃO COMERÁ
 LiteralText,WORKBENCH MATERIALS,MATERIAIS DE BANCADA
+LiteralText,Workshop ID,
+LiteralText,Workshop ID must be blank or a valid number.,
 LiteralText,World,Mundo
 LiteralText,WRONG WAY,CAMINHO ERRADO
 LiteralText,"You are playing as anonymous, please register!","Você está jogando como anônimo, por favor registre-se!"

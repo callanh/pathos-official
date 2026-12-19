@@ -41,9 +41,9 @@
 - $Telekinesis$ | telekinesis in a direction; $Telekinesis$ | telequinesia en una dirección
 - $Polymorph$ | polymorph at will; $Polymorph$ | polimorfismo a voluntad
 - $Tunnel$ | toggle tunnelling mode; $Tunnel$ | activar/desactivar modo excavación
-- $Attack$ | attack in a direction;
-- $Eat$ | eat food;
-- $Throw$ | throw an item;
+- $Attack$ | attack in a direction; $Attack$ | atacar en una dirección
+- $Eat$ | eat food; $Eat$ | comer
+- $Throw$ | throw an item; $Throw$ | arrojar un objeto
 - $Vanity$ | open vanity panel;
 - $Menu$ | open side menu; $Menu$ | abrir menú lateral
 - $QuickSave$ | quick save; $QuickSave$ | guardado rápido de partida
@@ -54,9 +54,9 @@
 - $ActionReuse$ | re-use last item; $ActionReuse$ | reutilizar el último ítem usado
 - $ActionReequip$ | re-equip last item; $ActionReequip$ | reequipar último ítem cambiado
 - $ActionRecast$ | re-cast last spell; $ActionRecast$ | volver a usar el último hechizo usado
-- $ActionReact$ | re-act last action;
-- $NavigateDown$ | navigate to the way down;
-- $NavigateUp$ | navigate to the way up;
+- $ActionReact$ | re-act last action; $ActionReact$ | rehacer la acción anterior
+- $NavigateDown$ | navigate to the way down; $NavigateDown$ | ir al piso inferior
+- $NavigateUp$ | navigate to the way up; $NavigateUp$ | ir al piso superior
 - $SwitchUp$ | switch to previous character; $SwitchUp$ | cambiar al personaje anterior
 - $SwitchDown$ | switch to next character; $SwitchDown$ | cambir al personaje siguiente
 - $QuickSlot1$,$QuickSlot2$,$QuickSlot3$,$QuickSlot4$,$QuickSlot5$ | left quick actions (change action using shift + number); $QuickSlot1$,$QuickSlot2$,$QuickSlot3$,$QuickSlot4$,$QuickSlot5$ | acciones rápidas izquierdas (cambiar acción usando shift + número)
@@ -286,9 +286,9 @@
 . There are other magical items and spells that can be used to unlock.; Hay otros objetos mágicos y hechizos que se pueden usar para desbloquear las cerraduras.
 
 # Traps; Trampas
-. Traps have a difficulty rating that reflects the lethality of the device.; Las trampas tienen una clasificación de dificultad que refleja la letalidad del dispositivo.
-. This difficulty rating is also the minimum dungeon level the trap can be generated.; El nivel de dificultad es también el nivel mínimo de mazmorra en el que se puede generar la trampa.
-. The chance to untrap is calculated from the difficulty of the device against your skill and dexterity modifier.; La posibilidad de desarmar una trampa se calcula a partir de la dificultad del dispositivo contra tu habilidad y modificador de destreza.
+. Traps have a challenge rating that reflects the lethality of the device.; Las trampas tienen una clasificación de dificultad que refleja la letalidad del dispositivo.
+. This challenge rating is also the minimum dungeon level the trap can be generated.; El nivel de dificultad es también el nivel mínimo de mazmorra en el que se puede generar la trampa.
+. The chance to untrap is calculated from the challenge of the device against your skill and dexterity modifier.; La posibilidad de desarmar una trampa se calcula a partir de la dificultad del dispositivo contra tu habilidad y modificador de destreza.
 . If you have any transients such as fumbling, blindness, stunned, confusion or hallucination, you will find it harder to untrap.; Si tienes males transitorios como torpeza, ceguera, aturdimiento, confusión o alucinación, te será más difícil desarmar una trampa.
 . Untrapping requires you to move into the square.; Desarmar una trampa requiere que te muevas a ese cuadro donde está dicha trampa.
 . A failure to untrap will cause it to be triggered.; Si la trampa no se desarma, se activa.
@@ -376,6 +376,12 @@
 . It is possible to die on a revenant level and your next character may have two revenants to deal with.; Es posible morir en un nivel donde hay apariciones y si juegas de nuevo puede que hayan dos apariciones con las que lidiar.
 . Level 1 will never create a revenant.; En el nivel 1 nunca se creará una aparición.
 
+# Achievements;
+. Achievements are tracked per run and contribute to your fame score.;
+. This following list explains the requirements for unlocking each achievement.;
+/
+` {AchievementName}: {AchievementDescription};
+
 # Fame; Fama
 . Fame is calculated by the following formula.; La fama se calcula con la siguiente fórmula.
 /
@@ -394,7 +400,7 @@
 ` + Adjusted Abilities x {Multiplier}; + Atributos x {Multiplier}
 ` + Acquired Talents x {Multiplier}; + Talentos x {Multiplier}
 ` + Gained Resistances x {Multiplier}; + Resistencias x {Multiplier}
-` + Achievements² x {Multiplier};
+` + Achievements² x {Multiplier}; + Logros² x {Multijugador}
 ` + Total Inventory Worth (in gold); + Valor total del inventario (en piezas de oro)
 /
 . The total inventory worth is capped so cannot exceed the rest of the score.; El valor total del inventario está limitado de manera que no exceda el resto de la puntuación.

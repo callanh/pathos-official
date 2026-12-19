@@ -286,9 +286,9 @@
 . There are other magical items and spells that can be used to unlock.;
 
 # Traps;
-. Traps have a difficulty rating that reflects the lethality of the device.;
-. This difficulty rating is also the minimum dungeon level the trap can be generated.;
-. The chance to untrap is calculated from the difficulty of the device against your skill and dexterity modifier.;
+. Traps have a challenge rating that reflects the lethality of the device.;
+. This challenge rating is also the minimum dungeon level the trap can be generated.;
+. The chance to untrap is calculated from the challenge of the device against your skill and dexterity modifier.;
 . If you have any transients such as fumbling, blindness, stunned, confusion or hallucination, you will find it harder to untrap.;
 . Untrapping requires you to move into the square.;
 . A failure to untrap will cause it to be triggered.;
@@ -375,6 +375,12 @@
 . They will be as tough as you were at full health and may be quite challenging at times.;
 . It is possible to die on a revenant level and your next character may have two revenants to deal with.;
 . Level 1 will never create a revenant.;
+
+# Achievements;
+. Achievements are tracked per run and contribute to your fame score.;
+. This following list explains the requirements for unlocking each achievement.;
+/
+` {AchievementName}: {AchievementDescription};
 
 # Fame;
 . Fame is calculated by the following formula.;

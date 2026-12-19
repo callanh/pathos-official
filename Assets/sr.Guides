@@ -286,9 +286,9 @@
 . There are other magical items and spells that can be used to unlock.; Postoje i drugi magični predmeti i čarolije koje se mogu koristiti za otključavanje.
 
 # Traps; Zamke
-. Traps have a difficulty rating that reflects the lethality of the device.; Zamke imaju ocenu težine koja odražava smrtonosnost uređaja.
-. This difficulty rating is also the minimum dungeon level the trap can be generated.; Ova ocena težine je takođe minimalni nivo tamnice koji zamka može da se generiše.
-. The chance to untrap is calculated from the difficulty of the device against your skill and dexterity modifier.; Šansa da se oslobodite se izračunava na osnovu težine uređaja u odnosu na modifikator vaše veštine i spretnosti.
+. Traps have a challenge rating that reflects the lethality of the device.; Zamke imaju ocenu težine koja odražava smrtonosnost uređaja.
+. This challenge rating is also the minimum dungeon level the trap can be generated.; Ova ocena težine je takođe minimalni nivo tamnice koji zamka može da se generiše.
+. The chance to untrap is calculated from the challenge of the device against your skill and dexterity modifier.; Šansa da se oslobodite se izračunava na osnovu težine uređaja u odnosu na modifikator vaše veštine i spretnosti.
 . If you have any transients such as fumbling, blindness, stunned, confusion or hallucination, you will find it harder to untrap.; Ako imate bilo kakve prolazne pojave kao što su petljanje, slepilo, omamljenost, zbunjenost ili halucinacije, biće vam teže da ih oslobodite.
 . Untrapping requires you to move into the square.; Uklanjanje zamki zahteva da se pomerite u kvadrat.
 . A failure to untrap will cause it to be triggered.; Neuspeh u otklanjanju zamke će dovesti do toga da se pokrene.
@@ -375,6 +375,12 @@
 . They will be as tough as you were at full health and may be quite challenging at times.; Biće teški kao što ste bili u punom zdravlju i ponekad mogu biti prilično izazovni.
 . It is possible to die on a revenant level and your next character may have two revenants to deal with.; Moguće je umreti na nivou revenanta i vaš sledeći lik može imati dva revenanta sa kojima će se nositi.
 . Level 1 will never create a revenant.; Nivo 1 nikada neće stvoriti revenanta.
+
+# Achievements;
+. Achievements are tracked per run and contribute to your fame score.;
+. This following list explains the requirements for unlocking each achievement.;
+/
+` {AchievementName}: {AchievementDescription};
 
 # Fame; Slava
 . Fame is calculated by the following formula.; Slava se izračunava po sledećoj formuli.

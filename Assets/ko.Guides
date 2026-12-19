@@ -286,9 +286,9 @@
 . There are other magical items and spells that can be used to unlock.; 잠금 해제에 사용할 수 있는 마법 아이템이나 주문도 있습니다.
 
 # Traps; 함정
-. Traps have a difficulty rating that reflects the lethality of the device.; 함정은 그 위험도를 반영하는 난이도 등급이 있습니다.
-. This difficulty rating is also the minimum dungeon level the trap can be generated.; 이 난이도 등급은 함정이 생길 수 있는 던전의 최소 층을 의미합니다.
-. The chance to untrap is calculated from the difficulty of the device against your skill and dexterity modifier.; 함정 해제의 확률은 장치의 난이도 대비 당신의 숙련도와 민첩 보정치로 계산됩니다.
+. Traps have a challenge rating that reflects the lethality of the device.; 함정은 그 위험도를 반영하는 난이도 등급이 있습니다.
+. This challenge rating is also the minimum dungeon level the trap can be generated.; 이 난이도 등급은 함정이 생길 수 있는 던전의 최소 층을 의미합니다.
+. The chance to untrap is calculated from the challenge of the device against your skill and dexterity modifier.; 함정 해제의 확률은 장치의 난이도 대비 당신의 숙련도와 민첩 보정치로 계산됩니다.
 . If you have any transients such as fumbling, blindness, stunned, confusion or hallucination, you will find it harder to untrap.; 만약 실수, 실명, 스턴, 혼란, 환각 등 상태이상에 걸려 있으면, 함정 해제가 더욱 어렵게 됩니다.
 . Untrapping requires you to move into the square.; 함정 해제 행동을 위해서는 해당 함정 위로 움직여야만 합니다.
 . A failure to untrap will cause it to be triggered.; 함정 해제에 실패하면 해당 함정을 발동시킵니다.
@@ -375,6 +375,12 @@
 . They will be as tough as you were at full health and may be quite challenging at times.; 이 망령들은 이전 당신의 최대 체력으로 경우에 따라서 꽤 까다로울 수 있습니다.
 . It is possible to die on a revenant level and your next character may have two revenants to deal with.; 망령이 있는 층에서 죽게 되면 다음 캐릭터가 두 명의 망령과 만날 가능성도 있습니다.
 . Level 1 will never create a revenant.; 1층에서는 망령이 생성되지 않습니다.
+
+# Achievements;
+. Achievements are tracked per run and contribute to your fame score.;
+. This following list explains the requirements for unlocking each achievement.;
+/
+` {AchievementName}: {AchievementDescription};
 
 # Fame; 명성
 . Fame is calculated by the following formula.; 명성은 아래의 공식에 따라 계산됩니다.

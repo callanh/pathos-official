@@ -203,8 +203,8 @@ namespace Pathos
       ];
 
 #if DEBUG
-      //for (var Difficulty = 1; Difficulty <= 40; Difficulty++)
-      //  Debug.WriteLine($"Occupy {Difficulty:D2} = " + GetOccupy(Difficulty).Select(O => O.Kind.Name).OrderBy().AsSeparatedText(", "));
+      //for (var Challenge = 1; Challenge <= 40; Challenge++)
+      //  Debug.WriteLine($"Occupy {Challenge:D2} = " + GetOccupy(Challenge).Select(O => O.Kind.Name).OrderBy().AsSeparatedText(", "));
 #endif
 
       this.CornerList =
@@ -444,8 +444,8 @@ namespace Pathos
         Debug.Assert(Section.Critical, "Non-critical sections are not yet implemented.");
 
         // somewhat of a hack so that the generation methods always work correctly (eg. tins, eggs).
-        OverlandMap.SetDifficulty(Section.MaximumDifficulty);
-        UndergroundMap.SetDifficulty(Section.MaximumDifficulty);
+        OverlandMap.SetChallenge(Section.MaximumChallenge);
+        UndergroundMap.SetChallenge(Section.MaximumChallenge);
         try
         {
           CriticalList[Section.Distance % CriticalList.Length](Section);
@@ -477,8 +477,8 @@ namespace Pathos
         }
         finally
         {
-          UndergroundMap.SetDifficulty(0);
-          OverlandMap.SetDifficulty(0);
+          UndergroundMap.SetChallenge(0);
+          OverlandMap.SetChallenge(0);
         }
       }
 
@@ -531,7 +531,7 @@ namespace Pathos
       foreach (var Map in Generator.Adventure.World.Maps)
         Generator.DormantCharacters(Map);
 
-      // apply area difficulty based on distance from starting section.
+      // apply area challenge based on distance from starting section.
       foreach (var Section in OpusDesign.Sections)
       {
         foreach (var Map in new[] { OverlandMap, UndergroundMap })
@@ -541,11 +541,11 @@ namespace Pathos
           if (Section.Distance == 0)
           {
             Area.SetSpawnRestricted(true);
-            Area.SetDifficulty(1); // zero difficulty means it scales to the player's level.
+            Area.SetChallenge(1); // zero challenge means it scales to the player's level.
           }
-          else if (Area.Difficulty == 0 || Area.Difficulty > Section.Distance)
+          else if (Area.Challenge == 0 || Area.Challenge > Section.Distance)
           {
-            Area.SetDifficulty(Section.Distance);
+            Area.SetChallenge(Section.Distance);
           }
 
           foreach (var Square in Map.GetSquares(Section.Region))
@@ -561,7 +561,7 @@ namespace Pathos
 
 #if DEBUG
       foreach (var OverlandArea in OverlandMap.Areas)
-        Debug.Assert(OverlandArea.Difficulty != 0, $"Overland Area '{OverlandArea.Name}' must have an assigned difficulty.");
+        Debug.Assert(OverlandArea.Challenge != 0, $"Overland Area '{OverlandArea.Name}' must have an assigned challenge.");
 
       foreach (var UniqueEntity in Codex.Entities.List.Where(E => E.IsUnique).Except(UniqueEntityList))
         Debug.WriteLine($"{UniqueEntity.Name} was not considered in this epic module.");
@@ -703,7 +703,7 @@ namespace Pathos
         // mimics should not be directly adjacent to the merchant or any other character.
         var MimicSquare = SquareList.Where(S => Generator.CanPlaceCharacter(S) && S.GetAdjacentSquares().All(A => A.Character == null)).GetRandomOrNull();
         if (MimicSquare != null)
-          Generator.PlaceCharacter(MimicSquare, Section.MinimumDifficulty, Section.MaximumDifficulty, E => E.IsMimicking());
+          Generator.PlaceCharacter(MimicSquare, Section.MinimumChallenge, Section.MaximumChallenge, E => E.IsMimicking());
       }
     }
     private void RepairBoundary(Map BoundaryMap, Region BoundaryRegion, Barrier BoundaryBarrier, Ground RegularGround, bool IsLit)
@@ -1146,21 +1146,21 @@ namespace Pathos
 
       return Result;
     }
-    private IEnumerable<OpusOccupy> GetOccupy(int Difficulty)
+    private IEnumerable<OpusOccupy> GetOccupy(int Challenge)
     {
-      return OccupyList.Where(O => O.MinimumDifficulty <= Difficulty && O.MaximumDifficulty >= Difficulty);
+      return OccupyList.Where(O => O.MinimumChallenge <= Challenge && O.MaximumChallenge >= Challenge);
     }
-    private Trap RandomContainerTrap(Square Square, int Difficulty)
+    private Trap RandomContainerTrap(Square Square, int Challenge)
     {
-      return Generator.NewTrap(Generator.RandomContainerDevice(Square, Difficulty), Revealed: false);
+      return Generator.NewTrap(Generator.RandomContainerDevice(Square, Challenge), Revealed: false);
     }
     private Entity RandomMercenaryEntity(OpusSection Section)
     {
-      return Generator.RandomEntity(Section.MinimumDifficulty, Section.MaximumDifficulty, E => E.IsMercenary && E.IsEncounter);
+      return Generator.RandomEntity(Section.MinimumChallenge, Section.MaximumChallenge, E => E.IsMercenary && E.IsEncounter);
     }
-    private OpusOccupy NextRandomOccupy(int Difficulty)
+    private OpusOccupy NextRandomOccupy(int Challenge)
     {
-      return GetOccupy(Difficulty).GetRandomOrNull();
+      return GetOccupy(Challenge).GetRandomOrNull();
     }
     private Shop NextRandomShop()
     {
@@ -1479,7 +1479,7 @@ namespace Pathos
         var StationSite = Generator.Adventure.World.AddSite(StationName);
 
         var StationMap = Generator.Adventure.World.AddMap(StationName, StationSize, StationSize);
-        StationMap.SetDifficulty(0);
+        StationMap.SetChallenge(0);
         StationMap.SetSealed(true); // no random spawns.
         StationMap.SetTerminal(true);
         StationMap.SetAtmosphere(Codex.Atmospheres.civilisation);
@@ -1679,7 +1679,7 @@ namespace Pathos
         }
 
         var AmbushArea = AmbushMap.AddArea(Generator.EscapedModuleTerm(OpusTerms.Ambush));
-        AmbushArea.SetDifficulty(Section.Distance);
+        AmbushArea.SetChallenge(Section.Distance);
         AmbushArea.AddZone(LureZone);
 
         var BoulderWater = Chance.OneIn2.Hit();
@@ -1753,7 +1753,7 @@ namespace Pathos
         }
 
         // lurking in ambush.
-        var EntityProbability = Maker.NextRandomOccupy(Section.MaximumDifficulty)?.GetProbability(Section.MinimumDifficulty, Section.MaximumDifficulty);
+        var EntityProbability = Maker.NextRandomOccupy(Section.MaximumChallenge)?.GetProbability(Section.MinimumChallenge, Section.MaximumChallenge);
         var LurkParty = Generator.NewParty(Leader: null);
         var LurkChance = Chance.OneIn3;
 
@@ -1883,7 +1883,7 @@ namespace Pathos
 
           var BelowSite = Generator.Adventure.World.AddSite(BelowName);
           var BelowMap = Generator.Adventure.World.AddMap(BelowName, BelowSize, BelowSize);
-          BelowMap.SetDifficulty(Section.Distance + 1);
+          BelowMap.SetChallenge(Section.Distance + 1);
           BelowMap.SetTerminal(true);
           BelowMap.SetSealed(true);
           BelowMap.SetAtmosphere(Codex.Atmospheres.dungeon);
@@ -1907,7 +1907,7 @@ namespace Pathos
             var SectorCircle = new Inv.Circle(Sector.Region.Midpoint(), SectorRadius - 2);
 
             var SectorZone = BelowMap.AddZone();
-            SectorZone.SetDifficulty(BelowMap.Difficulty + Sector.Distance);
+            SectorZone.SetChallenge(BelowMap.Challenge + Sector.Distance);
 
             foreach (var BelowSquare in BelowMap.GetCircleInnerSquares(SectorCircle).Where(S => S.Wall == null))
             {
@@ -1997,7 +1997,7 @@ namespace Pathos
               // terminal non-critical path.
               var ChestAsset = Generator.NewSpecificAsset(SourceSquare, Codex.Items.chest);
               ChestAsset.Container.Locked = true;
-              ChestAsset.Container.Trap = Maker.RandomContainerTrap(SourceSquare, BelowMap.Difficulty + Sector.Distance);
+              ChestAsset.Container.Trap = Maker.RandomContainerTrap(SourceSquare, BelowMap.Challenge + Sector.Distance);
               Generator.StockContainer(SourceSquare, ChestAsset);
               Generator.PlaceAsset(SourceSquare, ChestAsset);
 
@@ -2079,7 +2079,7 @@ namespace Pathos
 
                       if (EnemyCharacter == null)
                       {
-                        Generator.PlaceRandomCharacter(SourceSquare); // can't place the expected kind due to difficulty level probably.
+                        Generator.PlaceRandomCharacter(SourceSquare); // can't place the expected kind due to challenge level probably.
                         EnemyCharacter = SourceSquare.Character;
                       }
                     }
@@ -2119,7 +2119,7 @@ namespace Pathos
           foreach (var Sector in Plan.Sectors)
           {
             foreach (var BelowSquare in BelowMap.GetSquares(Sector.Region).Where(S => S.Passage == null && S.Character == null && S.Trap == null && S.Floor != null && S.Floor.Ground != CageVariant.SinkGround && S.GetAdjacentSquares().Count(S => S.Wall?.Barrier == CageVariant.MainBarrier) == 1))
-              Generator.PlaceTrap(BelowSquare, Generator.RandomDevice(BelowSquare, BelowMap.Difficulty, D => D != Codex.Devices.level_teleporter && D != Codex.Devices.teleporter), Revealed: false);
+              Generator.PlaceTrap(BelowSquare, Generator.RandomDevice(BelowSquare, BelowMap.Challenge, D => D != Codex.Devices.level_teleporter && D != Codex.Devices.teleporter), Revealed: false);
           }
 
           // prepare the map.
@@ -2255,7 +2255,7 @@ namespace Pathos
 
                 if (Chance.OneIn3.Hit())
                 {
-                  var CorpseEntity = Generator.RandomCorpse(Section.MinimumDifficulty, Section.MaximumDifficulty, Codex.Items.animal_corpse);
+                  var CorpseEntity = Generator.RandomCorpse(Section.MinimumChallenge, Section.MaximumChallenge, Codex.Items.animal_corpse);
                   if (CorpseEntity != null)
                     Generator.PlaceAsset(CemeterySquare, Generator.CorpseCharacter(Generator.NewCharacter(CemeterySquare, CorpseEntity)));
                 }
@@ -2341,13 +2341,13 @@ namespace Pathos
           for (var CryptIndex = 1; CryptIndex <= CryptCount; CryptIndex++)
           {
             var CryptMap = Generator.Adventure.World.AddMap(CryptName + " " + CryptIndex, CryptSize, CryptSize);
-            CryptMap.SetDifficulty(Section.Distance + CryptIndex);
+            CryptMap.SetChallenge(Section.Distance + CryptIndex);
             CryptMap.SetSealed(true); // no random spawns.
             CryptMap.SetTerminal(CryptIndex == CryptCount);
             CryptMap.SetAtmosphere(Codex.Atmospheres.dungeon);
 
             var CryptLevel = CryptSite.AddLevel(CryptIndex, CryptMap);
-            var CryptIsLit = !Chance.Of(CryptIndex, CryptCount * Math.Max(1, 6 - Section.MaximumDifficulty)).Hit();
+            var CryptIsLit = !Chance.Of(CryptIndex, CryptCount * Math.Max(1, 6 - Section.MaximumChallenge)).Hit();
 
             var TriangleCount = CryptMap.Region.Height / 4;
             var TriangleList = new Inv.DistinctList<Inv.Triangle>(TriangleCount);
@@ -2826,7 +2826,7 @@ namespace Pathos
             new DragonLairVariant(OpusTerms.WhiteLair, Codex.Grounds.snow, Entities.baby_white_dragon, Entities.young_white_dragon, Entities.adult_white_dragon, Entities.ancient_white_dragon),
             new DragonLairVariant(OpusTerms.YellowLair, Codex.Grounds.dirt, Entities.baby_yellow_dragon, Entities.young_yellow_dragon, Entities.adult_yellow_dragon, Entities.ancient_yellow_dragon)
             // TODO: include neutral dragons: silver/gold?
-          }.OrderBy(V => V.EntityList.Last().Difficulty).ThenBy(V => V.EntityList.Last().Level).ToArray()
+          }.OrderBy(V => V.EntityList.Last().Challenge).ThenBy(V => V.EntityList.Last().Level).ToArray()
         );
       }
 
@@ -2861,7 +2861,7 @@ namespace Pathos
 
           var LairSite = Generator.Adventure.World.AddSite(DragonLairName);
           var LairMap = Generator.Adventure.World.AddMap(DragonLairName, ChamberSize * ChamberCount, ChamberSize);
-          LairMap.SetDifficulty(Section.Distance);
+          LairMap.SetChallenge(Section.Distance);
           LairMap.SetTerminal(true);
           LairMap.SetSealed(true); // no random spawns.
           LairMap.SetAtmosphere(Codex.Atmospheres.cavern);
@@ -3214,7 +3214,7 @@ namespace Pathos
               if (Middle && Strange)
                 Generator.PlaceSpecificCharacter(FarmSquare, SuspicousEntity);
               else
-                Generator.PlaceSpecificCharacter(FarmSquare, FarmClearing.Section.MinimumDifficulty, FarmClearing.Section.MaximumDifficulty, FarmVariant.EntityList);
+                Generator.PlaceSpecificCharacter(FarmSquare, FarmClearing.Section.MinimumChallenge, FarmClearing.Section.MaximumChallenge, FarmVariant.EntityList);
 
               var FarmCharacter = FarmSquare.Character;
               if (FarmCharacter != null)
@@ -3263,7 +3263,7 @@ namespace Pathos
           var SecretSize = ((SecretCircle.Radius + 1) * 2) + 5;
 
           var SecretMap = Generator.Adventure.World.AddMap(Generator.EscapedModuleTerm(OpusTerms.StrangeFarm), SecretSize, SecretSize);
-          SecretMap.SetDifficulty(FarmClearing.Section.Distance + 1);
+          SecretMap.SetChallenge(FarmClearing.Section.Distance + 1);
           SecretMap.SetTerminal(true);
           SecretMap.SetAtmosphere(Codex.Atmospheres.forest);
 
@@ -3635,7 +3635,7 @@ namespace Pathos
             MiddleAction = S => Generator.PlaceFixture(S, Codex.Features.pentagram),
             FinalTriggerAction = (S, T) =>
             {
-              var FurnaceSquare = BuildFurnace(S.Map.Difficulty + 1);
+              var FurnaceSquare = BuildFurnace(S.Map.Challenge + 1);
 
               if (FurnaceSquare != null)
                 T.Add(Delay.FromTurns(20), Codex.Tricks.connecting_rift).SetTarget(FurnaceSquare);
@@ -3651,7 +3651,7 @@ namespace Pathos
 
         var HengeMap = Maker.OverlandMap;
 
-        if (HengeVariant.Prisoner == null || HengeVariant.Prisoner.Entities.Any(E => E.IsEncounter && E.Difficulty >= Section.MinimumDifficulty && E.Difficulty <= Section.MaximumDifficulty))
+        if (HengeVariant.Prisoner == null || HengeVariant.Prisoner.Entities.Any(E => E.IsEncounter && E.Challenge >= Section.MinimumChallenge && E.Challenge <= Section.MaximumChallenge))
         {
           BuildStart();
 
@@ -3675,7 +3675,7 @@ namespace Pathos
             // space the boulders around the circle.
             if (!HengeSquare.GetAdjacentSquares().Any(S => S.Boulder != null))
             {
-              var PrisonerEntity = HengeVariant.Block.Prison != null && HengeVariant.Prisoner != null ? Generator.RandomEntity(Section.MinimumDifficulty, Section.MaximumDifficulty, E => E.Kind == HengeVariant.Prisoner) : null;
+              var PrisonerEntity = HengeVariant.Block.Prison != null && HengeVariant.Prisoner != null ? Generator.RandomEntity(Section.MinimumChallenge, Section.MaximumChallenge, E => E.Kind == HengeVariant.Prisoner) : null;
 
               if (HengeVariant.Ground != null)
                 Generator.PlaceFloor(HengeSquare, HengeVariant.Ground);
@@ -3720,7 +3720,7 @@ namespace Pathos
         }
       }
 
-      private Square BuildFurnace(int Difficulty)
+      private Square BuildFurnace(int Challenge)
       {
         var FurnaceName = Generator.EscapedModuleTerm(OpusTerms.Furnace);
         if (!Generator.Adventure.World.HasSite(FurnaceName))
@@ -3733,7 +3733,7 @@ namespace Pathos
           var FurnaceFullSize = FurnaceBossSize + ((FurnaceInset - 1) * 2);
 
           var FurnaceMap = Generator.Adventure.World.AddMap(FurnaceName, FurnaceFullSize, FurnaceFullSize);
-          FurnaceMap.SetDifficulty(Difficulty);
+          FurnaceMap.SetChallenge(Challenge);
           FurnaceMap.SetSealed(true);
           FurnaceMap.SetTerminal(true);
           FurnaceMap.SetAtmosphere(Codex.Atmospheres.dungeon);
@@ -3940,7 +3940,7 @@ namespace Pathos
           foreach (var DetailZone in FurnaceMap.GetCircleInnerSquares(FirstCircle).Except(FurnaceMap.GetCircleInnerSquares(ThirdCircle)).Where(S => S.Floor != null && S.Wall == null && S.Spill == null).Select(S => S.Zone).Distinct())
           {
             var DetailSquareList = DetailZone.Squares.Where(Generator.CanPlaceTrap).ToDistinctList();
-            Generator.PlaceRoomTraps(DetailSquareList, FurnaceMap.Difficulty);
+            Generator.PlaceRoomTraps(DetailSquareList, FurnaceMap.Challenge);
             Generator.PlaceRoomCoins(DetailSquareList);
             Generator.PlaceRoomAssets(DetailSquareList);
             Generator.PlaceRoomHorde(DetailSquareList);
@@ -3999,8 +3999,8 @@ namespace Pathos
           MainGround = Codex.Grounds.stone_floor,
           MainGate = Codex.Gates.wooden_door,
           FocusGroundArray = [Codex.Grounds.wooden_floor],
-          MinimumDifficulty = Section.MinimumDifficulty,
-          MaximumDifficulty = Section.MaximumDifficulty,
+          MinimumChallenge = Section.MinimumChallenge,
+          MaximumChallenge = Section.MaximumChallenge,
           CriticalDistance = 1,
           EnterAction = (EnterSquare) =>
           {
@@ -4046,7 +4046,7 @@ namespace Pathos
             var HallSize = 25;
 
             var BelowMap = Generator.Adventure.World.AddMap(HallsName + " " + BelowIndex, HallSize, HallSize);
-            BelowMap.SetDifficulty(Section.Distance + BelowIndex);
+            BelowMap.SetChallenge(Section.Distance + BelowIndex);
             BelowMap.SetTerminal(BelowIndex == BelowCount);
             BelowMap.SetAtmosphere(Codex.Atmospheres.cavern);
             var BelowLevel = BelowSite.AddLevel(BelowIndex, BelowMap);
@@ -4057,8 +4057,8 @@ namespace Pathos
               MainGround = Codex.Grounds.stone_floor,
               MainGate = Codex.Gates.wooden_door,
               FocusGroundArray = [Codex.Grounds.wooden_floor, Codex.Grounds.marble_floor],
-              MinimumDifficulty = Generator.MinimumDifficulty(BelowMap),
-              MaximumDifficulty = Generator.MaximumDifficulty(BelowMap),
+              MinimumChallenge = Generator.MinimumChallenge(BelowMap),
+              MaximumChallenge = Generator.MaximumChallenge(BelowMap),
               CriticalDistance = 8,
               EnterAction = (EnterSquare) =>
               {
@@ -4136,7 +4136,7 @@ namespace Pathos
           var SectorRegion = ShiftRegion(Sector.Region);
 
           var SectorZone = HallMap.AddZone();
-          SectorZone.SetDifficulty(HallVariant.MaximumDifficulty);
+          SectorZone.SetChallenge(HallVariant.MaximumChallenge);
           SectorZone.AddRegion(SectorRegion);
           SectorZone.SetLit(HallIsLit);
           Debug.Assert(SectorZone.HasSquares());
@@ -4221,7 +4221,7 @@ namespace Pathos
           HallVariant.ExitAction(ExitSquare);
         }
 
-        var Zoo = Generator.GetZooProbability(HallVariant.MaximumDifficulty).GetRandomOrNull();
+        var Zoo = Generator.GetZooProbability(HallVariant.MaximumChallenge).GetRandomOrNull();
         var ZooSector = Zoo != null ? Plan.Sectors.Where(S => !S.Critical).LastOrDefault() : null;
 
         foreach (var Sector in Plan.Sectors)
@@ -4233,7 +4233,7 @@ namespace Pathos
           if (Sector == ZooSector)
           {
             // place the intended zoo.
-            Generator.PlaceZoo(FloorSquareList, Zoo, HallVariant.MinimumDifficulty, HallVariant.MaximumDifficulty);
+            Generator.PlaceZoo(FloorSquareList, Zoo, HallVariant.MinimumChallenge, HallVariant.MaximumChallenge);
 
             // zoo doors are locked to keep them in.
             foreach (var HallSquare in HallMap.GetFrameSquares(SectorRegion).Where(S => S.Door != null))
@@ -4246,7 +4246,7 @@ namespace Pathos
               Generator.PlaceRoomFixtures(FloorSquareList);
 
             var DetailSquareList = FloorSquareList.Where(Generator.CanPlaceTrap).ToDistinctList();
-            Generator.PlaceRoomTraps(DetailSquareList, HallVariant.MaximumDifficulty);
+            Generator.PlaceRoomTraps(DetailSquareList, HallVariant.MaximumChallenge);
             Generator.PlaceRoomCoins(DetailSquareList);
             Generator.PlaceRoomAssets(DetailSquareList);
             Generator.PlaceRoomHorde(FloorSquareList);
@@ -4299,8 +4299,8 @@ namespace Pathos
         public Ground MainGround;
         public Ground[] FocusGroundArray;
         public Gate MainGate;
-        public int MinimumDifficulty;
-        public int MaximumDifficulty;
+        public int MinimumChallenge;
+        public int MaximumChallenge;
         public int CriticalDistance;
         public Action<Square> EnterAction;
         public Action<Square> ExitAction;
@@ -4316,7 +4316,7 @@ namespace Pathos
 
       public void Build(OpusClearing HordeClearing)
       {
-        var Horde = Generator.RandomHorde(HordeClearing.Section.MinimumDifficulty, HordeClearing.Section.MaximumDifficulty);
+        var Horde = Generator.RandomHorde(HordeClearing.Section.MinimumChallenge, HordeClearing.Section.MaximumChallenge);
 
         if (Horde != null)
         {
@@ -4339,7 +4339,7 @@ namespace Pathos
           HordeZone.SetLit(true);
           Debug.Assert(HordeZone.HasSquares());
 
-          Generator.PlaceHorde(Horde, HordeClearing.Section.MinimumDifficulty, HordeClearing.Section.MaximumDifficulty, () => HordeZone.Squares.Where(S => S.Character == null).GetRandomOrNull());
+          Generator.PlaceHorde(Horde, HordeClearing.Section.MinimumChallenge, HordeClearing.Section.MaximumChallenge, () => HordeZone.Squares.Where(S => S.Character == null).GetRandomOrNull());
 
           BuildStop();
         }
@@ -4443,9 +4443,9 @@ namespace Pathos
         // fill with kobolds.
         var KoboldHorde = Codex.Hordes.kobold;
         foreach (var HordeIndex in (FortZone.Squares.Count / KoboldHorde.GetPotential().Maximum).NumberSeries())
-          Generator.PlaceHorde(KoboldHorde, 0, Section.MaximumDifficulty, () => FortZone.Squares.Where(S => S != MiddleSquare && S.Character == null && S.Boulder == null && S.Wall == null && S.Trap == null).GetRandomOrNull());
+          Generator.PlaceHorde(KoboldHorde, 0, Section.MaximumChallenge, () => FortZone.Squares.Where(S => S != MiddleSquare && S.Character == null && S.Boulder == null && S.Wall == null && S.Trap == null).GetRandomOrNull());
 
-        var SectionDifficulty = Section.Distance;
+        var SectionChallenge = Section.Distance;
 
         foreach (var KoboldSquare in FortZone.Squares)
         {
@@ -4456,14 +4456,14 @@ namespace Pathos
             Generator.AcquireTalent(KoboldCharacter, Codex.Properties.jumping); // so they can jump into the pits without dying like idiots.
 
             // promote kobolds so they are not completely outmatched.
-            var DifficultyGap = SectionDifficulty - KoboldCharacter.Entity.Difficulty;
-            if (DifficultyGap > 5)
-              Generator.PromoteCharacter(KoboldCharacter, DifficultyGap - 5);
+            var ChallengeGap = SectionChallenge - KoboldCharacter.Entity.Challenge;
+            if (ChallengeGap > 5)
+              Generator.PromoteCharacter(KoboldCharacter, ChallengeGap - 5);
 
             // make sure they have ranged weapons.
             if (!KoboldCharacter.Inventory.HasEquipment(Codex.Slots.quiver))
             {
-              if (DifficultyGap <= 10 || KoboldCharacter.Inventory.HasEquipment(Codex.Slots.offhand))
+              if (ChallengeGap <= 10 || KoboldCharacter.Inventory.HasEquipment(Codex.Slots.offhand))
               {
                 Generator.EquipCharacter(KoboldCharacter, Codex.Slots.quiver, Generator.NewSpecificAsset(KoboldSquare, Codex.Items.dart));
               }
@@ -4487,7 +4487,7 @@ namespace Pathos
                 Generator.EquipCharacter(KoboldCharacter, Codex.Slots.suit, Generator.NewSpecificAsset(KoboldSquare, DragonScalesItem));
 
               // kobold king is armed with a dangerous wand.
-              if (DifficultyGap > 10)
+              if (ChallengeGap > 10)
               {
                 // there's not enough wands to associate with each dragon variant (missing acid, poison, disintegration).
                 var WandArray = new[] { Codex.Items.wand_of_cold, Codex.Items.wand_of_fire, Codex.Items.wand_of_lightning, Codex.Items.wand_of_fireball, Codex.Items.wand_of_iceball };
@@ -4708,9 +4708,9 @@ namespace Pathos
           if (LakeSquare.Character == null)
           {
             if (LakeSquare.Floor?.Ground == Codex.Grounds.water && LakeSquare.Stash == null && Chance.OneIn8.Hit())
-              Generator.PlaceRandomCharacter(LakeSquare, Section.MinimumDifficulty, Section.MaximumDifficulty);
+              Generator.PlaceRandomCharacter(LakeSquare, Section.MinimumChallenge, Section.MaximumChallenge);
             else if (LakeSquare.Floor?.Ground == Codex.Grounds.dirt && Chance.OneIn16.Hit())
-              Generator.PlaceRandomCharacter(LakeSquare, Section.MinimumDifficulty, Section.MaximumDifficulty);
+              Generator.PlaceRandomCharacter(LakeSquare, Section.MinimumChallenge, Section.MaximumChallenge);
             else if (LakeSquare.Floor?.Ground == Codex.Grounds.water && LakeSquare.Stash == null && Chance.OneIn16.Hit())
               Generator.PlaceSpecificAsset(LakeSquare, Codex.Items.kelp_frond);
             else if (LakeSquare.Floor?.Ground == Codex.Grounds.water && LakeSquare.Stash == null && Chance.OneIn32.Hit())
@@ -4798,7 +4798,7 @@ namespace Pathos
         {
           var FillGroundChance = Chance.OneIn2;
           var IllusionWallChance = Chance.OneIn10;
-          var TreantChance = MazeVariant.Barrier == Codex.Barriers.tree && Section.Distance >= (Codex.Entities.treant.Difficulty / 2) ? Chance.OneIn10 : Chance.Never;
+          var TreantChance = MazeVariant.Barrier == Codex.Barriers.tree && Section.Distance >= (Codex.Entities.treant.Challenge / 2) ? Chance.OneIn10 : Chance.Never;
 
           // punch out walls to create a maze (one of the clearings might be disconnected from the others, so we need to check them).
           var NextSquare = MazeMap[MazeClearing.Circle.X, MazeClearing.Circle.Y];
@@ -4862,7 +4862,7 @@ namespace Pathos
             if (MazeSquare.GetAdjacentSquares().Count(S => S.Wall != null && S.Wall.IsSolid()) == 7)
               DeadendSquareList.Add(MazeSquare);
             else if (Chance.OneIn8.Hit())
-              Generator.PlaceRandomCharacter(MazeSquare, Section.MinimumDifficulty, Section.MaximumDifficulty);
+              Generator.PlaceRandomCharacter(MazeSquare, Section.MinimumChallenge, Section.MaximumChallenge);
             else if (Chance.OneIn16.Hit())
               Generator.PlaceTrap(MazeSquare, Generator.RandomDevice(MazeSquare, Section.Distance, D => !D.Descent), Revealed: false);
             else if (Chance.OneIn16.Hit())
@@ -5028,7 +5028,7 @@ namespace Pathos
               }
             }
 
-            Generator.PlaceHorde(MineHorde, Section.MinimumDifficulty, Section.MaximumDifficulty, () => MineMap.GetSquares(RoomRegion.Reduce(1)).Where(S => Generator.CanPlaceCharacter(S)).GetRandomOrNull());
+            Generator.PlaceHorde(MineHorde, Section.MinimumChallenge, Section.MaximumChallenge, () => MineMap.GetSquares(RoomRegion.Reduce(1)).Where(S => Generator.CanPlaceCharacter(S)).GetRandomOrNull());
 
             Maker.RepairVeranda(MineMap, RoomRegion.Expand(1), Codex.Grounds.dirt, IsLit: true);
 
@@ -5036,7 +5036,7 @@ namespace Pathos
           }
           else
           {
-            Generator.PlaceHorde(MineHorde, Section.MinimumDifficulty, Section.MaximumDifficulty, () => MineMap.GetCircleInnerSquares(MineClearing.Circle).Where(S => S.Floor != null && S.Character == null).GetRandomOrNull());
+            Generator.PlaceHorde(MineHorde, Section.MinimumChallenge, Section.MaximumChallenge, () => MineMap.GetCircleInnerSquares(MineClearing.Circle).Where(S => S.Floor != null && S.Character == null).GetRandomOrNull());
           }
         }
 
@@ -5053,7 +5053,7 @@ namespace Pathos
           const int BelowSize = 40;
 
           var BelowMap = Generator.Adventure.World.AddMap(MineName, BelowSize, BelowSize);
-          BelowMap.SetDifficulty(Section.Distance + 1);
+          BelowMap.SetChallenge(Section.Distance + 1);
           BelowMap.SetTerminal(true);
           BelowMap.SetAtmosphere(Codex.Atmospheres.cavern);
           var BelowLevel = BelowSite.AddLevel(1, BelowMap);
@@ -5394,7 +5394,7 @@ namespace Pathos
               }
             }
 
-            Generator.PlaceHorde(NestVariant.Horde, Section.MinimumDifficulty, Section.MaximumDifficulty, () => AboveMap.GetSquares(RoomRegion.Reduce(1)).Where(S => Generator.CanPlaceCharacter(S)).GetRandomOrNull());
+            Generator.PlaceHorde(NestVariant.Horde, Section.MinimumChallenge, Section.MaximumChallenge, () => AboveMap.GetSquares(RoomRegion.Reduce(1)).Where(S => Generator.CanPlaceCharacter(S)).GetRandomOrNull());
 
             Maker.RepairVeranda(AboveMap, RoomRegion.Expand(1), Codex.Grounds.dirt, IsLit: true);
 
@@ -5402,7 +5402,7 @@ namespace Pathos
           }
           else
           {
-            Generator.PlaceHorde(NestVariant.Horde, Section.MinimumDifficulty, Section.MaximumDifficulty, () => AboveMap.GetCircleInnerSquares(NestClearing.Circle).Where(S => S.Floor != null && S.Character == null).GetRandomOrNull());
+            Generator.PlaceHorde(NestVariant.Horde, Section.MinimumChallenge, Section.MaximumChallenge, () => AboveMap.GetCircleInnerSquares(NestClearing.Circle).Where(S => S.Floor != null && S.Character == null).GetRandomOrNull());
           }
         }
 
@@ -5415,7 +5415,7 @@ namespace Pathos
           var CaveName = Generator.EscapedModuleTerm(NestVariant.CaveName);
 
           var CaveMap = Generator.Adventure.World.AddMap(CaveName, NestSize, NestSize);
-          CaveMap.SetDifficulty(Section.Distance + 1);
+          CaveMap.SetChallenge(Section.Distance + 1);
           CaveMap.SetTerminal(false);
           CaveMap.SetAtmosphere(Codex.Atmospheres.cavern);
           var BelowLevel = NestSite.AddLevel(1, CaveMap);
@@ -5496,7 +5496,7 @@ namespace Pathos
                 Generator.PlaceRandomAsset(TrapSquare);
 
               if (Chance.OneIn2.Hit())
-                Generator.PlaceSpecificCharacter(TrapSquare, Section.MinimumDifficulty, Section.MaximumDifficulty, NestVariant.EntityList);
+                Generator.PlaceSpecificCharacter(TrapSquare, Section.MinimumChallenge, Section.MaximumChallenge, NestVariant.EntityList);
 
               Generator.PlaceTrap(TrapSquare, NestVariant.Device, Revealed: true);
             }
@@ -5527,7 +5527,7 @@ namespace Pathos
           // boss chambers.
           var LairName = Generator.EscapedModuleTerm(NestVariant.LairName);
           var LairMap = Generator.Adventure.World.AddMap(LairName, NestSize, NestSize);
-          LairMap.SetDifficulty(Section.Distance + 2);
+          LairMap.SetChallenge(Section.Distance + 2);
           LairMap.SetTerminal(true);
           LairMap.SetAtmosphere(Codex.Atmospheres.cavern);
           var BossLevel = NestSite.AddLevel(2, LairMap);
@@ -5886,7 +5886,7 @@ namespace Pathos
               SpaceSet.Remove(RavineSquare);
 
               if (RavineSquare.Character == null) // could be a worm tail.
-                Generator.PlaceRandomCharacter(RavineSquare, Section.MinimumDifficulty, Section.MaximumDifficulty);
+                Generator.PlaceRandomCharacter(RavineSquare, Section.MinimumChallenge, Section.MaximumChallenge);
             }
           }
         }
@@ -6059,9 +6059,9 @@ namespace Pathos
       {
         BuildStart();
 
-        // NOTE: variant may not have any entities that will generate at the difficulty.
+        // NOTE: variant may not have any entities that will generate at the challenge.
         var PitVariant = PitVariance.NextVariant();
-        while (PitVariant.MinimumDifficulty() > Section.MaximumDifficulty)
+        while (PitVariant.MinimumChallenge() > Section.MaximumChallenge)
           PitVariant = PitVariance.NextVariant();
 
         Section.UndergroundAreaName = PitVariant.Name;
@@ -6115,7 +6115,7 @@ namespace Pathos
         foreach (var UndergroundSquare in UndergroundMap.GetSquares(PitRegion).Where(S => S.Floor?.Ground == PitVariant.Ground))
         {
           if (UndergroundSquare.Character == null && Chance.OneIn7.Hit())
-            Generator.PlaceSpecificCharacter(UndergroundSquare, Section.MinimumDifficulty, Section.MaximumDifficulty, [PitVariant.Kind]);
+            Generator.PlaceSpecificCharacter(UndergroundSquare, Section.MinimumChallenge, Section.MaximumChallenge, [PitVariant.Kind]);
         }
 
         // TODO:
@@ -6133,7 +6133,7 @@ namespace Pathos
         public Ground Ground;
         public Kind Kind;
 
-        public int MinimumDifficulty() => Kind.Entities.Min(E => E.Difficulty);
+        public int MinimumChallenge() => Kind.Entities.Min(E => E.Challenge);
 
         public override string ToString() => Name;
       }
@@ -6329,8 +6329,8 @@ H-----------H
           RoomBlock = Codex.Blocks.stone_boulder,
           BrokenGround = Codex.Grounds.stone_path,
           RoomGate = Codex.Gates.wooden_door,
-          MinimumDifficulty = Section.MinimumDifficulty,
-          MaximumDifficulty = Section.MaximumDifficulty,
+          MinimumChallenge = Section.MinimumChallenge,
+          MaximumChallenge = Section.MaximumChallenge,
           EnterAction = (EnterSquare) =>
           {
             AboveEntranceSquare = EnterSquare;
@@ -6392,7 +6392,7 @@ H-----------H
             var RuinSize = 33; // progression? (21 + UndergroundIndex) + (5 * UndergroundIndex); // 27, 33, 39, 45, 51
 
             var BelowMap = Generator.Adventure.World.AddMap(RuinsName + " " + BelowIndex, RuinSize, RuinSize);
-            BelowMap.SetDifficulty(Section.Distance + BelowIndex);
+            BelowMap.SetChallenge(Section.Distance + BelowIndex);
             BelowMap.SetTerminal(BelowIndex == BelowCount);
             BelowMap.SetAtmosphere(Codex.Atmospheres.cavern);
             var BelowLevel = BelowSite.AddLevel(BelowIndex, BelowMap);
@@ -6409,8 +6409,8 @@ H-----------H
               RoomBlock = Codex.Blocks.stone_boulder,
               BrokenGround = Codex.Grounds.stone_path,
               RoomGate = Codex.Gates.wooden_door,
-              MinimumDifficulty = Generator.MinimumDifficulty(BelowMap),
-              MaximumDifficulty = Generator.MaximumDifficulty(BelowMap),
+              MinimumChallenge = Generator.MinimumChallenge(BelowMap),
+              MaximumChallenge = Generator.MaximumChallenge(BelowMap),
               EnterAction = (EnterSquare) =>
               {
                 Debug.Assert(EnterSquare.Wall == null);
@@ -6551,7 +6551,7 @@ H-----------H
             }
 
             var RoomZone = RuinMap.AddZone();
-            RoomZone.SetDifficulty(RuinVariant.MaximumDifficulty);
+            RoomZone.SetChallenge(RuinVariant.MaximumChallenge);
 
             foreach (var RoomSquare in RuinMap.GetSquares(AdjustRegion))
             {
@@ -6627,7 +6627,7 @@ H-----------H
             Generator.PlaceRoomFixtures(FloorSquareList);
 
           var DetailSquareList = FloorSquareList.Where(Generator.CanPlaceTrap).ToDistinctList();
-          Generator.PlaceRoomTraps(DetailSquareList, RuinVariant.MaximumDifficulty);
+          Generator.PlaceRoomTraps(DetailSquareList, RuinVariant.MaximumChallenge);
           Generator.PlaceRoomCoins(DetailSquareList);
           Generator.PlaceRoomAssets(DetailSquareList);
           Generator.PlaceRoomHorde(FloorSquareList);
@@ -6675,12 +6675,12 @@ H-----------H
             }
             else if (Chance.OneIn5.Hit())
             {
-              Generator.PlaceTrap(NaturalSquare, RuinVariant.MaximumDifficulty, Revealed: false);
+              Generator.PlaceTrap(NaturalSquare, RuinVariant.MaximumChallenge, Revealed: false);
             }
             else if (NaturalSquare.Character == null)
             {
               if (Chance.OneIn10.Hit())
-                Generator.PlaceRandomCharacter(NaturalSquare, RuinVariant.MinimumDifficulty, RuinVariant.MaximumDifficulty);
+                Generator.PlaceRandomCharacter(NaturalSquare, RuinVariant.MinimumChallenge, RuinVariant.MaximumChallenge);
 
               if (Chance.OneIn20.Hit())
                 Generator.PlaceRandomAsset(NaturalSquare);
@@ -6706,7 +6706,7 @@ H-----------H
               {
                 var LootAsset = Generator.NewSpecificAsset(NaturalSquare, Codex.Items.chest);
                 LootAsset.Container.Locked = true;
-                LootAsset.Container.Trap = Maker.RandomContainerTrap(NaturalSquare, RuinVariant.MaximumDifficulty);
+                LootAsset.Container.Trap = Maker.RandomContainerTrap(NaturalSquare, RuinVariant.MaximumChallenge);
                 Generator.StockContainer(NaturalSquare, LootAsset);
                 Generator.PlaceAsset(NaturalSquare, LootAsset);
               }
@@ -6716,11 +6716,11 @@ H-----------H
               }
 
               if (Generator.CanPlaceCharacter(NaturalSquare) && Chance.OneIn2.Hit())
-                Generator.PlaceCharacter(NaturalSquare, RuinVariant.MinimumDifficulty, RuinVariant.MaximumDifficulty, E => !E.IsHead); // don't put multi-segment worms in dead-ends.
+                Generator.PlaceCharacter(NaturalSquare, RuinVariant.MinimumChallenge, RuinVariant.MaximumChallenge, E => !E.IsHead); // don't put multi-segment worms in dead-ends.
               else if (Generator.CanPlaceTrap(NaturalSquare) && Chance.OneIn2.Hit())
-                Generator.PlaceTrap(NaturalSquare, RuinVariant.MaximumDifficulty, Revealed: false);
+                Generator.PlaceTrap(NaturalSquare, RuinVariant.MaximumChallenge, Revealed: false);
               else if (Generator.CanPlaceTrap(BlockageSquare))
-                Generator.PlaceTrap(BlockageSquare, RuinVariant.MaximumDifficulty, Revealed: false);
+                Generator.PlaceTrap(BlockageSquare, RuinVariant.MaximumChallenge, Revealed: false);
               else
                 Generator.PlaceSpill(BlockageSquare, Codex.Volatiles.blaze, Clock.Zero); // can't block with anything in particular, so something blew up here.
 
@@ -6772,8 +6772,8 @@ H-----------H
         public Block RoomBlock;
         public Ground BrokenGround;
         public Gate RoomGate;
-        public int MinimumDifficulty;
-        public int MaximumDifficulty;
+        public int MinimumChallenge;
+        public int MaximumChallenge;
         public Action<Square> EnterAction;
         public Action<Square> ExitAction;
       }
@@ -6884,7 +6884,7 @@ H-----------H
           foreach (var MoatSquare in OutpostMap.GetSquares(OutpostRegion.Expand(1)))
           {
             if (MoatSquare.Bridge == null && MoatSquare.Floor?.Ground == Codex.Grounds.water && Chance.OneIn8.Hit())
-              Generator.PlaceRandomCharacter(MoatSquare, Section.MinimumDifficulty, Section.MaximumDifficulty);
+              Generator.PlaceRandomCharacter(MoatSquare, Section.MinimumChallenge, Section.MaximumChallenge);
           }
         }
 
@@ -6982,8 +6982,8 @@ H-----------H
         }
 
         var FortSoldierArray = Codex.Entities.List.Where(E => E.Startup.HasSkill(Codex.Skills.firearms) && !E.IsMercenary && E.IsEncounter).OrderBy(E => E.Level).ToArray();
-        var FortSoldierMaxChallenge = FortSoldierArray.Max(E => E.Challenge);
-        var FortSoldierProbability = FortSoldierArray.ToProbability(E => FortSoldierMaxChallenge - E.Challenge);
+        var FortSoldierMaxChallenge = FortSoldierArray.Max(E => E.RewardXP);
+        var FortSoldierProbability = FortSoldierArray.ToProbability(E => FortSoldierMaxChallenge - E.RewardXP);
 
         var SoldierNumberDice = 1.d3() + 3; // 4-6
         foreach (var SoliderIndex in SoldierNumberDice.Roll().NumberSeries())
@@ -7070,8 +7070,8 @@ H-----------H
 
         // fort content.
         var FortSoldierArray = Codex.Entities.List.Where(E => E.Startup.HasSkill(Codex.Skills.firearms) && !E.IsMercenary && E.IsEncounter).OrderBy(E => E.Level).ToArray();
-        var FortSoldierMaxChallenge = FortSoldierArray.Max(E => E.Challenge);
-        var FortSoldierProbability = FortSoldierArray.ToProbability(E => FortSoldierMaxChallenge - E.Challenge);
+        var FortSoldierMaxChallenge = FortSoldierArray.Max(E => E.RewardXP);
+        var FortSoldierProbability = FortSoldierArray.ToProbability(E => FortSoldierMaxChallenge - E.RewardXP);
         var FortHoundProbability = new[] { Codex.Entities.pit_bull, Codex.Entities.large_dog, Codex.Entities.dog }.ToProbability(I => (int)I.Frequency);
         var FortFoodProbability = new[] { Codex.Items.cration, Codex.Items.kration }.ToProbability(I => I.Rarity);
         var FortGemProbability = Codex.Items.List.Where(I => I.Type == ItemType.Gem && I.Price > Gold.One && !I.Grade.Unique).ToProbability(I => I.Rarity);
@@ -7131,7 +7131,7 @@ H-----------H
               Generator.PlaceFloor(PrisonSquare, Codex.Grounds.water);
 
               if (PrisonSquare.X != RallySquare.X && PrisonSquare.Y != RallySquare.Y && PrisonSquare.Floor?.Ground == Codex.Grounds.water && Chance.OneIn8.Hit())
-                Generator.PlaceSpecificCharacter(PrisonSquare, Section.MinimumDifficulty, Section.MaximumDifficulty, FortMoatEntityArray);
+                Generator.PlaceSpecificCharacter(PrisonSquare, Section.MinimumChallenge, Section.MaximumChallenge, FortMoatEntityArray);
             }
           }
 
@@ -7359,7 +7359,7 @@ H-----------H
           const int BelowSize = 33;
 
           var BelowMap = Generator.Adventure.World.AddMap(PrisonName, BelowSize, BelowSize);
-          BelowMap.SetDifficulty(Section.Distance + 1);
+          BelowMap.SetChallenge(Section.Distance + 1);
           BelowMap.SetTerminal(true);
           BelowMap.SetSealed(true);
           BelowMap.SetAtmosphere(Codex.Atmospheres.dungeon);
@@ -7662,7 +7662,7 @@ H-----------H
             Generator.PlaceFloor(AccessSquare, Codex.Grounds.stone_floor);
             Generator.PlaceLockedVerticalDoor(AccessSquare, Codex.Gates.iron_door, Codex.Barriers.stone_wall, Reinforced: true);
 
-            Generator.PlaceZoo(BelowMap.GetSquares(Building.Region.Reduce(1)).ToDistinctList(), Generator.GetZooProbability(Section.Distance).GetRandom(), Section.MinimumDifficulty, Section.MaximumDifficulty);
+            Generator.PlaceZoo(BelowMap.GetSquares(Building.Region.Reduce(1)).ToDistinctList(), Generator.GetZooProbability(Section.Distance).GetRandom(), Section.MinimumChallenge, Section.MaximumChallenge);
           }
 
           // entrance shaft.
@@ -7763,7 +7763,7 @@ H-----------H
         };
 
 #if DEBUG
-        //foreach (var EntityGroup in EntityArray.GroupBy(E => E.Difficulty).OrderBy(G => G.Key))
+        //foreach (var EntityGroup in EntityArray.GroupBy(E => E.Challenge).OrderBy(G => G.Key))
         //  Debug.WriteLine($"Entity {EntityGroup.Key:D2} = " + EntityGroup.Select(O => O.Name).OrderBy().AsSeparatedText(", "));
 #endif
 
@@ -8347,10 +8347,10 @@ H-----------H
         if (OccupyEvent)
         {
           // instead of watchmen, the town is occupied with hostiles (which will not attack the shop/shrine keepers).
-          var Occupy = Maker.NextRandomOccupy(Section.MaximumDifficulty);
+          var Occupy = Maker.NextRandomOccupy(Section.MaximumChallenge);
           if (Occupy != null)
           {
-            var OccupyProbability = Occupy.GetProbability(Section.MinimumDifficulty, Section.MaximumDifficulty);
+            var OccupyProbability = Occupy.GetProbability(Section.MinimumChallenge, Section.MaximumChallenge);
 
             var OccupyParty = Generator.NewParty(Leader: null);
 
@@ -8458,7 +8458,7 @@ H-----------H
           foreach (var Building in BuildingList)
           {
             if (Chance.OneIn2.Hit())
-              Generator.PlaceHorde(Generator.RandomHorde(Section.MinimumDifficulty, Section.MaximumDifficulty), Section.MinimumDifficulty, Section.MaximumDifficulty, () => TownMap.GetSquares(Building.Region.Reduce(1)).Where(S => Generator.CanPlaceCharacter(S)).GetRandomOrNull());
+              Generator.PlaceHorde(Generator.RandomHorde(Section.MinimumChallenge, Section.MaximumChallenge), Section.MinimumChallenge, Section.MaximumChallenge, () => TownMap.GetSquares(Building.Region.Reduce(1)).Where(S => Generator.CanPlaceCharacter(S)).GetRandomOrNull());
           }
         }
 
@@ -8535,7 +8535,7 @@ H-----------H
           new { Primary = Codex.Entities.werepanther, Secondary = Codex.Entities.pantherwere, Ordinary = Codex.Entities.panther },
           new { Primary = Codex.Entities.weretiger, Secondary = Codex.Entities.tigerwere, Ordinary = Codex.Entities.tiger },
         };
-        var Lycanthrope = LycanthropeArray.Where(L => L.Primary.Difficulty >= Section.MinimumDifficulty && L.Primary.Difficulty <= Section.MaximumDifficulty).LastOrDefaultByOrder(L => L.Primary.Difficulty);
+        var Lycanthrope = LycanthropeArray.Where(L => L.Primary.Challenge >= Section.MinimumChallenge && L.Primary.Challenge <= Section.MaximumChallenge).LastOrDefaultByOrder(L => L.Primary.Challenge);
 
         var ThroneSquare = SewerMap[ThemeBuilding.Region.Midpoint()];
 
@@ -8575,7 +8575,7 @@ H-----------H
           Generator.PlaceSpecificCharacter(ThroneSquare, RoyalEntity);
 
           // may require level promotion for later towns.
-          var LevelPromotion = Section.MaximumDifficulty - RoyalEntity.Difficulty;
+          var LevelPromotion = Section.MaximumChallenge - RoyalEntity.Challenge;
 
           if (LevelPromotion > 0)
             Generator.PromoteCharacter(ThroneSquare.Character, LevelPromotion);
@@ -8684,7 +8684,7 @@ H-----------H
             PlaceGrill(Direction.West, Direction.East, Direction.North, Direction.South);
 
             if (SewerSquare.Wall == null && SewerSquare.Character == null && SewerSquare.Passage == null && Chance.OneIn15.Hit())
-              Generator.PlaceRandomCharacter(SewerSquare, Section.MinimumDifficulty, Section.MaximumDifficulty);
+              Generator.PlaceRandomCharacter(SewerSquare, Section.MinimumChallenge, Section.MaximumChallenge);
           }
           else if (SewerSquare.Floor?.Ground == SewerFluid)
           {
@@ -8704,7 +8704,7 @@ H-----------H
             }
             else if (SewerSquare.Wall == null && SewerSquare.Character == null && SewerSquare.Passage == null && Chance.OneIn15.Hit())
             {
-              Generator.PlaceRandomCharacter(SewerSquare, Section.MinimumDifficulty, Section.MaximumDifficulty);
+              Generator.PlaceRandomCharacter(SewerSquare, Section.MinimumChallenge, Section.MaximumChallenge);
             }
           }
         }
@@ -8835,7 +8835,7 @@ H-----------H
 
       public void Build(OpusClearing ZooClearing)
       {
-        var Zoo = Generator.GetZooProbability(ZooClearing.Section.MaximumDifficulty).GetRandomOrNull();
+        var Zoo = Generator.GetZooProbability(ZooClearing.Section.MaximumChallenge).GetRandomOrNull();
 
         if (Zoo != null)
         {
@@ -8858,7 +8858,7 @@ H-----------H
 
           ZooZone.InsertTrigger().Add(Delay.Zero, Codex.Tricks.VisitZooArray[Zoo.Index]);
 
-          Generator.PlaceZoo(ZooZone.Squares, Zoo, ZooClearing.Section.MinimumDifficulty, ZooClearing.Section.MaximumDifficulty);
+          Generator.PlaceZoo(ZooZone.Squares, Zoo, ZooClearing.Section.MinimumChallenge, ZooClearing.Section.MaximumChallenge);
 
           // circular stone wall with one locked door and the rest are iron bars.
           var MiddleSquare = ZooMap[ZooX, ZooY];
@@ -8917,25 +8917,25 @@ H-----------H
       {
         this.Kind = Kind;
         this.EncounterEntities = Kind.Entities.Where(E => E.IsEncounter && E.Frequency != Frequency.None).OrderBy(E => E.Name).ToArray();
-        this.MinimumDifficulty = EncounterEntities.Min(E => E.Difficulty);
-        this.MaximumDifficulty = EncounterEntities.Max(E => E.Difficulty);
+        this.MinimumChallenge = EncounterEntities.Min(E => E.Challenge);
+        this.MaximumChallenge = EncounterEntities.Max(E => E.Challenge);
       }
 
       public Kind Kind { get; }
       public IReadOnlyList<Entity> EncounterEntities { get; }
-      public int MinimumDifficulty { get; }
-      public int MaximumDifficulty { get; }
+      public int MinimumChallenge { get; }
+      public int MaximumChallenge { get; }
 
-      public Probability<Entity> GetProbability(int MinimumDifficulty, int MaximumDifficulty)
+      public Probability<Entity> GetProbability(int MinimumChallenge, int MaximumChallenge)
       {
-        var Result = EncounterEntities.Where(E => E.Difficulty >= MinimumDifficulty && E.Difficulty <= MaximumDifficulty).ToProbability(E => (int)E.Frequency);
+        var Result = EncounterEntities.Where(E => E.Challenge >= MinimumChallenge && E.Challenge <= MaximumChallenge).ToProbability(E => (int)E.Frequency);
 
         Debug.Assert(Result.Checks.Count > 0, "Occupy probability should only be used when there is at least one viable entity.");
 
         return Result;
       }
 
-      public override string ToString() => $"{Kind.Name} ({MinimumDifficulty}..{MaximumDifficulty}) = {EncounterEntities.Select(E => E.Name).AsSeparatedText(", ")}";
+      public override string ToString() => $"{Kind.Name} ({MinimumChallenge}..{MaximumChallenge}) = {EncounterEntities.Select(E => E.Name).AsSeparatedText(", ")}";
     }
 
     private sealed class OpusPlanner
@@ -9295,16 +9295,16 @@ H-----------H
         this.Distance = Distance;
         this.JoinList = [];
         this.ClearingList = [];
-        this.MinimumDifficulty = Distance / 6;
-        this.MaximumDifficulty = Distance;
+        this.MinimumChallenge = Distance / 6;
+        this.MaximumChallenge = Distance;
       }
 
       public string OverlandAreaName { get; set; }
       public string UndergroundAreaName { get; set; }
       public Region Region { get; }
       public int Distance { get; }
-      public int MinimumDifficulty { get; }
-      public int MaximumDifficulty { get; }
+      public int MinimumChallenge { get; }
+      public int MaximumChallenge { get; }
       public IReadOnlyList<OpusClearing> Clearings => ClearingList;
       public OpusClearing SmallestClearing => ClearingList.FirstByOrder(C => C.Circle.Radius);
       public OpusClearing LargestClearing => ClearingList.LastByOrder(C => C.Circle.Radius);
